@@ -1,3 +1,7 @@
 out/testes/
 out/*-mudo.mp4
 !out/Flavia-WhatsApp-Reels.mp4
+out/testes-fim/
+!out/Flavia-Finalizacao.mp4
+!out/Flavia-WhatsApp-Reels-completo.mp4
+out/finalizacao-mudo.mp4
