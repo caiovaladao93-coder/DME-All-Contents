@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Flávia Valadão · conversa no WhatsApp (Reels)</title>
+<style>
+  /* Reels 9:16 · animação determinística: window.renderAt(t). iPhone redesenhado em vetor a partir do mockup enviado pela cliente. */
+  :root { --verde:#3C4A3B; --marfim:#F9F5EE; --bronze:#8B6847; }
+  html,body{margin:0;padding:0;background:#000}
+  #palco{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter','Helvetica Neue',Arial,sans-serif;
+    background:radial-gradient(120% 80% at 50% 38%, #FBF8F2 0%, #F3EDE2 60%, #E9E0D1 100%)}
+  #cam{position:absolute;inset:0;transform-origin:0 0}
+  /* iPhone: geometria medida no mockup (fator 2,6) */
+  #fone{position:absolute;left:160px;top:177px;width:760px;height:1566px}
+  .moldura{position:absolute;inset:0;border-radius:118px;
+    background:linear-gradient(135deg,#9aa6b1 0%,#4c5866 18%,#2b3440 50%,#55616e 82%,#a5b0ba 100%);
+    box-shadow:0 60px 120px rgba(60,74,59,.28),0 18px 40px rgba(0,0,0,.18)}
+  .moldura::after{content:'';position:absolute;inset:5px;border-radius:113px;background:linear-gradient(180deg,#1b2129,#0d1116)}
+  .botao{position:absolute;width:8px;border-radius:4px;background:linear-gradient(90deg,#3a4551,#8995a1)}
+  #tela{position:absolute;left:36px;top:29px;width:688px;height:1508px;border-radius:96px;overflow:hidden;background:#EFEAE2}
+  .ilha{position:absolute;left:240px;top:24px;width:208px;height:64px;border-radius:32px;background:#000;z-index:20}
+  .ilha i{position:absolute;right:22px;top:20px;width:24px;height:24px;border-radius:12px;background:radial-gradient(circle at 40% 40%,#1d2b4a,#05070d 70%)}
+  .status{position:absolute;left:0;right:0;top:0;height:112px;z-index:15;display:flex;align-items:center;justify-content:space-between;padding:8px 60px 0 82px;box-sizing:border-box;color:#000;font-weight:600;font-size:30px}
+  .icones{display:flex;align-items:center;gap:12px}
+  /* cabeçalho do WhatsApp */
+  .topo{position:absolute;left:0;right:0;top:0;height:228px;background:#F6F5F3;border-bottom:1px solid #d9d7d3;z-index:10}
+  .topo .linha{position:absolute;left:0;right:0;top:122px;height:96px;display:flex;align-items:center;padding:0 26px;gap:14px}
+  .voltar{color:#007AFF;font-size:30px;display:flex;align-items:center;gap:4px}
+  .avatar{width:68px;height:68px;border-radius:34px;background:#C9B8A2;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+  .nome{font-weight:600;font-size:30px;color:#111}
+  .sub{font-size:22px;color:#667781;margin-top:2px;height:28px}
+  .acoes{margin-left:auto;display:flex;gap:40px;color:#007AFF}
+  /* conversa */
+  #chat{position:absolute;left:0;right:0;top:228px;bottom:150px;overflow:hidden;
+    background-color:#EFEAE2;background-image:radial-gradient(rgba(140,120,90,.07) 1.6px,transparent 1.7px);background-size:34px 34px}
+  #col{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;padding:0 22px 16px}
+  .dia{align-self:center;margin:22px 0 14px;background:#fff;color:#54656f;font-size:22px;padding:8px 22px;border-radius:14px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+  .item{overflow:hidden}
+  .bolha{position:relative;max-width:520px;padding:14px 20px 12px;border-radius:22px;font-size:31px;line-height:1.28;color:#111;box-shadow:0 1px 1.5px rgba(0,0,0,.13);margin-top:8px}
+  .rec{align-self:flex-start;background:#fff;border-top-left-radius:6px}
+  .env{align-self:flex-end;background:#D9FDD3;border-top-right-radius:6px}
+  .hora{float:right;margin:12px 0 -6px 16px;font-size:20px;color:#667781;display:flex;align-items:center;gap:4px}
+  .digitando{align-self:flex-start;background:#fff;border-radius:22px;border-top-left-radius:6px;padding:20px 24px;display:flex;gap:10px;margin-top:8px;box-shadow:0 1px 1.5px rgba(0,0,0,.13)}
+  .digitando b{width:14px;height:14px;border-radius:7px;background:#8696a0;display:block}
+  .video{align-self:flex-start;background:#fff;padding:6px;border-radius:22px;border-top-left-radius:6px;box-shadow:0 1px 1.5px rgba(0,0,0,.13);margin-top:8px}
+  .video .thumb{position:relative;width:330px;height:592px;border-radius:17px;overflow:hidden;background:#000}
+  .video .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .video .play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:48px;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}
+  .video .meta{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:21px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 14px 10px;box-sizing:border-box}
+  /* barra de digitação */
+  .barra{position:absolute;left:0;right:0;bottom:0;height:150px;background:#F6F5F3;border-top:1px solid #d9d7d3;z-index:10}
+  .barra .linha{position:absolute;left:24px;right:24px;top:16px;height:68px;display:flex;align-items:center;gap:18px;color:#007AFF}
+  .campo{flex:1;height:60px;border-radius:30px;background:#fff;border:1px solid #d9d7d3;display:flex;align-items:center;padding:0 22px;font-size:29px;color:#111;white-space:nowrap;overflow:hidden}
+  .cursor{display:inline-block;width:3px;height:34px;background:#25D366;margin-left:2px}
+  .enviar{width:62px;height:62px;border-radius:31px;background:#25D366;display:flex;align-items:center;justify-content:center}
+  .homebar{position:absolute;left:50%;bottom:14px;width:250px;height:9px;margin-left:-125px;border-radius:5px;background:#111;z-index:12}
+  /* vídeo em tela cheia (depois do zoom) */
+  #cheio{position:absolute;inset:0;background:#000;opacity:0}
+  #cheio img{width:100%;height:100%;object-fit:cover;display:block}
+  #fade{position:absolute;inset:0;background:#F9F5EE;opacity:0;pointer-events:none}
+</style></head>
+<body>
+<div id="palco">
+  <div id="cam">
+    <div id="fone">
+      <div class="moldura"></div>
+      <div class="botao" style="left:-6px;top:315px;height:66px"></div>
+      <div class="botao" style="left:-6px;top:440px;height:110px"></div>
+      <div class="botao" style="left:-6px;top:575px;height:110px"></div>
+      <div class="botao" style="right:-6px;top:470px;height:180px;background:linear-gradient(90deg,#8995a1,#3a4551)"></div>
+      <div id="tela">
+        <div class="ilha"><i></i></div>
+        <div class="status"><span>9:41</span>
+          <span class="icones">
+            <svg width="38" height="24" viewBox="0 0 19 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+            <svg width="34" height="24" viewBox="0 0 17 12"><path d="M8.5 2.2c2.6 0 5 1 6.8 2.7l1.2-1.3C14.4 1.6 11.6.4 8.5.4S2.6 1.6.5 3.6l1.2 1.3C3.5 3.2 5.9 2.2 8.5 2.2zm0 3.6c1.6 0 3.1.6 4.2 1.6l1.2-1.3c-1.5-1.3-3.4-2.1-5.4-2.1s-3.9.8-5.4 2.1l1.2 1.3c1.1-1 2.6-1.6 4.2-1.6zm0 3.6c.7 0 1.3.2 1.7.6l-1.7 1.9-1.7-1.9c.4-.4 1-.6 1.7-.6z"/></svg>
+            <svg width="54" height="25" viewBox="0 0 27 12.5"><rect x=".5" y=".5" width="22" height="11.5" rx="3.5" fill="none" stroke="#000" stroke-opacity=".4"/><rect x="2.2" y="2.2" width="18.6" height="8.1" rx="2"/><path d="M24 4.3v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill-opacity=".4"/></svg>
+          </span></div>
+        <div class="topo"><div class="linha">
+          <span class="voltar"><svg width="22" height="38" viewBox="0 0 11 19"><path d="M9.5 1.5 2 9.5l7.5 8" fill="none" stroke="#007AFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="avatar">C</div>
+          <div><div class="nome">Cliente</div><div class="sub" id="sub"></div></div>
+          <div class="acoes">
+            <svg width="50" height="34" viewBox="0 0 25 17"><rect x="1" y="2" width="15" height="13" rx="3.5" fill="none" stroke="#007AFF" stroke-width="2"/><path d="M17 7l6-3.5v10L17 10z" fill="none" stroke="#007AFF" stroke-width="2" stroke-linejoin="round"/></svg>
+            <svg width="38" height="38" viewBox="0 0 19 19"><path d="M4.2 1.5c.6-.3 1.3-.1 1.6.5l1.6 3c.3.5.2 1.2-.3 1.6l-1.3 1c.9 2 2.5 3.6 4.5 4.5l1-1.3c.4-.5 1.1-.6 1.6-.3l3 1.6c.6.3.8 1 .5 1.6l-.9 1.8c-.4.8-1.3 1.3-2.2 1.1C7.7 15.6 3.4 11.3 2.2 5.6 2 4.7 2.4 3.8 3.2 3.4z" fill="none" stroke="#007AFF" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div></div></div>
+        <div id="chat"><div id="col">
+          <div class="dia">Hoje</div>
+          <div class="item" data-k="d1"><div style="display:flex"><div class="digitando"><b></b><b></b><b></b></div></div></div>
+          <div class="item" data-k="m1"><div style="display:flex;flex-direction:column"><div class="bolha rec">Flávia, me ajuda!<span class="hora">9:41</span></div></div></div>
+          <div class="item" data-k="d2"><div style="display:flex"><div class="digitando"><b></b><b></b><b></b></div></div></div>
+          <div class="item" data-k="m2"><div style="display:flex;flex-direction:column"><div class="bolha rec">Aluguei esse espaço que era um antigo curso preparatório<span class="hora">9:41</span></div></div></div>
+          <div class="item" data-k="m3"><div style="display:flex;flex-direction:column"><div class="video" id="vbolha"><div class="thumb"><img src="assets/antes/f0001.jpg">
+            <div class="play"><svg width="40" height="44" viewBox="0 0 20 22"><path d="M2 1.5v19l17-9.5z" fill="#fff"/></svg></div>
+            <div class="meta"><span>▶ 0:18</span><span>9:42</span></div></div></div></div></div>
+          <div class="item" data-k="m4"><div style="display:flex;flex-direction:column"><div class="bolha env">Como posso te ajudar?<span class="hora">9:42 <svg width="32" height="20" viewBox="0 0 16 10"><path d="M1 5.5l2.6 2.6L9.5 2M6 8.1l.6.6L12.5 2" fill="none" stroke="#53BDEB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></div>
+          <div class="item" data-k="d5"><div style="display:flex"><div class="digitando"><b></b><b></b><b></b></div></div></div>
+          <div class="item" data-k="m5"><div style="display:flex;flex-direction:column"><div class="bolha rec">Quero transformá-lo em uma academia de beleza, que também servirá para atender meus clientes, e estou com um orçamento enxuto.<span class="hora">9:43</span></div></div></div>
+          <div class="item" data-k="m6"><div style="display:flex;flex-direction:column"><div class="bolha env">Beleza!<span class="hora">9:43 <svg width="32" height="20" viewBox="0 0 16 10"><path d="M1 5.5l2.6 2.6L9.5 2M6 8.1l.6.6L12.5 2" fill="none" stroke="#53BDEB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></div>
+        </div></div>
+        <div class="barra"><div class="linha">
+          <svg width="40" height="40" viewBox="0 0 20 20"><path d="M10 2v16M2 10h16" stroke="#007AFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <div class="campo" id="campo"></div>
+          <span id="btn"></span>
+        </div><div class="homebar"></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="cheio"><img id="cheioImg" src="assets/antes/f0001.jpg"></div>
+  <div id="fade"></div>
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const easeOut=u=>1-Math.pow(1-clamp(u),3);
+const easeIO=u=>{u=clamp(u);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2};
+const spring=u=>{u=clamp(u);return 1-Math.exp(-6*u)*Math.cos(8*u)};
+const lerp=(a,b,u)=>a+(b-a)*u;
+// ── linha do tempo (s) ────────────────────────────────────────────────────────────────────────
+// itens: [chave, entra, sai(opcional)] ; digitando aparece e some quando a mensagem chega
+const T = {
+  d1:[1.1,2.1], m1:[2.1],
+  d2:[2.9,4.3], m2:[4.3],
+  m3:[5.5],                      // mensagem de vídeo
+  ZOOM_IN:[6.6,7.6], VIDEO:[7.6,13.4], ZOOM_OUT:[13.4,14.3],
+  m4:[16.0],                     // Flávia digita 14.8–15.9 e envia
+  d5:[16.9,19.2], m5:[19.2],
+  m6:[23.4],                     // Flávia digita 22.5–23.3
+  FIM:27.0
+};
+const DIG_F = [[14.75,15.9,'Como posso te ajudar?'],[22.45,23.3,'Beleza!']];
+const ALT = {};          // altura natural de cada item
+function medir(){ document.querySelectorAll('.item').forEach(el=>{el.style.height='auto'; ALT[el.dataset.k]=el.scrollHeight;}); }
+function aparicao(k,t){ const [a,b]=T[k]; if(t<a) return 0; if(b!==undefined && t>=b) return -1; return clamp((t-a)/0.32); }
+let frameAtual=-1;
+async function renderAt(t){
+  // celular entra
+  const e = spring((t-0.05)/0.9);
+  const fone=document.getElementById('fone');
+  const push = 1 + 0.10*easeIO((t-1.0)/5.0) + 0.04*easeIO((t-14.3)/8);      // aproximação lenta da conversa
+  fone.style.transformOrigin='50% 72%';
+  fone.style.transform=`translateY(${(1-e)*1400}px) rotate(${(1-e)*-6}deg) scale(${push})`;
+  // itens da conversa: a altura cresce (empurra as anteriores para cima = rolagem), a bolha "salta"
+  document.querySelectorAll('.item').forEach(el=>{
+    const k=el.dataset.k, p=aparicao(k,t);
+    if(p<=0){el.style.height='0px';el.style.opacity=0;return;}
+    el.style.height=(ALT[k]*easeOut(p))+'px'; el.style.opacity=1;
+    const b=el.firstElementChild.firstElementChild, s=0.6+0.4*spring(p*1.1);
+    const lado = k==='m4'||k==='m6' ? 'right' : 'left';
+    b.style.transformOrigin=`${lado} bottom`; b.style.transform=`scale(${s})`; b.style.opacity=clamp(p*2.5);
+    if(k[0]==='d'){ el.querySelectorAll('b').forEach((d,i)=>{d.style.transform=`translateY(${-6*Math.max(0,Math.sin((t*7)-i*0.9))}px)`; d.style.opacity=.55+.45*Math.max(0,Math.sin(t*7-i*0.9));}); }
+  });
+  // "digitando..." no cabeçalho
+  const dig = ['d1','d2','d5'].some(k=>aparicao(k,t)>0);
+  document.getElementById('sub').textContent = dig ? 'digitando...' : (t>0.9 ? 'online' : '');
+  document.getElementById('sub').style.color = dig ? '#25D366' : '#667781';
+  // Flávia digitando no campo
+  let txt='', ativo=false;
+  for(const [a,b,s] of DIG_F){ if(t>=a && t<b+0.1){ ativo=true; txt=s.slice(0,Math.round(s.length*clamp((t-a)/(b-a-0.15)))); } }
+  const campo=document.getElementById('campo');
+  campo.innerHTML = ativo ? (txt.replace(/ /g,'&nbsp;') + (Math.floor(t*3)%2===0?'<span class="cursor"></span>':'')) : '<span style="color:#9aa0a6">Mensagem</span>';
+  document.getElementById('btn').innerHTML = ativo && txt.length ? '<div class="enviar"><svg width="30" height="30" viewBox="0 0 15 15"><path d="M7.5 13V2.5M3 7l4.5-4.5L12 7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'
+    : '<span style="display:flex;gap:26px"><svg width="44" height="38" viewBox="0 0 22 19"><path d="M2 6h3l2-3h8l2 3h3v11H2z" fill="none" stroke="#007AFF" stroke-width="1.9" stroke-linejoin="round"/><circle cx="11" cy="10.5" r="3.6" fill="none" stroke="#007AFF" stroke-width="1.9"/></svg><svg width="30" height="40" viewBox="0 0 15 20"><rect x="4" y="1" width="7" height="12" rx="3.5" fill="none" stroke="#007AFF" stroke-width="1.9"/><path d="M1.5 9.5a6 6 0 0 0 12 0M7.5 15.5V19" fill="none" stroke="#007AFF" stroke-width="1.9" stroke-linecap="round"/></svg></span>';
+  // câmera: zoom para dentro da mensagem de vídeo, vídeo em tela cheia, volta
+  const cam=document.getElementById('cam'), cheio=document.getElementById('cheio');
+  cam.style.transform='none'; cheio.style.opacity=0;
+  const [zi0,zi1]=T.ZOOM_IN, [v0,v1]=T.VIDEO, [zo0,zo1]=T.ZOOM_OUT;
+  let z=0;
+  if(t>=zi0 && t<zi1) z=easeIO((t-zi0)/(zi1-zi0));
+  else if(t>=zi1 && t<zo0) z=1;
+  else if(t>=zo0 && t<zo1) z=1-easeIO((t-zo0)/(zo1-zo0));
+  if(z>0){
+    const r=document.querySelector('#vbolha .thumb').getBoundingClientRect();   // posição da miniatura sem zoom
+    const s=lerp(1, 1920/r.height, z), cx=r.left+r.width/2, cy=r.top+r.height/2;
+    const tx=lerp(0, 540-cx*s, z) + (1-z)*0, ty=lerp(0, 960-cy*s, z);
+    cam.style.transform=`translate(${lerp(0,540-cx*(1920/r.height),z)}px,${lerp(0,960-cy*(1920/r.height),z)}px) scale(${s})`;
+    cheio.style.opacity = clamp((z-0.82)/0.18);
+  }
+  // quadro do vídeo (trecho real do "antes")
+  let fv=1;
+  if(t>=v0 && t<v1) fv=1+Math.min(194,Math.floor((t-v0)*30));
+  else if(t>=v1) fv=195;
+  else if(t>=zi0) fv=1;
+  if(fv!==frameAtual){ frameAtual=fv; const src='assets/antes/f'+String(fv).padStart(4,'0')+'.jpg';
+    const im=document.getElementById('cheioImg'); im.src=src; document.querySelector('#vbolha img').src = t>=v1 ? src : 'assets/antes/f0001.jpg';
+    await Promise.all([im.decode().catch(()=>{}), document.querySelector('#vbolha img').decode().catch(()=>{})]); }
+  // play da miniatura some depois de assistido
+  document.querySelector('#vbolha .play').style.opacity = t>=zo0 ? 0 : 1;
+  // fim: leve fade para marfim
+  document.getElementById('fade').style.opacity = clamp((t-(T.FIM-0.6))/0.6)*0.0;
+}
+window.renderAt = renderAt;
+document.fonts.ready.then(async()=>{ await Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))); medir(); await renderAt(0); window.__ready=true; });
+</script>
+</body></html>
