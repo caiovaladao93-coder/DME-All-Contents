@@ -1,0 +1,29 @@
+MARCAS · Flávia Valadão Interiores · tour pelo quarto · 32.0 s (+ 8,6 s de finalização) · 30 fps · trilha original 80 BPM
+
+CENAS
+ 0,0–6,3   closet de frente, caminhando até o espelho
+ 6,3       giro rápido para a direita
+ 6,3–12,9  corredor entre os armários, andando até o quarto
+11,9–12,9  dissolução andando para frente
+12,4–19,9  o quarto de frente; aproxima da cama e olha para o estudo
+18,9–19,9  dissolução para o outro ângulo
+19,4–25,6  do estudo ao muxarabi, à cama e à arandela
+25,6       giro rápido para a direita
+25,6–32,0  do lado do muxarabi: cama, armários; recua e some no marfim
+32,0–40,6  finalização (logo + "Quer adaptar seu espaço? Clique no link da bio!")
+
+LEGENDAS
+  0.9–  4.9  PROJETO FLÁVIA VALADÃO
+  7.9– 11.3  CLOSET
+ 13.2– 17.6  SUÍTE
+ 20.6– 24.6  DETALHE
+ 27.4– 30.6  ESTUDO E DESCANSO
+
+TRILHA E EFEITOS
+  0.00  textura de ambiente (o tempo todo)
+  0.25  nota de piano: entrada no closet
+  3.00  acordes de piano (Ré · Si m · Sol · Lá)
+  5.70  sopro suave: giro de câmera para a direita
+ 12.00  pulsação e motivo no agudo (dentro do quarto)
+ 12.40  acento delicado: chegada ao quarto
+ 24.95  sopro suave: giro de câmera para a direita
