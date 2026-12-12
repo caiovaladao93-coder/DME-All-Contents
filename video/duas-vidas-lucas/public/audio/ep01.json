@@ -1,0 +1,600 @@
+{
+ "episodio": "ep01",
+ "motor": "rascunho",
+ "duracao": 36.85,
+ "pausa": 0.3,
+ "falas": [
+  {
+   "i": 0,
+   "voz": "narrador",
+   "texto": "Ninguém começa achando que vai viciar.",
+   "inicio": 0.0,
+   "fim": 2.986,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "Ninguém",
+     "inicio": 0.05,
+     "fim": 0.556,
+     "dado": null
+    },
+    {
+     "texto": "começa",
+     "inicio": 0.586,
+     "fim": 1.034,
+     "dado": null
+    },
+    {
+     "texto": "achando",
+     "inicio": 1.064,
+     "fim": 1.57,
+     "dado": null
+    },
+    {
+     "texto": "que",
+     "inicio": 1.6,
+     "fim": 1.874,
+     "dado": null
+    },
+    {
+     "texto": "vai",
+     "inicio": 1.904,
+     "fim": 2.178,
+     "dado": null
+    },
+    {
+     "texto": "viciar.",
+     "inicio": 2.208,
+     "fim": 2.656,
+     "dado": null
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "voz": "narrador",
+   "texto": "O Lucas também não. Foi numa festa da faculdade: um amigo ofereceu, e ele pensou \"é só hoje\".",
+   "inicio": 3.286,
+   "fim": 10.646,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "O",
+     "inicio": 3.336,
+     "fim": 3.494,
+     "dado": null
+    },
+    {
+     "texto": "Lucas",
+     "inicio": 3.524,
+     "fim": 3.914,
+     "dado": null
+    },
+    {
+     "texto": "também",
+     "inicio": 3.944,
+     "fim": 4.392,
+     "dado": null
+    },
+    {
+     "texto": "não.",
+     "inicio": 4.422,
+     "fim": 4.696,
+     "dado": null
+    },
+    {
+     "texto": "Foi",
+     "inicio": 4.976,
+     "fim": 5.25,
+     "dado": null
+    },
+    {
+     "texto": "numa",
+     "inicio": 5.28,
+     "fim": 5.612,
+     "dado": null
+    },
+    {
+     "texto": "festa",
+     "inicio": 5.642,
+     "fim": 6.032,
+     "dado": null
+    },
+    {
+     "texto": "da",
+     "inicio": 6.062,
+     "fim": 6.278,
+     "dado": null
+    },
+    {
+     "texto": "faculdade:",
+     "inicio": 6.308,
+     "fim": 6.93,
+     "dado": null
+    },
+    {
+     "texto": "um",
+     "inicio": 7.21,
+     "fim": 7.426,
+     "dado": null
+    },
+    {
+     "texto": "amigo",
+     "inicio": 7.456,
+     "fim": 7.846,
+     "dado": null
+    },
+    {
+     "texto": "ofereceu,",
+     "inicio": 7.876,
+     "fim": 8.44,
+     "dado": null
+    },
+    {
+     "texto": "e",
+     "inicio": 8.58,
+     "fim": 8.738,
+     "dado": null
+    },
+    {
+     "texto": "ele",
+     "inicio": 8.768,
+     "fim": 9.042,
+     "dado": null
+    },
+    {
+     "texto": "pensou",
+     "inicio": 9.072,
+     "fim": 9.52,
+     "dado": null
+    },
+    {
+     "texto": "\"é",
+     "inicio": 9.55,
+     "fim": 9.708,
+     "dado": null
+    },
+    {
+     "texto": "só",
+     "inicio": 9.738,
+     "fim": 9.954,
+     "dado": null
+    },
+    {
+     "texto": "hoje\".",
+     "inicio": 9.984,
+     "fim": 10.316,
+     "dado": null
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "voz": "narrador",
+   "texto": "Na semana seguinte, ele já tinha o próprio pod.",
+   "inicio": 10.946,
+   "fim": 14.722,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "Na",
+     "inicio": 10.996,
+     "fim": 11.212,
+     "dado": null
+    },
+    {
+     "texto": "semana",
+     "inicio": 11.242,
+     "fim": 11.69,
+     "dado": null
+    },
+    {
+     "texto": "seguinte,",
+     "inicio": 11.72,
+     "fim": 12.284,
+     "dado": null
+    },
+    {
+     "texto": "ele",
+     "inicio": 12.424,
+     "fim": 12.698,
+     "dado": null
+    },
+    {
+     "texto": "já",
+     "inicio": 12.728,
+     "fim": 12.944,
+     "dado": null
+    },
+    {
+     "texto": "tinha",
+     "inicio": 12.974,
+     "fim": 13.364,
+     "dado": null
+    },
+    {
+     "texto": "o",
+     "inicio": 13.394,
+     "fim": 13.552,
+     "dado": null
+    },
+    {
+     "texto": "próprio",
+     "inicio": 13.582,
+     "fim": 14.088,
+     "dado": null
+    },
+    {
+     "texto": "pod.",
+     "inicio": 14.118,
+     "fim": 14.392,
+     "dado": null
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "voz": "narrador",
+   "texto": "Seis meses depois, o pod não saía mais da mão dele.",
+   "inicio": 15.022,
+   "fim": 19.174,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "Seis",
+     "inicio": 15.072,
+     "fim": 15.404,
+     "dado": null
+    },
+    {
+     "texto": "meses",
+     "inicio": 15.434,
+     "fim": 15.824,
+     "dado": null
+    },
+    {
+     "texto": "depois,",
+     "inicio": 15.854,
+     "fim": 16.302,
+     "dado": null
+    },
+    {
+     "texto": "o",
+     "inicio": 16.442,
+     "fim": 16.6,
+     "dado": null
+    },
+    {
+     "texto": "pod",
+     "inicio": 16.63,
+     "fim": 16.904,
+     "dado": null
+    },
+    {
+     "texto": "não",
+     "inicio": 16.934,
+     "fim": 17.208,
+     "dado": null
+    },
+    {
+     "texto": "saía",
+     "inicio": 17.238,
+     "fim": 17.57,
+     "dado": null
+    },
+    {
+     "texto": "mais",
+     "inicio": 17.6,
+     "fim": 17.932,
+     "dado": null
+    },
+    {
+     "texto": "da",
+     "inicio": 17.962,
+     "fim": 18.178,
+     "dado": null
+    },
+    {
+     "texto": "mão",
+     "inicio": 18.208,
+     "fim": 18.482,
+     "dado": null
+    },
+    {
+     "texto": "dele.",
+     "inicio": 18.512,
+     "fim": 18.844,
+     "dado": null
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "voz": "narrador",
+   "texto": "Agora olha o outro Lucas. Ele disse não naquela festa, e a vida seguiu.",
+   "inicio": 19.474,
+   "fim": 25.194,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "Agora",
+     "inicio": 19.524,
+     "fim": 19.914,
+     "dado": null
+    },
+    {
+     "texto": "olha",
+     "inicio": 19.944,
+     "fim": 20.276,
+     "dado": null
+    },
+    {
+     "texto": "o",
+     "inicio": 20.306,
+     "fim": 20.464,
+     "dado": null
+    },
+    {
+     "texto": "outro",
+     "inicio": 20.494,
+     "fim": 20.884,
+     "dado": null
+    },
+    {
+     "texto": "Lucas.",
+     "inicio": 20.914,
+     "fim": 21.304,
+     "dado": null
+    },
+    {
+     "texto": "Ele",
+     "inicio": 21.584,
+     "fim": 21.858,
+     "dado": null
+    },
+    {
+     "texto": "disse",
+     "inicio": 21.888,
+     "fim": 22.278,
+     "dado": null
+    },
+    {
+     "texto": "não",
+     "inicio": 22.308,
+     "fim": 22.582,
+     "dado": null
+    },
+    {
+     "texto": "naquela",
+     "inicio": 22.612,
+     "fim": 23.118,
+     "dado": null
+    },
+    {
+     "texto": "festa,",
+     "inicio": 23.148,
+     "fim": 23.538,
+     "dado": null
+    },
+    {
+     "texto": "e",
+     "inicio": 23.678,
+     "fim": 23.836,
+     "dado": null
+    },
+    {
+     "texto": "a",
+     "inicio": 23.866,
+     "fim": 24.024,
+     "dado": null
+    },
+    {
+     "texto": "vida",
+     "inicio": 24.054,
+     "fim": 24.386,
+     "dado": null
+    },
+    {
+     "texto": "seguiu.",
+     "inicio": 24.416,
+     "fim": 24.864,
+     "dado": null
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "voz": "narrador",
+   "texto": "No Brasil, quase três em cada dez estudantes de 13 a 17 anos já experimentaram vape.",
+   "inicio": 25.494,
+   "fim": 31.92,
+   "dados": [
+    {
+     "id": "ibge-experimentacao",
+     "inicio": 25.544,
+     "fim": 31.59
+    }
+   ],
+   "palavras": [
+    {
+     "texto": "No",
+     "inicio": 25.544,
+     "fim": 25.76,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "Brasil,",
+     "inicio": 25.79,
+     "fim": 26.238,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "quase",
+     "inicio": 26.378,
+     "fim": 26.768,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "três",
+     "inicio": 26.798,
+     "fim": 27.13,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "em",
+     "inicio": 27.16,
+     "fim": 27.376,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "cada",
+     "inicio": 27.406,
+     "fim": 27.738,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "dez",
+     "inicio": 27.768,
+     "fim": 28.042,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "estudantes",
+     "inicio": 28.072,
+     "fim": 28.752,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "de",
+     "inicio": 28.782,
+     "fim": 28.998,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "13",
+     "inicio": 29.028,
+     "fim": 29.244,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "a",
+     "inicio": 29.274,
+     "fim": 29.432,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "17",
+     "inicio": 29.462,
+     "fim": 29.678,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "anos",
+     "inicio": 29.708,
+     "fim": 30.04,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "já",
+     "inicio": 30.07,
+     "fim": 30.286,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "experimentaram",
+     "inicio": 30.316,
+     "fim": 31.228,
+     "dado": "ibge-experimentacao"
+    },
+    {
+     "texto": "vape.",
+     "inicio": 31.258,
+     "fim": 31.59,
+     "dado": "ibge-experimentacao"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "voz": "narrador",
+   "texto": "Se você quer parar, tem um manual gratuito no link da bio.",
+   "inicio": 32.22,
+   "fim": 36.85,
+   "dados": [],
+   "palavras": [
+    {
+     "texto": "Se",
+     "inicio": 32.27,
+     "fim": 32.486,
+     "dado": null
+    },
+    {
+     "texto": "você",
+     "inicio": 32.516,
+     "fim": 32.848,
+     "dado": null
+    },
+    {
+     "texto": "quer",
+     "inicio": 32.878,
+     "fim": 33.21,
+     "dado": null
+    },
+    {
+     "texto": "parar,",
+     "inicio": 33.24,
+     "fim": 33.63,
+     "dado": null
+    },
+    {
+     "texto": "tem",
+     "inicio": 33.77,
+     "fim": 34.044,
+     "dado": null
+    },
+    {
+     "texto": "um",
+     "inicio": 34.074,
+     "fim": 34.29,
+     "dado": null
+    },
+    {
+     "texto": "manual",
+     "inicio": 34.32,
+     "fim": 34.768,
+     "dado": null
+    },
+    {
+     "texto": "gratuito",
+     "inicio": 34.798,
+     "fim": 35.362,
+     "dado": null
+    },
+    {
+     "texto": "no",
+     "inicio": 35.392,
+     "fim": 35.608,
+     "dado": null
+    },
+    {
+     "texto": "link",
+     "inicio": 35.638,
+     "fim": 35.97,
+     "dado": null
+    },
+    {
+     "texto": "da",
+     "inicio": 36.0,
+     "fim": 36.216,
+     "dado": null
+    },
+    {
+     "texto": "bio.",
+     "inicio": 36.246,
+     "fim": 36.52,
+     "dado": null
+    }
+   ]
+  }
+ ]
+}
