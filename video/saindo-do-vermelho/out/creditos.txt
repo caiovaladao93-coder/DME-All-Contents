@@ -1,0 +1,24 @@
+CRÉDITOS · Saindo do Vermelho · Partes 1 e 2
+Vídeos e fotos do Pexels (licença Pexels: uso comercial permitido, sem atribuição obrigatória).
+
+PARTE 1
+Cena 1 (gancho) ............. https://www.pexels.com/video/a-stressed-man-reading-a-past-due-bill-7918627/
+Cena 2 (fatura) ............. https://www.pexels.com/video/a-person-paying-bill-using-his-card-7669652/
+Cena 3 (juros do rotativo) .. https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+Cena 4 (bola de neve) ....... https://www.pexels.com/video/man-sitting-on-sofa-holding-his-head-7918624/
+Cena 5 (limite da lei) ...... sem vídeo (fundo verde-escuro)
+Cena 6 (gancho parte 2) ..... https://www.pexels.com/video/a-problematic-man-looking-at-his-phone-7279738/
+Capa ........................ https://www.pexels.com/photo/man-contemplating-financial-challenges-with-overdue-bill-39386803/
+
+PARTE 2
+Cena 1 (no escuro → luz) .... https://www.pexels.com/video/a-problematic-man-looking-at-his-phone-7279738/
+                              https://www.pexels.com/video/a-person-turning-on-the-lamp-6634585/
+Cena 2 (listou as dívidas) .. https://www.pexels.com/video/writing-to-do-list-on-a-notebook-for-reminders-3832194/
+Cena 3 (a mais cara) ........ https://www.pexels.com/video/a-person-looking-at-a-credit-card-6956640/
+Cena 4 (mudou a ordem) ...... https://www.pexels.com/video/a-person-using-calculator-while-writing-on-sticky-notes-8970369/
+Cena 5 (parou de crescer) ... https://www.pexels.com/video/a-man-doing-deep-breathing-exercise-8795160/
+Cena 6 (CTA) ................ sem vídeo (fundo verde-escuro com o mockup do e-book)
+Capa ........................ https://www.pexels.com/photo/to-do-list-on-a-notepad-8581008/
+
+Fontes: Bricolage Grotesque e Source Sans 3 (SIL Open Font License, em fonts/).
+Trilha: original, gerada em código (scripts/trilha.py), sem amostras de terceiros.

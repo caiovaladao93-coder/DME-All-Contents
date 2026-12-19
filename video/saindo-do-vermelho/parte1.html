@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Saindo do Vermelho · Parte 1</title>
+<style>
+@font-face{font-family:'Bricolage';font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage';font-weight:700;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:400;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:600;src:url(fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:700;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
+html,body{margin:0;background:transparent;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+#stage *{box-sizing:border-box}
+</style></head><body><div id="stage"></div>
+<script src="data/parte1.js"></script>
+<script>Promise.all(['800 40px Bricolage','700 40px Bricolage','400 40px Source','600 40px Source','700 40px Source'].map(f=>document.fonts.load(f,'ÁÉçãõ'))).then(()=>{const s=document.createElement('script');s.src='motor.js';document.body.appendChild(s);});</script>
+</body></html>

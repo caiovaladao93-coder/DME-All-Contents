@@ -1,0 +1,40 @@
+MARCAS · Saindo do Vermelho · Parte 1 · 49.83 s · 30 fps
+Trilha original a 84 BPM, já em nível de fundo (-24 LUFS) para a voz entrar por cima sem precisar de ducking.
+
+CENAS E FALAS (tempos de entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–5.92 s
+    0.25–  2.50  Ele pagava o cartão todo mês, certinho.
+    2.88–  4.31  E a dívida só aumentava.
+    4.69–  5.47  Sabe por quê?
+
+Cena 2 · problema · 5.92–13.27 s
+    6.17–  8.36  Imagina uma fatura de dois mil reais.
+    8.74– 10.11  Ele pagava só o mínimo.
+   10.49– 12.82  E o resto ia para o rotativo do cartão.
+
+Cena 3 · perigo · 13.27–23.49 s
+   13.52– 16.50  O rotativo é um dos créditos mais caros do Brasil.
+   16.88– 19.62  Os juros podem passar de dez por cento ao mês.
+   20.00– 23.04  E no mês seguinte você paga juros em cima de juros.
+
+Cena 4 · bola · 23.49–31.99 s
+   23.74– 25.93  Sem pagar nada, a dívida cresce assim.
+   26.31– 27.68  Em cerca de seis meses,
+   27.90– 29.39  ela chega perto do dobro.
+
+Cena 5 · lei · 31.99–42.16 s
+   32.24– 33.24  Existe um limite:
+   33.46– 38.32  por lei, juros e encargos do rotativo não podem passar do valor original da dívida.
+   38.70– 40.13  Ou seja, ela pode dobrar.
+   40.51– 41.71  E dobrar já é muito.
+
+Cena 6 · parte2 · 42.16–49.83 s
+   42.41– 45.75  Na parte dois, eu te mostro a primeira coisa que ele fez
+   45.97– 47.69  para parar essa bola de neve.
+   48.07– 49.38  Segue para não perder.
+
+TRILHA
+  0.00  piano e pad em Lá menor (gancho)
+ 13.27  pulso grave e chimbal suave: a dívida crescendo
+ 42.16  textura fica só no piano: gancho para a parte 2

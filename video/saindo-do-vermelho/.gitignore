@@ -1,0 +1,6 @@
+assets/pexels/*.mp4
+assets/capas/*.jpg
+out/testes/
+out/seg/
+out/camada_parte*.mov
+scripts/__pycache__/
