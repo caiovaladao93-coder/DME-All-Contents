@@ -1,0 +1,55 @@
+MARCAS · Desafio R$ 2 mil em 2 meses · 41.02 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–5.50 s
+    0.25–  2.05  Dois mil reais em dois meses.
+    2.10–  5.04  Começando em janeiro de 2027.
+
+Cena 2 · tabela · 5.50–11.37 s
+    5.75–  6.80  O segredo é uma tabela
+    6.85–  8.79  com sessenta e três quadradinhos,
+    8.82– 10.92  numerados de um a sessenta e três.
+
+Cena 3 · deposito · 11.37–18.35 s
+   11.62– 13.10  Cada número é um depósito.
+   13.14– 14.26  O um vale um real.
+   14.33– 16.01  O trinta, trinta reais.
+   16.08– 17.90  E o maior, sessenta e três.
+
+Cena 4 · soma · 18.35–23.35 s
+   18.60– 19.36  Marcou todos?
+   19.39– 21.66  Você juntou dois mil e dezesseis reais.
+
+Cena 5 · ordem · 23.35–29.72 s
+   23.60– 25.26  E a ordem é você que escolhe.
+   25.41– 27.24  Dia apertado, marca um pequeno.
+   27.41– 29.27  Dia de salário, marca os grandes.
+
+Cena 6 · conta · 29.72–34.22 s
+   29.97– 31.83  Dá uns trinta e quatro reais por dia,
+   31.89– 33.24  em janeiro e fevereiro.
+
+Cena 7 · cta · 34.22–40.72 s
+   34.47– 35.53  Comenta DOIS MIL
+   35.57– 37.51  que eu te mando a tabela pronta pra imprimir.
+   37.53– 40.05  E salva esse vídeo pra começar em janeiro.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  5.50  entra o pulso leve (kick e shaker)
+  6.85  clique dos números
+ 13.29  marca-texto marcando
+ 14.53  marca-texto marcando
+ 16.28  marca-texto marcando
+ 18.35  melodia no agudo: a tabela se enche
+ 18.50  notas subindo (onda verde)
+ 19.59  sino: R$ 2.016
+ 26.32  marca-texto marcando
+ 28.31  marca-texto marcando
+ 28.76  marca-texto marcando
+ 34.22  textura só de piano e pad no CTA
+ 34.42  folha entra (whoosh)
+ 37.63  carimbo SALVA ESSE VÍDEO

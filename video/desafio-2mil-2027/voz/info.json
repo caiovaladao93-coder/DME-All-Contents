@@ -1,0 +1,12 @@
+{
+  "voice_id": "UwBqabfIgmkKBSj6580V",
+  "voice_name": "Bonequinho Saindo do Vermelho (mascote do Fora Dívida)",
+  "takes": [
+    {"arquivo": "take1.mp3", "duracao_s": 32.84, "generation_id": "UBu3d3BMAI4Thz9d5dVc"},
+    {"arquivo": "take2.mp3", "duracao_s": 35.19, "generation_id": "VEqfALeNkbbEQjumC5l0"},
+    {"arquivo": "take3.mp3", "duracao_s": 34.35, "generation_id": "Xj9MkmiFOk5BHf7UbMR2", "escolhida": true}
+  ],
+  "modelo e configurações usados": {"model_id": "eleven_multilingual_v2", "stability": 0.45, "similarity_boost": 0.8, "style": 0.3},
+  "flow_id": "Ryc6SXllLSFfxGOvO0sK",
+  "observacao": "Gerada pelo plugin/MCP da ElevenLabs direto nesta sessão. O download usou o link reserva (storage.googleapis.com), porque elevenlabsusercontent.com segue bloqueado. A tomada 3 foi escolhida por ter as pausas mais limpas. Os tempos de cada palavra devolvidos pela ElevenLabs estão em take3-palavras.json, e scripts/alinhar_voz.py usa esses tempos (cortes e legendas exatos) quando o arquivo existe."
+}

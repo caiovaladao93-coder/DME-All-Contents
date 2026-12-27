@@ -1,0 +1,1 @@
+Tomada escolhida: take3 (tempos de palavra da ElevenLabs em voz/take3-palavras.json; cortes exatos entre trechos)
