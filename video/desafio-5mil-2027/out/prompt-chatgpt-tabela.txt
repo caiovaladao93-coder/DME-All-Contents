@@ -1,0 +1,16 @@
+Crie uma imagem vertical em formato A4 (proporção 1:1,414), pronta para imprimir, de uma tabela de desafio de economia.
+
+Título no topo, em letras grandes e grossas: "R$ 5 MIL" em verde-escuro (#0E3B2C) seguido de "EM 3 MESES" em vermelho (#C8372D).
+Subtítulo logo abaixo, em verde-escuro: "Desafio janeiro a março de 2027 · Depositou? Marca o quadradinho."
+
+No centro, uma grade de 10 colunas por 10 linhas com 100 quadradinhos de cantos arredondados, contorno verde-escuro e fundo branco, numerados de 1 a 100 em ordem (1 a 10 na primeira linha, 11 a 20 na segunda, até 91 a 100 na última). Cada número em negrito e, embaixo dele, pequeno, o valor em reais ("R$ 1", "R$ 2"... "R$ 100"). Todos os números precisam aparecer, sem pular nem repetir.
+
+Abaixo da grade, quatro caixas com contorno verde-escuro:
+1. "Como funciona": "Cada número é um depósito em reais. Escolha a ordem: dia apertado, um número pequeno; dia de salário, os grandes. Marcou os 100, juntou R$ 5.050."
+2. "Meta por mês": "Janeiro: R$ ____", "Fevereiro: R$ ____", "Março: R$ ____".
+3. "Já juntei" com uma linha em branco.
+4. "Onde estou guardando" com uma linha em branco.
+
+Rodapé pequeno: "Ritmo médio: cerca de R$ 56 por dia em 90 dias. Saindo do Vermelho."
+
+Estilo: limpo, moderno e amigável, fundo branco, cores verde-escuro (#0E3B2C), vermelho (#C8372D), verde-claro (#5FD39A) e amarelo (#F4C95D) só em detalhes. No canto superior direito, um bonequinho simples em traço verde-escuro: rapaz de moletom amarelo com uma moeda verde no peito, cabelo castanho com topete, olhos grandes, acenando e sorrindo. Sem fotos, sem marcas d'água, texto em português do Brasil, legível quando impresso.
