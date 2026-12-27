@@ -12,6 +12,7 @@ html,body{margin:0;background:#FBFAF6;overflow:hidden}
 #stage *{box-sizing:border-box}
 </style></head><body><div id="stage"></div>
 <script src="data/tl.js"></script>
+<script src="data/boca.js"></script>
 <script>
 Promise.all(['800 40px Bricolage','700 40px Bricolage','400 40px Source','600 40px Source','700 40px Source'].map(f=>document.fonts.load(f,'ÁÉçãõ'))).then(()=>{
 const C = { verde: '#0E3B2C', creme: '#FBFAF6', verm: '#C8372D', verm2: '#E0533F', sol: '#5FD39A', amar: '#F4C95D' };
@@ -266,8 +267,8 @@ window.renderAt = t => {
   const up = expr === 'uau' ? -8 : expr === 'preoc' ? 0 : 0;
   B.brL.setAttribute('transform', expr === 'preoc' ? 'rotate(-12 96 72)' : `translate(0 ${up})`);
   B.brR.setAttribute('transform', expr === 'preoc' ? 'rotate(12 144 72)' : `translate(0 ${up})`);
-  const w = falando(t);
-  if (w) { const o = .35 + .65 * Math.abs(Math.sin((t - w.t0) * 22)); B.mouth.setAttribute('ry', (4 + 11 * o).toFixed(1)); B.mouth.setAttribute('rx', (11 + 3 * o).toFixed(1)); B.mouth.style.display = ''; B.smile.style.display = 'none'; }
+  const w = window.BOCA ? (BOCA[Math.min(BOCA.length - 1, Math.floor(t * 30))] > .06 ? 1 : 0) : falando(t);
+  if (w) { const o = window.BOCA ? BOCA[Math.min(BOCA.length - 1, Math.floor(t * 30))] : .35 + .65 * Math.abs(Math.sin((t - w.t0) * 22)); B.mouth.setAttribute('ry', (4 + 11 * o).toFixed(1)); B.mouth.setAttribute('rx', (11 + 3 * o).toFixed(1)); B.mouth.style.display = ''; B.smile.style.display = 'none'; }
   else if (expr === 'uau') { B.mouth.setAttribute('ry', 14); B.mouth.setAttribute('rx', 13); B.mouth.style.display = ''; B.smile.style.display = 'none'; }
   else { B.mouth.style.display = 'none'; B.smile.style.display = ''; B.smile.setAttribute('d', expr === 'preoc' ? 'M106 136 Q120 128 134 136' : 'M104 128 Q120 142 136 128'); }
   captions(t);

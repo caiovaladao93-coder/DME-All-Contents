@@ -1,0 +1,24 @@
+{
+  "voice_id": "UwBqabfIgmkKBSj6580V",
+  "voice_name": "Bonequinho Saindo do Vermelho",
+  "description": "Brazilian Portuguese male voice, young adult in his twenties, cheerful, friendly and energetic, a bit cartoonish like a fun animated mascot explaining money tips to a friend, bright smiling tone, clear diction, natural Brazilian accent from São Paulo, medium pitch, fast and lively pace.",
+  "takes": [
+    {"arquivo": "take1.mp3", "duracao_s": 32.32, "generation_id": "kakyauWGlPO3YEC5VsgR"},
+    {"arquivo": "take2.mp3", "duracao_s": 32.14, "generation_id": "XXW6qgwIFqP9PKbGrWQ9"},
+    {"arquivo": "take3.mp3", "duracao_s": 33.07, "generation_id": "mqns2tQgksFCtxoJGP6f"}
+  ],
+  "modelo e configurações usados": {
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "output_format": "mp3_44100_128",
+    "voice_design_model_id": "eleven_ttv_v4"
+  },
+  "previas": {
+    "baixadas": false,
+    "motivo": "prev1.mp3, prev2.mp3 e prev3.mp3 NÃO foram baixadas: a rede do ambiente bloqueia elevenlabsusercontent.com (403) e a API api.elevenlabs.io recusou a chave (401, invalid_api_key). A voz foi salva a partir da primeira prévia, como pedido.",
+    "generated_voice_ids": ["UwBqabfIgmkKBSj6580V", "fA9a3NQH41uXnMGBkByz", "pJScoRrx4c2jf8ro3FmU"]
+  },
+  "flow_id": "VQ3lbHCxIZJcEKesWHFI"
+}

@@ -1,55 +1,55 @@
-MARCAS · Desafio R$ 5 mil em 3 meses · 40.49 s · 30 fps
-Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+MARCAS · Desafio R$ 5 mil em 3 meses · 38.31 s · 30 fps
+Trilha original a 96 BPM com ducking sob a voz do bonequinho; mix final a -14 LUFS (pico -1,5 dBTP).
 
 CENAS E FALAS (entrada de cada trecho da narração)
 
-Cena 1 · gancho · 0.00–4.58 s
-    0.25–  2.03  Cinco mil reais em três meses.
-    2.41–  4.13  Começando em janeiro de 2027.
+Cena 1 · gancho · 0.00–5.36 s
+    0.25–  2.15  Cinco mil reais em três meses.
+    2.27–  4.91  Começando em janeiro de 2027.
 
-Cena 2 · tabela · 4.58–9.64 s
-    4.83–  6.20  O segredo é uma tabela
-    6.42–  7.65  com cem quadradinhos,
-    7.87–  9.19  numerados de um a cem.
+Cena 2 · tabela · 5.36–9.86 s
+    5.61–  6.83  O segredo é uma tabela
+    6.83–  8.01  com cem quadradinhos,
+    8.01–  9.12  numerados de um a cem.
 
-Cena 3 · deposito · 9.64–16.60 s
-    9.89– 11.43  Cada número é um depósito.
-   11.81– 12.90  O um vale um real.
-   13.28– 14.92  O cinquenta, cinquenta reais.
-   15.30– 16.15  E o maior, cem.
+Cena 3 · deposito · 9.86–15.86 s
+   10.11– 11.07  Cada número é um depósito.
+   11.16– 12.47  O um vale um real.
+   12.63– 13.99  O cinquenta, cinquenta reais.
+   14.14– 15.18  E o maior, cem.
 
-Cena 4 · soma · 16.60–21.60 s
-   16.85– 17.61  Marcou todos?
-   17.99– 20.36  Você juntou cinco mil e cinquenta reais.
+Cena 4 · soma · 15.86–20.86 s
+   16.11– 16.92  Marcou todos?
+   17.14– 19.50  Você juntou cinco mil e cinquenta reais.
 
-Cena 5 · ordem · 21.60–28.46 s
-   21.85– 23.58  E a ordem é você que escolhe.
-   23.96– 25.74  Dia apertado, marca um pequeno.
-   26.12– 28.01  Dia de salário, marca os grandes.
+Cena 5 · ordem · 20.86–26.86 s
+   21.11– 22.64  E a ordem é você que escolhe.
+   22.75– 24.30  Dia apertado, marca um pequeno.
+   24.46– 26.12  Dia de salário, marca os grandes.
 
-Cena 6 · conta · 28.46–32.96 s
-   28.71– 30.98  Dá uns cinquenta e seis reais por dia,
-   31.20– 32.33  de janeiro a março.
+Cena 6 · conta · 26.86–31.36 s
+   27.11– 29.02  Dá uns cinquenta e seis reais por dia,
+   29.15– 30.10  de janeiro a março.
 
-Cena 7 · cta · 32.96–40.49 s
-   33.21– 34.28  Comenta CINCO MIL
-   34.50– 37.17  que eu te mando a tabela pronta pra imprimir.
-   37.55– 40.04  E salva esse vídeo pra começar em janeiro.
+Cena 7 · cta · 31.36–38.01 s
+   31.61– 33.19  Comenta CINCO MIL
+   33.27– 34.63  que eu te mando a tabela pronta pra imprimir.
+   34.85– 37.56  E salva esse vídeo pra começar em janeiro.
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
   0.25  pop
-  4.58  entra o pulso leve (kick e shaker)
-  6.42  clique dos números
- 11.96  marca-texto marcando
- 13.48  marca-texto marcando
- 15.50  marca-texto marcando
- 16.60  melodia no agudo: a tabela se enche
- 16.75  notas subindo (onda verde)
- 18.19  sino: R$ 5.050
- 24.86  marca-texto marcando
- 27.02  marca-texto marcando
- 27.47  marca-texto marcando
- 32.96  textura só de piano e pad no CTA
- 33.16  folha entra (whoosh)
- 37.65  carimbo SALVA ESSE VÍDEO
+  5.36  entra o pulso leve (kick e shaker)
+  6.83  clique dos números
+ 11.31  marca-texto marcando
+ 12.83  marca-texto marcando
+ 14.34  marca-texto marcando
+ 15.86  melodia no agudo: a tabela se enche
+ 16.01  notas subindo (onda verde)
+ 17.34  sino: R$ 5.050
+ 23.65  marca-texto marcando
+ 25.36  marca-texto marcando
+ 25.81  marca-texto marcando
+ 31.36  textura só de piano e pad no CTA
+ 31.56  folha entra (whoosh)
+ 34.95  carimbo SALVA ESSE VÍDEO

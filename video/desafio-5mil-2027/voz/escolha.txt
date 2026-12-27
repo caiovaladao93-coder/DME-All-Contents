@@ -1,0 +1,4 @@
+Tomada escolhida: take2 (menor custo de alinhamento)
+  take1: custo 8.75, fronteiras casadas com pausa 14/18
+  take2: custo 5.63, fronteiras casadas com pausa 16/18
+  take3: custo 6.30, fronteiras casadas com pausa 15/18
