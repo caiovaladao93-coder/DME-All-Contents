@@ -22,7 +22,7 @@ O funil é este:
 1. **Vídeo grátis com valor real** (uma conta fácil, um desafio, um erro comum) → alcance e seguidores.
 2. **CTA de comentário** ("Comenta CINCO MIL que eu te mando a tabela") → o algoritmo entrega mais o vídeo e a pessoa entra no direct.
 3. **Material grátis no direct** (tabela, planilha, checklist) → gera confiança e lista de contatos.
-4. **Produto pago barato**: o **e-book com planilha** "passo a passo para sair da dívida", divulgado como "LINK NO PERFIL". Link de compra (Cakto): https://pay.cakto.com.br/tqabbbr_1562436
+4. **Produto pago barato**: o **e-book com planilha** "passo a passo para sair da dívida", divulgado como "LINK NO PERFIL".
 
 A renda vem do produto e dos contatos que o material grátis gera, não do vídeo em si.
 
@@ -57,7 +57,8 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 - **Visual:** fundo de papel quadriculado, a tabela se desenha, um marca-texto marca o 1, o 50 e o 100, uma onda verde pinta tudo até "R$ 5.050", e o CTA tem um botão "Comenta 5 MIL" e um carimbo "SALVA ESSE VÍDEO".
 - **Resultado:** muita gente gostou e está pedindo a tabela nos comentários e no direct.
 - **Material entregue a quem comenta:** a **tabela A4** para imprimir, com o bonequinho, os 100 quadradinhos com o valor em reais, "Como funciona", meta por mês, "Já juntei" e "Onde estou guardando".
-  - Download (Google Drive, só quem tem o link): https://drive.google.com/file/d/1Im8x_3UHIAFoP4F5AY5gobSHh8NXRBR5/view?usp=drivesdk
+  - **Link da tabela (o que vai no direct, pela Cakto):** https://pay.cakto.com.br/tqabbbr_1562436
+  - Cópia do PDF no Google Drive (reserva, só quem tem o link): https://drive.google.com/file/d/1Im8x_3UHIAFoP4F5AY5gobSHh8NXRBR5/view?usp=drivesdk
   - Pasta: https://drive.google.com/drive/folders/1XgPHWFtUN6SssxcTWck42Q8RH9HLF5Nh
   - Também existe uma versão PNG da tabela, para mandar como imagem no direct.
 
