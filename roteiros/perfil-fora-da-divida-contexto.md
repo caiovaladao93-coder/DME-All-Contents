@@ -65,7 +65,7 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 ### "Desafio R$ 2 mil em 2 meses" (janeiro e fevereiro de 2027)
 
 - Mesmo formato do desafio de 5 mil, para quem acha 5 mil muito: **63 quadradinhos de 1 a 63 = R$ 2.016**, cerca de **R$ 34 por dia** em 59 dias. CTA: "Comenta DOIS MIL".
-- Vídeo de 41 s narrado pelo bonequinho, capa e tabela A4 prontas (`video/desafio-2mil-2027/out/`). Falta subir a tabela e criar o link de entrega.
+- Vídeo de 41 s narrado pelo bonequinho, capa e tabela A4 prontas (`video/desafio-2mil-2027/out/`). Tabela no Google Drive (qualquer pessoa com o link): https://drive.google.com/file/d/1B8Cd2ZNKbzBVJMpAA2mBMw-9uD8ivijy/view?usp=drivesdk (pasta: https://drive.google.com/drive/folders/1jOm5KoSztTcED8dTh5v--g3ozBipCfci).
 
 ## 5. Regras de conteúdo (o que fazemos e o que evitamos)
 
