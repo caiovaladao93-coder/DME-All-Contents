@@ -22,7 +22,7 @@ O funil é este:
 1. **Vídeo grátis com valor real** (uma conta fácil, um desafio, um erro comum) → alcance e seguidores.
 2. **CTA de comentário** ("Comenta CINCO MIL que eu te mando a tabela") → o algoritmo entrega mais o vídeo e a pessoa entra no direct.
 3. **Material grátis no direct** (tabela, planilha, checklist) → gera confiança e lista de contatos.
-4. **Produto pago barato**: o **e-book com planilha** "passo a passo para sair da dívida", divulgado como "LINK NO PERFIL".
+4. **Produto pago barato**: o **e-book com planilha** "passo a passo para sair da dívida", divulgado como "LINK NO PERFIL". Link de compra (Cakto): https://pay.cakto.com.br/tqabbbr_1562436
 
 A renda vem do produto e dos contatos que o material grátis gera, não do vídeo em si.
 
