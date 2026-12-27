@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:'Bricolage';font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:'Source';font-weight:400;src:url(fonts/source-sans-3-latin-400-normal.woff2)}
+@font-face{font-family:'Source';font-weight:700;src:url(fonts/source-sans-3-latin-700-normal.woff2)}
+@page{size:A4;margin:0}body{margin:0;font-family:Source;color:#0E3B2C}
+.p{width:210mm;height:297mm;box-sizing:border-box;padding:13mm 22mm 10mm;display:flex;flex-direction:column}
+h1{font:800 34pt/1 Bricolage;margin:0;letter-spacing:-.02em}h1 span{color:#C8372D}
+.sub{font:700 14pt Source;margin:3mm 0 6mm}
+.g{display:grid;grid-template-columns:repeat(10,1fr);gap:1.8mm}
+.c{aspect-ratio:1;border:.6mm solid #0E3B2C;border-radius:2.5mm;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 17pt Bricolage}
+.c small{font:400 7pt Source;opacity:.7;margin-top:.5mm}
+.row{display:flex;gap:6mm;margin-top:5mm;font-size:10.5pt}.box{flex:1;border:.5mm solid #0E3B2C;border-radius:3mm;padding:3mm 4mm}
+.box b{display:block;font:800 13pt Bricolage;margin-bottom:1mm}
+.line{border-bottom:.3mm solid #0E3B2C;height:7mm}
+.f{margin-top:auto;font-size:8.5pt;opacity:.75}
+</style></head><body><div class="p">
+<h1>R$ 5 MIL <span>EM 3 MESES</span></h1>
+<div class="sub">Desafio janeiro a março de 2027 · Depositou? Marca o quadradinho.</div>
+<div class="g" id="g"></div>
+<div class="row">
+ <div class="box"><b>Como funciona</b>Cada número é um depósito em reais. Escolha a ordem: dia apertado, um número pequeno; dia de salário, os grandes. Marcou os 100, juntou R$&nbsp;5.050.</div>
+ <div class="box"><b>Meta por mês</b>Janeiro: R$ <span style="display:inline-block;width:22mm" class="line"></span><br>Fevereiro: R$ <span style="display:inline-block;width:22mm" class="line"></span><br>Março: R$ <span style="display:inline-block;width:22mm" class="line"></span></div>
+</div>
+<div class="row"><div class="box"><b>Já juntei</b><div class="line"></div></div><div class="box"><b>Onde estou guardando</b><div class="line"></div></div></div>
+<div class="f">Ritmo médio: cerca de R$ 56 por dia em 90 dias. Guarde o dinheiro numa conta separada, que você não use no dia a dia. Saindo do Vermelho.</div>
+</div><script>
+let s='';for(let n=1;n<=100;n++)s+=`<div class="c">${n}<small>R$ ${n}</small></div>`;document.getElementById('g').innerHTML=s;</script></body></html>

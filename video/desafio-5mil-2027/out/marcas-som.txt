@@ -1,0 +1,55 @@
+MARCAS · Desafio R$ 5 mil em 3 meses · 40.49 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–4.58 s
+    0.25–  2.03  Cinco mil reais em três meses.
+    2.41–  4.13  Começando em janeiro de 2027.
+
+Cena 2 · tabela · 4.58–9.64 s
+    4.83–  6.20  O segredo é uma tabela
+    6.42–  7.65  com cem quadradinhos,
+    7.87–  9.19  numerados de um a cem.
+
+Cena 3 · deposito · 9.64–16.60 s
+    9.89– 11.43  Cada número é um depósito.
+   11.81– 12.90  O um vale um real.
+   13.28– 14.92  O cinquenta, cinquenta reais.
+   15.30– 16.15  E o maior, cem.
+
+Cena 4 · soma · 16.60–21.60 s
+   16.85– 17.61  Marcou todos?
+   17.99– 20.36  Você juntou cinco mil e cinquenta reais.
+
+Cena 5 · ordem · 21.60–28.46 s
+   21.85– 23.58  E a ordem é você que escolhe.
+   23.96– 25.74  Dia apertado, marca um pequeno.
+   26.12– 28.01  Dia de salário, marca os grandes.
+
+Cena 6 · conta · 28.46–32.96 s
+   28.71– 30.98  Dá uns cinquenta e seis reais por dia,
+   31.20– 32.33  de janeiro a março.
+
+Cena 7 · cta · 32.96–40.49 s
+   33.21– 34.28  Comenta CINCO MIL
+   34.50– 37.17  que eu te mando a tabela pronta pra imprimir.
+   37.55– 40.04  E salva esse vídeo pra começar em janeiro.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  4.58  entra o pulso leve (kick e shaker)
+  6.42  clique dos números
+ 11.96  marca-texto marcando
+ 13.48  marca-texto marcando
+ 15.50  marca-texto marcando
+ 16.60  melodia no agudo: a tabela se enche
+ 16.75  notas subindo (onda verde)
+ 18.19  sino: R$ 5.050
+ 24.86  marca-texto marcando
+ 27.02  marca-texto marcando
+ 27.47  marca-texto marcando
+ 32.96  textura só de piano e pad no CTA
+ 33.16  folha entra (whoosh)
+ 37.65  carimbo SALVA ESSE VÍDEO
