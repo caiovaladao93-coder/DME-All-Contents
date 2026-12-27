@@ -32,7 +32,7 @@ const EV = [];   // eventos de som (tempo, tipo) lidos pelo script da trilha
 const ev = (t, k) => EV.push([+t.toFixed(3), k]);
 
 // ---------- fixos: perfil e título do desafio ----------
-const perfil = el('div', `left:90px;top:200px;padding:9px 20px 8px;border:2.5px solid ${C.verde};border-radius:40px;font:800 28px 'Bricolage';letter-spacing:.07em;color:${C.verde}`, 'SAINDO DO VERMELHO');
+const perfil = el('div', `left:90px;top:200px;padding:9px 20px 8px;border:2.5px solid ${C.verde};border-radius:40px;font:800 28px 'Bricolage';letter-spacing:.07em;color:${C.verde}`, 'FORA DÍVIDA');
 const head = el('div', `left:90px;top:300px;transform-origin:0 0`,
   `<div style="font:800 80px/1 Bricolage;color:${C.verde};letter-spacing:-.02em;white-space:nowrap">R$ 5 MIL <span style="color:${C.verm}">EM 3 MESES</span></div>
    <div style="margin-top:12px;font:700 48px Source;color:${C.verde};opacity:.85">janeiro a março de 2027</div>`);

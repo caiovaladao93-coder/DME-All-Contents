@@ -1,8 +1,8 @@
-# Perfil de educação financeira ("Saindo do Vermelho"): resumo para continuar o trabalho em outra conversa
+# Perfil "Fora Dívida": resumo para continuar o trabalho em outra conversa
 
 > **Para quem vai ler (pessoa ou IA):** este arquivo resume o perfil, o que já foi produzido e como trabalhamos. Use como contexto antes de sugerir roteiros, legendas, respostas de direct ou próximos vídeos.
 >
-> **Nome:** nos vídeos e nas capas, o perfil se chama **"Saindo do Vermelho"**. Se o nome do perfil for outro (por exemplo, "Fora da Dívida"), basta trocar o nome; o resto continua valendo.
+> **Nome do perfil: Fora Dívida.** "Saindo do Vermelho" foi o nome provisório usado nos primeiros vídeos (selo das Partes 1 e 2, nome da voz na ElevenLabs e rodapé da tabela já enviada). O selo do vídeo do Desafio já foi trocado para "FORA DÍVIDA".
 
 ---
 
@@ -32,7 +32,7 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 - **Fontes:** Bricolage Grotesque ExtraBold (títulos) e Source Sans 3 (textos). As duas têm licença livre (OFL).
 - **Regras de tela:** título com 80 px ou mais, no máximo 2 linhas curtas por vez, ícones de linha simples, sem emojis. Nada nos 250 px de baixo nem nos 150 px da direita, porque ali ficam a interface do TikTok e do Reels.
 - **Mascote (novo):** o **bonequinho**, um rapaz desenhado em traço verde-escuro, de moletom amarelo com uma moeda verde no peito, cabelo castanho com topete e olhos grandes. Ele fala, pisca, aponta para os números, comemora e acena. Foi criado para o perfil; não é cópia de personagem de outro perfil.
-- **Voz do bonequinho:** voz própria criada na ElevenLabs (Voice Design), **"Bonequinho Saindo do Vermelho"**, masculina, jovem, alegre, sotaque brasileiro. ID `UwBqabfIgmkKBSj6580V`, modelo `eleven_multilingual_v2`, stability 0.45, similarity 0.8, style 0.3.
+- **Voz do bonequinho:** voz própria criada na ElevenLabs (Voice Design), **"Bonequinho Saindo do Vermelho"** (nome antigo, mas é a mesma voz do mascote do Fora Dívida), masculina, jovem, alegre, sotaque brasileiro. ID `UwBqabfIgmkKBSj6580V`, modelo `eleven_multilingual_v2`, stability 0.45, similarity 0.8, style 0.3.
 
 ## 4. O que já foi produzido
 
@@ -88,6 +88,7 @@ O **bonequinho** pode virar o apresentador fixo de todos esses vídeos, com a me
 
 ## 7. Próximos passos em aberto
 
-- Responder quem comentou "CINCO MIL" com a tabela (falta uma mensagem padrão de direct com agradecimento, o link da tabela e o convite para o e-book).
+- Responder quem comentou "CINCO MIL" com a tabela. As mensagens prontas (principal, curta, resposta no comentário e acompanhamento depois de 7 dias) estão em `roteiros/fora-divida-mensagem-direct.md`.
+- Trocar "Saindo do Vermelho" por "Fora Dívida" no selo das Partes 1 e 2 e no rodapé da tabela do Drive. Para trocar o arquivo do Drive, é preciso subir um novo, e o link muda.
 - Gravar ou gerar a voz das Partes 1 e 2 da série (o texto está pronto).
 - Definir o próximo vídeo da lista acima. A sugestão é uma continuação do desafio, aproveitando o público que chegou.

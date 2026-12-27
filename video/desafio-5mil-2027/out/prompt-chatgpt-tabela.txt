@@ -11,6 +11,6 @@ Abaixo da grade, quatro caixas com contorno verde-escuro:
 3. "Já juntei" com uma linha em branco.
 4. "Onde estou guardando" com uma linha em branco.
 
-Rodapé pequeno: "Ritmo médio: cerca de R$ 56 por dia em 90 dias. Saindo do Vermelho."
+Rodapé pequeno: "Ritmo médio: cerca de R$ 56 por dia em 90 dias. Fora Dívida."
 
 Estilo: limpo, moderno e amigável, fundo branco, cores verde-escuro (#0E3B2C), vermelho (#C8372D), verde-claro (#5FD39A) e amarelo (#F4C95D) só em detalhes. No canto superior direito, um bonequinho simples em traço verde-escuro: rapaz de moletom amarelo com uma moeda verde no peito, cabelo castanho com topete, olhos grandes, acenando e sorrindo. Sem fotos, sem marcas d'água, texto em português do Brasil, legível quando impresso.
