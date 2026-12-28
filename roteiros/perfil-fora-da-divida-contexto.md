@@ -74,7 +74,7 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 
 ### Kit Desafios 2027 (produto)
 
-- Pacote com a **planilha inteligente** (Excel/Google Planilhas: registra depósitos, pinta a tabela sozinha, mostra quanto falta, quanto guardar por dia e se está no ritmo) e as **4 tabelas** (2, 5, 10 e 20 mil). Arquivos em `produtos/kit-desafios-2027/`.
+- Pacote com a **planilha inteligente** (Excel/Google Planilhas: registra depósitos, pinta a tabela sozinha, mostra quanto falta, quanto guardar por dia e se está no ritmo) e as **4 tabelas** (2, 5, 10 e 20 mil). Arquivos em `produtos/kit-desafios-2027/`. Pasta do kit no Drive (só quem tem o link, leitura): https://drive.google.com/drive/folders/1XJ1ZskbS2EqQo1hJPCwyCuQlUPGLGnYg
 - **Desafio R$ 20 mil em 12 meses** (janeiro a dezembro de 2027): 100 quadradinhos de 4 em 4 reais (R$ 4 a R$ 400) = R$ 20.200, cerca de R$ 55 por dia. Por enquanto só a tabela; o vídeo fica para depois.
 
 ## 5. Regras de conteúdo (o que fazemos e o que evitamos)

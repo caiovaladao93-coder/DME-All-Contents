@@ -21,3 +21,8 @@ O de 20 mil é novo (só a tabela; o vídeo fica para depois).
 ## Como regenerar
 - Planilha: `python3 fonte/planilha.py` (openpyxl). Conferida com recálculo no LibreOffice: 0 erros, e testada com depósitos de exemplo (repetido, fora da tabela, sem data, desafio em andamento).
 - Tabela de 20 mil: `fonte/tabela-20mil.html` → PDF pelo Playwright (A4, `printBackground`). As outras vêm de `video/desafio-*/out/`.
+
+## Drive (acesso só para quem tem o link, somente leitura)
+- Pasta do kit: https://drive.google.com/drive/folders/1XJ1ZskbS2EqQo1hJPCwyCuQlUPGLGnYg
+- Planilha: https://drive.google.com/file/d/1fqfI-BpsCVNpJAXtkMBE1I3cwF2Oxm2F/view?usp=drivesdk
+- Tabelas: 2 mil https://drive.google.com/file/d/1cYXv31d_XLvSInOjBYjaC_pZ3qCBEQcs/view · 5 mil https://drive.google.com/file/d/1MAMYL-OxRdrr8HDvCMjNmTWB4BA6yaWb/view · 10 mil https://drive.google.com/file/d/1mONZTz6Nm0DB_-TnpQEBy1qELRaNnyRa/view · 20 mil https://drive.google.com/file/d/1BcKRAJv9ZJlr3RKIPBWrdoqiF_tLMKFw/view
