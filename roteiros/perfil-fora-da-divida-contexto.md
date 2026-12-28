@@ -72,6 +72,11 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 - 100 quadradinhos **de 2 em 2 reais** (R$ 2 a R$ 200) = **R$ 10.100**, cerca de **R$ 56 por dia** em 181 dias (o mesmo ritmo do desafio de 5 mil, por mais tempo). CTA: "link da bio" + "salva esse vídeo" + "segue o perfil pra não perder o próximo desafio" + "comenta EU TOPO" (palavra de comentário para engajar e puxar conversa no direct).
 - Vídeo de 43,7 s, capa e tabela A4 em `video/desafio-10mil-2027/out/`. Tabela no Drive (qualquer pessoa com o link, só leitura): pasta https://drive.google.com/drive/folders/1z-3EbmcAVJbHF4chf0yatcWasZxOGTfV · PDF https://drive.google.com/file/d/1WVhIyw4OhS35RgAefzWY9V50TJR_Rrdk/view?usp=drivesdk
 
+### Kit Desafios 2027 (produto)
+
+- Pacote com a **planilha inteligente** (Excel/Google Planilhas: registra depósitos, pinta a tabela sozinha, mostra quanto falta, quanto guardar por dia e se está no ritmo) e as **4 tabelas** (2, 5, 10 e 20 mil). Arquivos em `produtos/kit-desafios-2027/`.
+- **Desafio R$ 20 mil em 12 meses** (janeiro a dezembro de 2027): 100 quadradinhos de 4 em 4 reais (R$ 4 a R$ 400) = R$ 20.200, cerca de R$ 55 por dia. Por enquanto só a tabela; o vídeo fica para depois.
+
 ## 5. Regras de conteúdo (o que fazemos e o que evitamos)
 
 - **Fazemos:** contas simples e verdadeiras, exemplos com números redondos, desafio prático, linguagem do dia a dia, CTA de comentário com palavra-chave, material grátis útil.
