@@ -2,24 +2,53 @@
 @font-face{font-family:'Source';font-weight:400;src:url(../fonte/fonts/source-sans-3-latin-400-normal.woff2)}
 @font-face{font-family:'Source';font-weight:700;src:url(../fonte/fonts/source-sans-3-latin-700-normal.woff2)}
 html,body{margin:0}
-#s{position:relative;width:1600px;height:900px;overflow:hidden;background:#FBFAF6;color:#0E3B2C;font-family:Source;
- background-image:linear-gradient(rgba(14,59,44,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(14,59,44,.06) 2px,transparent 2px);background-size:60px 60px}
+#s{position:relative;width:1600px;height:900px;overflow:hidden;background:#0E3B2C;color:#FBFAF6;font-family:Source;
+ background-image:linear-gradient(rgba(251,250,246,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(251,250,246,.05) 2px,transparent 2px);background-size:60px 60px}
 .a{position:absolute}
-.badge{left:90px;top:80px;border:4px solid #0E3B2C;border-radius:40px;padding:6px 24px;font:800 28px Bricolage;letter-spacing:.06em}
-.k{left:92px;top:160px;font:800 40px Bricolage;color:#C8372D;letter-spacing:.02em}
-h1{position:absolute;left:86px;top:210px;margin:0;font:800 118px/.95 Bricolage;letter-spacing:-.03em;width:860px}
-h1 span{color:#C8372D}
-ul{position:absolute;left:92px;margin:0;padding:0;list-style:none;font:700 40px/1.2 Source;width:820px}
-li{display:flex;align-items:center;gap:18px;margin-bottom:14px}
-li i{flex:none;width:40px;height:40px;border-radius:10px;background:#5FD39A;border:4px solid #0E3B2C;box-sizing:border-box;position:relative}
-li i:after{content:'';position:absolute;left:9px;top:3px;width:10px;height:18px;border:solid #0E3B2C;border-width:0 5px 5px 0;transform:rotate(45deg)}
-.tag{left:90px;bottom:70px;background:#F4C95D;border-radius:40px;padding:14px 32px;font:800 34px Bricolage;box-shadow:0 10px 24px rgba(14,59,44,.2)}
-.sheet{position:absolute;background:#fff;border-radius:12px;box-shadow:18px 26px 50px rgba(14,59,44,.3);transform-origin:50% 50%}
+.badge{left:90px;top:70px;border:4px solid #FBFAF6;border-radius:40px;padding:6px 24px;font:800 28px Bricolage;letter-spacing:.06em}
+.k{left:92px;top:150px;font:800 40px Bricolage;color:#5FD39A;letter-spacing:.03em}
+h1{position:absolute;left:86px;top:198px;margin:0;font:800 124px/.95 Bricolage;letter-spacing:-.03em;white-space:nowrap}
+h1 span{color:#F4C95D}
+.hl{position:absolute;height:16px;background:#C8372D;border-radius:8px;transform:rotate(-1.2deg);z-index:0}
+ul{position:absolute;left:92px;margin:0;padding:0;list-style:none;font:700 40px/1.2 Source}
+li{display:flex;align-items:center;gap:20px;margin-bottom:16px}
+li i{flex:none;width:44px;height:44px;border-radius:11px;background:#5FD39A;position:relative}
+li i:after{content:'';position:absolute;left:14px;top:5px;width:11px;height:21px;border:solid #0E3B2C;border-width:0 6px 6px 0;transform:rotate(45deg)}
+.tag{left:90px;bottom:64px;background:#F4C95D;color:#0E3B2C;border-radius:44px;padding:16px 36px;font:800 36px Bricolage;box-shadow:0 10px 0 #C79A2E}
+.spot{left:900px;top:40px;width:820px;height:820px;border-radius:50%;background:#FBFAF6}
+.ring{left:880px;top:20px;width:860px;height:860px;border-radius:50%;border:4px dashed rgba(244,201,93,.7);box-sizing:border-box}
+.sheet{position:absolute;background:#fff;border-radius:12px;box-shadow:16px 24px 44px rgba(14,59,44,.35)}
 .sheet img{width:100%;display:block;border-radius:12px}
-.win{position:absolute;border-radius:16px;background:#fff;box-shadow:18px 28px 60px rgba(14,59,44,.35);overflow:hidden;border:4px solid #0E3B2C}
-.win .bar{height:36px;background:#0E3B2C;display:flex;align-items:center;gap:9px;padding-left:16px;color:#FBFAF6;font:700 20px Source}
+.win{position:absolute;border-radius:16px;background:#fff;box-shadow:16px 24px 50px rgba(14,59,44,.4);overflow:hidden;border:4px solid #0E3B2C}
+.win .bar{height:34px;background:#0E3B2C;display:flex;align-items:center;gap:9px;padding-left:16px;color:#FBFAF6;font:700 19px Source}
 .win .bar i{width:12px;height:12px;border-radius:50%;background:#5FD39A;display:inline-block}
 .win img{display:block;width:100%}
-.selo{width:200px;height:200px;border-radius:50%;background:#C8372D;color:#FBFAF6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:800 30px/1.05 Bricolage;transform:rotate(-12deg);box-shadow:0 12px 28px rgba(14,59,44,.25);z-index:3}
-.selo b{font-size:52px;display:block;letter-spacing:-.02em}
-.nota{right:60px;bottom:24px;font:400 20px Source;opacity:.55}</style></head><body><div id="s"><div class="a badge">FORA DÍVIDA</div><div class="a k">TABELA DESAFIO</div><h1>R$ 5 MIL<br><span>EM 3 MESES</span></h1><ul style="top:470px"><li><i></i>100 quadradinhos, de R$ 1 a R$ 100</li><li><i></i>Janeiro a março de 2027</li><li><i></i>Cerca de R$ 56 por dia</li></ul><div class="a tag">PDF A4 pronto pra imprimir</div><div class="sheet" style="left:1010px;top:90px;width:470px;transform:rotate(6deg)"><img src="../capa/t5.png"></div><div class="a selo" style="left:900px;top:600px"><b>5.050</b>reais</div><div class="a nota">Produto digital · imagem ilustrativa</div></div></body></html>
+.selo{width:190px;height:190px;border-radius:50%;background:#C8372D;color:#FBFAF6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:800 28px/1.05 Bricolage;transform:rotate(-12deg);box-shadow:0 10px 0 #8E2219;z-index:5;border:5px solid #FBFAF6}
+.selo b{font-size:48px;display:block;letter-spacing:-.02em}
+.bal{z-index:6;background:#fff;color:#0E3B2C;border:5px solid #0E3B2C;border-radius:30px;padding:16px 26px;font:800 32px/1.1 Bricolage;box-shadow:8px 8px 0 #F4C95D;white-space:nowrap}
+.bal:after{content:'';position:absolute;bottom:-26px;width:34px;height:34px;background:#fff;border-right:5px solid #0E3B2C;border-bottom:5px solid #0E3B2C;transform:rotate(45deg) skew(10deg,10deg)}
+.bal.r:after{right:60px}.bal.l:after{left:50px}
+.masc{z-index:4;filter:drop-shadow(10px 14px 0 rgba(14,59,44,.18))}
+.q{position:absolute;border-radius:9px;box-sizing:border-box}
+.nota{right:40px;bottom:16px;font:400 19px Source;color:#0E3B2C;opacity:.6;z-index:7}</style></head><body><div id="s"><div class="a ring"></div><div class="a spot"></div><div class="a badge">FORA DÍVIDA</div><div class="q" style="left:700px;top:60px;width:46px;height:46px;border:4px solid rgba(251,250,246,.35);transform:rotate(8deg);z-index:1"></div><div class="q" style="left:780px;top:120px;width:34px;height:34px;background:#5FD39A;border:4px solid #0E3B2C;transform:rotate(-10deg);z-index:1;display:flex;align-items:center;justify-content:center;font:800 14px Bricolage;color:#0E3B2C"></div><div class="q" style="left:40px;top:520px;width:30px;height:30px;border:4px solid rgba(251,250,246,.35);transform:rotate(12deg);z-index:1"></div><div class="q" style="left:560px;top:660px;width:38px;height:38px;border:4px solid rgba(251,250,246,.35);transform:rotate(-6deg);z-index:1"></div><div class="q" style="left:480px;top:730px;width:30px;height:30px;background:#5FD39A;border:4px solid #0E3B2C;transform:rotate(14deg);z-index:1;display:flex;align-items:center;justify-content:center;font:800 13px Bricolage;color:#0E3B2C"></div><div class="q" style="left:1530px;top:760px;width:40px;height:40px;border:4px solid rgba(251,250,246,.35);transform:rotate(-12deg);z-index:1"></div><div class="q" style="left:840px;top:820px;width:34px;height:34px;border:4px solid rgba(251,250,246,.35);transform:rotate(6deg);z-index:1"></div><svg class="a" style="left:760px;top:30px;z-index:3" width="44" height="44" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#F4C95D"/></svg><svg class="a" style="left:1500px;top:90px;z-index:3" width="40" height="40" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#5FD39A"/></svg><svg class="a" style="left:830px;top:400px;z-index:3" width="30" height="30" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#F4C95D"/></svg><svg class="a" style="left:1540px;top:560px;z-index:3" width="34" height="34" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#F4C95D"/></svg><svg class="a" style="left:40px;top:450px;z-index:3" width="26" height="26" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#5FD39A"/></svg><div class="a k">TABELA DESAFIO</div><div class="hl" style="left:84px;top:432px;width:560px"></div><h1 style="z-index:1">R$ 5 MIL<br><span>EM 3 MESES</span></h1><ul style="top:470px"><li><i></i>100 quadradinhos, de R$ 1 a R$ 100</li><li><i></i>Janeiro a março de 2027</li><li><i></i>Cerca de R$ 56 por dia</li></ul><div class="a tag">PDF A4 pronto pra imprimir</div><svg class="a" style="left:640px;top:690px;z-index:6" width="300" height="150" viewBox="0 0 300 150" fill="none" stroke="#F4C95D" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"><path d="M10 120 Q120 150 200 80 T290 20"/></svg><svg class="a" style="left:900px;top:684px;z-index:6" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#F4C95D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30 L32 14 L34 42"/></svg><div class="sheet" style="left:1150px;top:130px;width:390px;transform:rotate(7deg);z-index:2"><img src="../capa/t5.png"></div><div class="q" style="left:1180px;top:640px;width:64px;height:64px;background:#5FD39A;border:4px solid #0E3B2C;transform:rotate(-8deg);z-index:3;display:flex;align-items:center;justify-content:center;font:800 27px Bricolage;color:#0E3B2C">✓</div><svg class="a" style="left:1440px;top:650px;z-index:4;transform:rotate(12deg)" width="96" height="96" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" fill="#F4C95D" stroke="#0E3B2C" stroke-width="5"/><circle cx="30" cy="30" r="17" fill="none" stroke="#C79A2E" stroke-width="3"/><text x="30" y="41" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="30" fill="#0E3B2C">$</text></svg><svg class="a" style="left:1510px;top:600px;z-index:3;transform:rotate(-18deg)" width="64" height="64" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" fill="#F4C95D" stroke="#0E3B2C" stroke-width="5"/><circle cx="30" cy="30" r="17" fill="none" stroke="#C79A2E" stroke-width="3"/><text x="30" y="41" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="30" fill="#0E3B2C">$</text></svg><div class="a masc" style="left:985px;top:300px;width:269px;height:560px;"><svg width="100%" height="100%" viewBox="0 0 240 500" fill="none" stroke="#0E3B2C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" style="overflow:visible">
+ <g >
+  <rect x="86" y="318" width="30" height="128" rx="12" fill="#0E3B2C"/><rect x="124" y="318" width="30" height="128" rx="12" fill="#0E3B2C"/>
+  <path d="M74 452 Q74 436 100 436 L118 436 L118 462 L80 462 Q74 462 74 452Z" fill="#fff"/><path d="M166 452 Q166 436 140 436 L122 436 L122 462 L160 462 Q166 462 166 452Z" fill="#fff"/>
+  <g  transform="rotate(8 82 186)"><rect x="66" y="176" width="32" height="118" rx="16" fill="#F4C95D"/><circle cx="82" cy="300" r="17" fill="#EDBE93"/></g>
+  <g  transform="rotate(-150 158 186)"><rect x="142" y="176" width="32" height="118" rx="16" fill="#F4C95D"/><circle cx="158" cy="300" r="17" fill="#EDBE93"/></g>
+  <path d="M72 200 Q72 164 120 164 Q168 164 168 200 L168 318 Q168 334 152 334 L88 334 Q72 334 72 318Z" fill="#F4C95D"/>
+  <path d="M100 166 Q120 190 140 166" fill="#FBFAF6"/><line x1="96" y1="262" x2="144" y2="262" stroke-width="5"/>
+  <circle cx="120" cy="290" r="15" fill="#5FD39A" stroke-width="5"/><text x="120" y="298" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="22" fill="#0E3B2C" stroke="none">$</text>
+  <g id="hd">
+   <rect x="108" y="140" width="24" height="30" fill="#EDBE93"/>
+   <ellipse cx="120" cy="92" rx="62" ry="66" fill="#EDBE93"/>
+   <path d="M60 86 Q58 30 112 24 Q150 18 172 46 Q182 62 180 86 Q170 58 140 54 Q150 40 128 36 Q112 58 60 86Z" fill="#3B2A1E"/>
+   <ellipse cx="57" cy="100" rx="9" ry="13" fill="#EDBE93"/><ellipse cx="183" cy="100" rx="9" ry="13" fill="#EDBE93"/>
+   <g id="eyes"><g id="eL"><ellipse cx="96" cy="98" rx="14" ry="17" fill="#fff" stroke-width="5"/><circle class="pu" cx="98" cy="100" r="7" fill="#0E3B2C" stroke="none"/></g>
+   <g id="eR"><ellipse cx="144" cy="98" rx="14" ry="17" fill="#fff" stroke-width="5"/><circle class="pu" cx="146" cy="100" r="7" fill="#0E3B2C" stroke="none"/></g></g>
+   <path id="brL" d="M82 74 Q96 66 108 72" stroke-width="6"/><path id="brR" d="M132 72 Q144 66 158 74" stroke-width="6"/>
+   <ellipse cx="78" cy="124" rx="10" ry="6" fill="#E0533F" stroke="none" opacity=".35"/><ellipse cx="162" cy="124" rx="10" ry="6" fill="#E0533F" stroke="none" opacity=".35"/>
+   
+   <path d="M104 128 Q120 142 136 128" stroke-width="6"/>
+  </g>
+ </g></svg></div><div class="a bal r" style="left:900px;top:150px">Marcou, juntou!</div><div class="a selo" style="left:1360px;top:40px"><b>5.050</b>reais</div><div class="a nota">Produto digital · imagem ilustrativa</div></div></body></html>

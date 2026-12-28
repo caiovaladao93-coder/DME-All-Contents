@@ -32,4 +32,4 @@ O de 20 mil é novo (só a tabela; o vídeo fica para depois).
 - Montadas em HTML (`capa/capa-*.html`) com as tabelas reais e uma captura da planilha com depósitos de exemplo (selo "imagem ilustrativa"). Para regerar: abrir no Playwright a 1080 px de largura e `deviceScaleFactor: 2`.
 
 ## Banners do checkout (Cakto)
-- `checkout/banner-tabela-2mil.png`, `banner-tabela-5mil.png`, `banner-tabela-10mil.png` e `banner-kit-desafio-2027.png` (16:9, 1600 × 900), para o espaço de imagem acima do formulário do checkout. Fonte em `checkout/*.html` (Playwright a 1600 × 900).
+- `checkout/banner-tabela-2mil.png`, `banner-tabela-5mil.png`, `banner-tabela-10mil.png` e `banner-kit-desafio-2027.png` (16:9, 1600 × 900), para o espaço de imagem acima do formulário do checkout. Versão 2: fundo verde, bonequinho com balão de fala, moedas, quadradinhos e brilhos. Gerados por `python3 checkout/gerar.py` (HTML) e Playwright a 1600 × 900.
