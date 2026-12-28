@@ -33,3 +33,4 @@ O de 20 mil é novo (só a tabela; o vídeo fica para depois).
 
 ## Banners do checkout (Cakto)
 - `checkout/banner-tabela-2mil.png`, `banner-tabela-5mil.png`, `banner-tabela-10mil.png` e `banner-kit-desafio-2027.png` (16:9, 1600 × 900), para o espaço de imagem acima do formulário do checkout. Versão 2: fundo verde, bonequinho com balão de fala, moedas, quadradinhos e brilhos. Gerados por `python3 checkout/gerar.py` (HTML) e Playwright a 1600 × 900.
+- Capas quadradas das tabelas avulsas (2160 × 2160): `capa/capa-tabela-2mil.png`, `capa-tabela-5mil.png` e `capa-tabela-10mil.png`, geradas por `python3 capa/gerar_tabelas.py` + Playwright (1080 px, `deviceScaleFactor: 2`).
