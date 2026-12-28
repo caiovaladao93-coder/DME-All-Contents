@@ -1,0 +1,1 @@
+Tomada escolhida: take2 (ritmo médio entre as 3; tempos de palavra da ElevenLabs em voz/take2-palavras.json)

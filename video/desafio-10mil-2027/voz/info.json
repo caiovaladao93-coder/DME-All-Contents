@@ -1,0 +1,11 @@
+{
+  "voice_id": "UwBqabfIgmkKBSj6580V",
+  "voice_name": "Bonequinho Saindo do Vermelho (mascote do Fora Dívida)",
+  "takes": [
+    {"generation_id": "Dajcn8ZtcW6G4ChHke8x", "duracao_s": 30.33, "nota": "corrida, não baixada"},
+    {"arquivo": "take2.mp3", "generation_id": "Ib2H8tX9kr2VNya9i5Ef", "duracao_s": 32.04, "escolhida": true},
+    {"generation_id": "CxHxkLFwJsXeq1acW1Uj", "duracao_s": 33.11, "nota": "mais lenta, não baixada"}
+  ],
+  "modelo e configurações usados": {"model_id": "eleven_multilingual_v2", "stability": 0.45, "similarity_boost": 0.8, "style": 0.3},
+  "flow_id": "py7kI6ldQuQb44Lb8Shc"
+}

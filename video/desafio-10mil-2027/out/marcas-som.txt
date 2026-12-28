@@ -1,0 +1,55 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 39.68 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–5.26 s
+    0.25–  2.19  Dez mil reais em seis meses.
+    2.22–  4.81  Começando em janeiro de 2027.
+
+Cena 2 · tabela · 5.26–10.84 s
+    5.51–  6.69  O segredo é uma tabela
+    6.73–  8.03  com cem quadradinhos,
+    8.10– 10.39  do dois ao duzentos, de dois em dois.
+
+Cena 3 · deposito · 10.84–17.38 s
+   11.09– 12.59  Cada número é um depósito.
+   12.64– 14.07  O dois vale dois reais.
+   14.16– 15.57  O cem, cem reais.
+   15.65– 16.93  E o maior, duzentos.
+
+Cena 4 · soma · 17.38–22.38 s
+   17.63– 18.46  Marcou todos?
+   18.50– 20.66  Você juntou dez mil e cem reais.
+
+Cena 5 · ordem · 22.38–28.38 s
+   22.63– 24.15  E a ordem é você que escolhe.
+   24.18– 25.78  Dia apertado, marca um pequeno.
+   25.89– 27.59  Dia de salário, marca os grandes.
+
+Cena 6 · conta · 28.38–32.88 s
+   28.63– 30.56  Dá uns cinquenta e seis reais por dia,
+   30.63– 31.74  de janeiro a junho.
+
+Cena 7 · cta · 32.88–39.38 s
+   33.13– 34.56  A tabela pronta pra imprimir
+   34.62– 35.57  tá no link da bio.
+   35.68– 38.45  E salva esse vídeo pra começar em janeiro.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  5.26  entra o pulso leve (kick e shaker)
+  6.73  clique dos números
+ 12.79  marca-texto marcando
+ 14.37  marca-texto marcando
+ 15.85  marca-texto marcando
+ 17.38  melodia no agudo: a tabela se enche
+ 17.53  notas subindo (onda verde)
+ 18.70  sino: R$ 10.100
+ 25.09  marca-texto marcando
+ 26.79  marca-texto marcando
+ 27.24  marca-texto marcando
+ 32.88  textura só de piano e pad no CTA
+ 33.08  folha entra (whoosh)
+ 35.78  carimbo SALVA ESSE VÍDEO
