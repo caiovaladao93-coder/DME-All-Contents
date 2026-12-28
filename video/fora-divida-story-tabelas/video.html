@@ -51,49 +51,54 @@ html,body{margin:0;background:#0E3B2C}
    <path id="brL" d="M82 74 Q96 66 108 72" stroke-width="6"/><path id="brR" d="M132 72 Q144 66 158 74" stroke-width="6"/>
    <ellipse cx="78" cy="124" rx="10" ry="6" fill="#E0533F" stroke="none" opacity=".35"/><ellipse cx="162" cy="124" rx="10" ry="6" fill="#E0533F" stroke="none" opacity=".35"/>
    
-   <path d="M104 128 Q120 142 136 128" stroke-width="6"/>
+   <path id="smile" d="M104 128 Q120 142 136 128" stroke-width="6"/><ellipse id="mouth" cx="120" cy="134" rx="12" ry="8" fill="#C8372D" stroke-width="5" style="display:none"/>
   </g>
  </g></svg></div>
 </div><script>
+const BOCA=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.02, 0.03, 0.09, 0.14, 0.17, 0.15, 0.19, 0.68, 0.77, 1.0, 0.88, 0.7, 0.35, 0.03, 0.04, 0.04, 0.19, 0.17, 0.0, 0.0, 0.06, 0.58, 0.6, 0.15, 0.02, 0.53, 1.0, 0.77, 0.13, 0.11, 1.0, 0.91, 1.0, 0.92, 0.56, 0.57, 0.98, 0.57, 0.11, 0.13, 0.47, 0.26, 0.1, 0.5, 0.97, 0.6, 0.74, 0.24, 0.1, 0.44, 0.57, 0.64, 0.49, 0.53, 0.64, 0.79, 0.63, 0.26, 0.19, 0.24, 0.66, 0.72, 0.68, 0.72, 0.08, 0.28, 0.84, 0.8, 0.11, 0.19, 0.23, 0.23, 0.24, 0.25, 0.96, 1.0, 0.81, 0.69, 0.47, 0.03, 0.21, 0.55, 0.59, 0.27, 0.3, 0.68, 0.66, 0.23, 0.83, 0.74, 0.72, 0.79, 0.74, 0.49, 0.56, 0.34, 0.21, 0.04, 0.0, 0.0, 0.0, 0.37, 1.0, 0.61, 1.0, 0.75, 0.29, 1.0, 0.5, 0.22, 0.95, 1.0, 1.0, 1.0, 0.35, 0.16, 0.1, 0.15, 0.17, 0.19, 0.17, 0.21, 0.61, 0.74, 0.66, 0.78, 0.06, 0.05, 0.44, 0.72, 0.65, 0.24, 0.18, 0.62, 1.0, 0.9, 0.76, 0.82, 0.67, 0.77, 0.18, 0.81, 0.88, 0.36, 0.19, 0.34, 0.64, 0.63, 0.68, 0.03, 0.17, 0.38, 0.52, 0.43, 0.38, 0.32, 0.22, 0.12, 0.01, 0.01, 0.0, 0.14, 1.0, 0.86, 0.5, 1.0, 1.0, 0.87, 0.76, 0.14, 0.13, 0.35, 0.63, 1.0, 0.55, 0.43, 0.56, 0.64, 0.45, 0.67, 0.61, 0.28, 0.4, 0.42, 0.66, 0.96, 0.48, 0.13, 0.29, 0.29, 0.24, 0.14, 0.01, 0.0, 0.46, 1.0, 1.0, 1.0, 0.45, 1.0, 0.86, 0.51, 0.8, 1.0, 0.76, 0.12, 0.04, 0.06, 0.04, 0.04, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0];
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const eo=x=>1-Math.pow(1-cl(x),3);
 const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const st=(el,o,tf)=>{el.style.opacity=o;el.style.transform=tf;};
-const EV=[{t:0.15,k:'pop'},{t:0.6,k:'pop'},{t:1.7,k:'whoosh'},{t:1.9,k:'whoosh'},{t:2.1,k:'whoosh'},{t:2.3,k:'whoosh'},{t:4.6,k:'swap'},{t:5.0,k:'pop'},{t:5.5,k:'ding'}];
+const CH=[3.93,4.23,4.71,5.09];
+const EV=[];
 window.__events=EV;
 const SH=[['s2',130,700,-14,'c2',95,1530],['s5',300,650,-5,'c5',318,1530],['s10',450,670,5,'c10',541,1530],['s20',600,730,14,'c20',785,1530]];
 window.renderAt=t=>{
   // título
-  const a1=back((t-0.1)/0.5), o1=1-eo((t-4.4)/0.3);
+  const a1=back((t-0.1)/0.5), o1=1-eo((t-5.35)/0.3);
   st($('t1'),cl((t-0.1)/0.2)*o1,'scale('+(0.6+0.4*a1)+')');
   // círculo
-  const sp=back((t-0.0)/0.6); st($('spot'),1,'scale('+sp*(t>4.4?1+0.06*eo((t-4.4)/0.5):1)+')');
+  const sp=back((t-0.0)/0.6); st($('spot'),1,'scale('+sp*(t>5.35?1+0.06*eo((t-5.35)/0.5):1)+')');
   // mascote e balão
   const m=back((t-0.3)/0.5); $('masc').style.transform='translateY('+(1-m)*700+'px)';
-  const arm=$('masc').querySelector('#aR'); const wave=t<4.6? Math.sin(t*9)*14 : -10+Math.sin(t*6)*6;
+  const arm=$('masc').querySelector('#aR'); const wave=t<5.55? Math.sin(t*9)*14 : -10+Math.sin(t*6)*6;
   arm.setAttribute('transform','rotate('+(-150+wave)+' 158 186)');
   const blink=(t%2.6)>2.48; $('masc').querySelector('#eyes').style.transform=blink?'scaleY(.1)':''; $('masc').querySelector('#eyes').style.transformOrigin='120px 120px';
-  const b=back((t-0.6)/0.4); const bo=1-eo((t-4.4)/0.25);
-  $('bal').textContent=t<5?'Psiu!':'Corre lá!';
-  const b2=back((t-5.0)/0.4);
-  st($('bal'),t<5?cl((t-0.6)/0.1)*bo:cl((t-5)/0.1),'scale('+(t<5?b:b2)+')');
+  const b=back((t-0.25)/0.4); const bo=1-eo((t-5.35)/0.25);
+  $('bal').textContent=t<6.7?'Psiu!':'Corre lá!';
+  const b2=back((t-6.7)/0.4);
+  st($('bal'),t<6.7?cl((t-0.25)/0.1)*bo:cl((t-6.7)/0.1),'scale('+(t<6.7?b:b2)+')');
+  const mi=Math.floor(t*30), o=BOCA[Math.min(BOCA.length-1,mi)]||0, M=$('masc');
+  if(o>0.06){M.querySelector('#mouth').style.display='';M.querySelector('#smile').style.display='none';M.querySelector('#mouth').setAttribute('ry',(4+11*o).toFixed(1));}
+  else{M.querySelector('#mouth').style.display='none';M.querySelector('#smile').style.display='';}
   // folhas
   SH.forEach(([id,x,y,r,cid,cx,cy],i)=>{
-    const p=back((t-1.7-i*0.2)/0.55), out=eo((t-4.4)/0.5);
+    const p=back((t-1.7-i*0.2)/0.55), out=eo((t-5.35)/0.5);
     const yy=y+(1-p)*1300-out*0, s=1-out*0.25;
     const e=$(id); e.style.left=x+'px'; e.style.top=yy+'px'; e.style.opacity=cl((t-1.7-i*0.2)/0.1);
     e.style.transform='rotate('+(r*p+Math.sin(t*2+i)*1.2)+'deg) scale('+s+') translateY('+(-out*120)+'px)';
-    const c=$(cid); const q=back((t-2.6-i*0.15)/0.4);
-    c.style.left=cx+'px'; c.style.top=cy+'px'; c.style.zIndex=7; c.style.opacity=cl((t-2.6-i*0.15)/0.1)*(1-eo((t-4.4)/0.25));
+    const c=$(cid); const q=back((t-CH[i])/0.35);
+    c.style.left=cx+'px'; c.style.top=cy+'px'; c.style.zIndex=7; c.style.opacity=cl((t-CH[i])/0.08)*(1-eo((t-5.35)/0.25));
     c.style.transform='scale('+q+') rotate('+(i%2?3:-3)+'deg)';
   });
   // CTA
-  const k=back((t-4.6)/0.5); st($('cta'),cl((t-4.6)/0.15),'scale('+(0.5+0.5*k)+')');
-  const pulse=t>5.5?1+0.04*Math.sin((t-5.5)*7):1; $('cta').querySelector('.l2').style.transform='scale('+pulse+')';
-  const sa=cl((t-5.2)/0.2); st($('seta'),sa,'translateY('+(-Math.abs(Math.sin((t-5.2)*5))*30)+'px)');
-  st($('perfil'),cl((t-5.4)/0.2),'translateY('+(1-eo((t-5.4)/0.4))*60+'px)');
-  st($('mini'),cl((t-5.7)/0.2),'none');
+  const k=back((t-5.55)/0.5); st($('cta'),cl((t-5.55)/0.15),'scale('+(0.5+0.5*k)+')');
+  const pulse=t>6.23?1+0.05*Math.sin((t-6.23)*7):1; $('cta').querySelector('.l2').style.transform='scale('+pulse+')';
+  const sa=cl((t-6.0)/0.2); st($('seta'),sa,'translateY('+(-Math.abs(Math.sin((t-6.0)*5))*30)+'px)');
+  st($('perfil'),cl((t-6.4)/0.2),'translateY('+(1-eo((t-6.4)/0.4))*60+'px)');
+  st($('mini'),cl((t-6.8)/0.2),'none');
 };
 window.renderAt(0); document.fonts.ready.then(()=>{window.__ready=true});
 </script></body></html>
