@@ -23,7 +23,7 @@ PARTES = {
   ('soma', 5, "Marcou todos? | Você juntou dez mil e cem reais."),
   ('ordem', 6, "E a ordem é você que escolhe. | Dia apertado, marca um pequeno. | Dia de salário, marca os grandes."),
   ('conta', 4.5, "Dá uns cinquenta e seis reais por dia, | de janeiro a junho."),
-  ('cta', 6.5, "A tabela pronta pra imprimir | tá no link da bio. | E salva esse vídeo pra começar em janeiro."),
+  ('cta', 10, "A tabela pronta pra imprimir | tá no link da bio. | Salva esse vídeo | e segue o perfil pra não perder o próximo desafio. | E comenta eu topo | se você vai começar comigo em janeiro."),
  ],
 }
 
