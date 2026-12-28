@@ -1,1 +1,3 @@
-Tomada escolhida: take2 (ritmo médio entre as 3; tempos de palavra da ElevenLabs em voz/take2-palavras.json)
+Tomada escolhida: take2 (menor custo de alinhamento)
+  take2: custo 0.00, fronteiras casadas com pausa 21/21
+Fecho: cta1 (única tomada gerada; geração gratuita ocupada), emendado após "junho." da take2 → montagem.

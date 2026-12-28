@@ -1,4 +1,4 @@
-MARCAS · Desafio R$ 10 mil em 6 meses · 39.68 s · 30 fps
+MARCAS · Desafio R$ 10 mil em 6 meses · 43.68 s · 30 fps
 Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
 
 CENAS E FALAS (entrada de cada trecho da narração)
@@ -31,10 +31,13 @@ Cena 6 · conta · 28.38–32.88 s
    28.63– 30.56  Dá uns cinquenta e seis reais por dia,
    30.63– 31.74  de janeiro a junho.
 
-Cena 7 · cta · 32.88–39.38 s
-   33.13– 34.56  A tabela pronta pra imprimir
-   34.62– 35.57  tá no link da bio.
-   35.68– 38.45  E salva esse vídeo pra começar em janeiro.
+Cena 7 · cta · 32.88–43.38 s
+   33.13– 34.87  A tabela pronta pra imprimir
+   34.96– 35.95  tá no link da bio.
+   36.02– 36.94  Salva esse vídeo
+   37.05– 39.87  e segue o perfil pra não perder o próximo desafio.
+   39.97– 41.03  E comenta eu topo
+   41.10– 42.93  se você vai começar comigo em janeiro.
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
@@ -52,4 +55,4 @@ TRILHA E EFEITOS
  27.24  marca-texto marcando
  32.88  textura só de piano e pad no CTA
  33.08  folha entra (whoosh)
- 35.78  carimbo SALVA ESSE VÍDEO
+ 36.12  carimbo SALVA ESSE VÍDEO

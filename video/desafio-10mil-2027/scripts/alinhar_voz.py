@@ -47,6 +47,7 @@ def alinhar_palavras(take, PW):
 def alinhar(take):
     import os
     pj = f'{ROOT}/voz/{take}-palavras.json'
+    if take == 'montagem': return alinhar_palavras('take2', json.load(open(f'{ROOT}/voz/montagem-palavras.json')))
     if os.path.exists(pj): return alinhar_palavras(take, json.load(open(pj)))
     y = wav(f'{ROOT}/voz/{take}.mp3'); dur = len(y) / SR
     ps = pausas(f'{ROOT}/voz/{take}.mp3')
