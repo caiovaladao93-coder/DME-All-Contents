@@ -25,12 +25,9 @@ STAR = lambda x, y, s, c='#F4C95D': f'<svg class="a" style="left:{x}px;top:{y}px
 def capa(n, em, quad, periodo, total, hlw):
     body = (f'<div class="a badge">FORA DÍVIDA</div><div class="a k">TABELA DESAFIO 2027</div>'
             f'<div class="a hl" style="width:{hlw}px"></div><h1>R$ {n} MIL<span>{em}</span></h1>'
-            f'<div class="sheet" style="left:600px;top:480px;width:400px;transform:rotate(7deg);z-index:2"><img src="t{n}.png"></div>'
-            f'<div class="a" style="left:395px;top:545px;width:{510*.48:.0f}px;height:510px;z-index:4" class="masc">{svg}</div>'
-            f'<div class="a selo" style="left:830px;top:330px"><b>{total}</b>reais</div>'
-            f'<div class="a chip" style="left:70px;top:520px">{quad}</div><div class="a chip" style="left:70px;top:600px">{periodo}</div>'
-            f'<div class="a tag" style="left:70px;top:960px;z-index:7">Pronta pra imprimir</div>'
-            + COIN(900, 930, 100, 12) + COIN(990, 870, 64, -16) + STAR(560, 80, 50) + STAR(990, 230, 38, '#5FD39A') + STAR(300, 780, 34))
+            f'<div class="sheet" style="left:560px;top:520px;width:440px;transform:rotate(5deg);z-index:2"><img src="t{n}.png"></div>'
+            f'<div class="a" style="left:72px;top:540px;font:700 40px/1.3 Source">{quad}<br>{periodo}</div>'
+            f'<div class="a selo" style="left:150px;top:760px;transform:rotate(-8deg)"><b>{total}</b>reais</div>')
     open(os.path.join(D, f'capa-tabela-{n}mil.html'), 'w').write(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body><div id="s">{body}</div></body></html>')
 capa(2, 'EM 2 MESES', '63 quadradinhos', 'jan e fev 2027', '2.016', 590)
 capa(5, 'EM 3 MESES', '100 quadradinhos', 'jan a mar 2027', '5.050', 590)
