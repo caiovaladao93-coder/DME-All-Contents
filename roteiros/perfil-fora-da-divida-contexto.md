@@ -70,7 +70,7 @@ A renda vem do produto e dos contatos que o material grátis gera, não do víde
 ### "Desafio R$ 10 mil em 6 meses" (janeiro a junho de 2027)
 
 - 100 quadradinhos **de 2 em 2 reais** (R$ 2 a R$ 200) = **R$ 10.100**, cerca de **R$ 56 por dia** em 181 dias (o mesmo ritmo do desafio de 5 mil, por mais tempo). CTA: "link da bio" + "salva esse vídeo" + "segue o perfil pra não perder o próximo desafio" + "comenta EU TOPO" (palavra de comentário para engajar e puxar conversa no direct).
-- Vídeo de 43,7 s, capa e tabela A4 em `video/desafio-10mil-2027/out/`. Falta subir a tabela no Drive.
+- Vídeo de 43,7 s, capa e tabela A4 em `video/desafio-10mil-2027/out/`. Tabela no Drive (qualquer pessoa com o link, só leitura): pasta https://drive.google.com/drive/folders/1z-3EbmcAVJbHF4chf0yatcWasZxOGTfV · PDF https://drive.google.com/file/d/1WVhIyw4OhS35RgAefzWY9V50TJR_Rrdk/view?usp=drivesdk
 
 ## 5. Regras de conteúdo (o que fazemos e o que evitamos)
 

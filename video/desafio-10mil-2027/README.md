@@ -16,3 +16,6 @@ Reels 9:16 (1080×1920, 30 fps, 43,7 s) do perfil **Fora Dívida**, no formato d
 
 ## Saídas
 - `out/Desafio-10mil-6meses-2027-narrado.mp4` (voz do bonequinho, -14 LUFS) e `out/Desafio-10mil-6meses-2027.mp4` (só trilha).
+
+## Drive
+- Tabela (qualquer pessoa com o link, só leitura): https://drive.google.com/file/d/1WVhIyw4OhS35RgAefzWY9V50TJR_Rrdk/view?usp=drivesdk (pasta https://drive.google.com/drive/folders/1z-3EbmcAVJbHF4chf0yatcWasZxOGTfV).
