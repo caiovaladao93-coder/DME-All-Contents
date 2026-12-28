@@ -28,20 +28,26 @@ def pw(txt): return sum(peso(FALADO.get(w, w)) + (len(FALADO[w].split()) - 1) * 
 
 def alinhar_palavras(take, PW):
     """Fronteiras exatas a partir dos tempos de palavra devolvidos pela ElevenLabs (voz/<take>-palavras.json)."""
-    y = wav(f'{ROOT}/voz/{take}.mp3'); dur = len(y) / SR
+    # cada palavra pode trazer, em 4º campo, a gravação de onde vem (padrão: a própria tomada)
+    srcs = sorted({w[3] if len(w) > 3 else take for w in PW})
+    Y = {s: wav(f'{ROOT}/voz/{s}.mp3') for s in srcs}
+    y = Y[take] if take in Y else Y[srcs[0]]; dur = len(y) / SR
     trechos = [(si, k, tr.strip()) for si, (_, _, tx) in enumerate(PARTES[1]) for k, tr in enumerate(tx.split('|'))]
-    i = 0; seg = []; wt = []
+    i = 0; seg = []; wt = []; src = []
     for tr in trechos:
         n = len(tr[2].split()); ws = PW[i:i + n]
         assert [w[0] for w in ws] == tr[2].split(), (ws, tr)
         seg.append((ws[0][1], ws[-1][2])); wt.append([(w[1], w[2]) for w in ws]); i += n
+        ss = {w[3] if len(w) > 3 else take for w in ws}; assert len(ss) == 1, tr; src.append(ss.pop())
     assert i == len(PW)
-    bnd = [(seg[k][1], seg[k + 1][0]) for k in range(len(seg) - 1)]
-    return dict(take=take, y=y, dur=dur, custo=0.0, casa=bnd, seg=seg, trechos=trechos, bnd=bnd, wt=wt)
+    # entre trechos de gravações diferentes não há pausa comum: corta 0,08 s antes / 0,25 s depois da fala
+    bnd = [(seg[k][1], seg[k + 1][0]) if src[k] == src[k + 1] else (seg[k][1], seg[k][1]) for k in range(len(seg) - 1)]
+    return dict(take=take, y=y, Y=Y, src=src, dur=dur, custo=0.0, casa=bnd, seg=seg, trechos=trechos, bnd=bnd, wt=wt)
 
 def alinhar(take):
     import os
     pj = f'{ROOT}/voz/{take}-palavras.json'
+    if take == 'montagem': return alinhar_palavras('take3', json.load(open(f'{ROOT}/voz/montagem-palavras.json')))
     if os.path.exists(pj): return alinhar_palavras(take, json.load(open(pj)))
     y = wav(f'{ROOT}/voz/{take}.mp3'); dur = len(y) / SR
     ps = pausas(f'{ROOT}/voz/{take}.mp3')
@@ -86,8 +92,11 @@ def montar(A):
     for si, (key, dmin, _) in enumerate(PARTES[1]):
         idx = [i for i, tr in enumerate(trechos) if tr[0] == si]
         a = seg[idx[0]][0]; b = seg[idx[-1]][1]
-        c0 = (bnd[idx[0] - 1][0] + bnd[idx[0] - 1][1]) / 2 if idx[0] > 0 else max(0, a - .08)   # corte no meio da pausa
-        c1 = (bnd[idx[-1]][0] + bnd[idx[-1]][1]) / 2 if idx[-1] < len(bnd) else min(A['dur'], b + .25)
+        sc = A.get('src', [None] * len(trechos)); ysc = A['Y'][sc[idx[0]]] if 'Y' in A else y
+        novo0 = idx[0] == 0 or sc[idx[0] - 1] != sc[idx[0]]; novo1 = idx[-1] == len(trechos) - 1 or sc[idx[-1] + 1] != sc[idx[-1]]
+        c0 = max(0, a - .08) if novo0 else (bnd[idx[0] - 1][0] + bnd[idx[0] - 1][1]) / 2   # corte no meio da pausa
+        fimtr = idx[-1] == len(trechos) - 1   # na troca de gravação, a tomada original segue falando: corta logo depois da fala
+        c1 = min(len(ysc) / SR, b + (.25 if fimtr else .08)) if novo1 else (bnd[idx[-1]][0] + bnd[idx[-1]][1]) / 2
         s0 = t; off = s0 + LEAD - (a - c0)          # o áudio da cena começa em off; a fala, em s0 + LEAD
         phrases, words = [], []
         for k, i in enumerate(idx):
@@ -103,7 +112,7 @@ def montar(A):
                 words.append({'w': w, 't0': round(p0 + (p1 - p0) * f0, 3), 't1': round(p0 + (p1 - p0) * f1, 3), 'p': k})
         end = max(s0 + dmin, phrases[-1]['t1'] + TAIL)
         scenes.append({'key': key, 't0': round(s0, 3), 't1': round(end, 3), 'phrases': phrases, 'words': words})
-        partes.append((off, y[int(c0 * SR):int(c1 * SR)]))
+        partes.append((off, ysc[int(c0 * SR):int(c1 * SR)]))
         t = end
     dur = round(t + .3, 3)
     out = np.zeros(int(dur * SR) + SR)

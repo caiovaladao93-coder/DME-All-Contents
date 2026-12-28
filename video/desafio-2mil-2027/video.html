@@ -115,7 +115,7 @@ const folha = el('div', `left:110px;top:620px;width:360px;height:510px;backgroun
 const ctaTxt = el('div', `left:510px;top:690px;width:420px;font:700 52px/1.15 'Source';color:${C.verde}`, 'tabela pronta<br>pra imprimir');
 const btn = el('div', `left:90px;top:1190px;height:130px;padding:0 46px;border-radius:70px;background:${C.amar};display:flex;align-items:center;gap:22px;
   font:800 62px 'Bricolage';color:${C.verde};white-space:nowrap;transform-origin:30% 50%;box-shadow:0 12px 30px rgba(14,59,44,.25)`,
-  `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="${C.verde}" stroke-width="6" stroke-linejoin="round"><path d="M8 12 H56 V44 H30 L16 56 V44 H8 Z"/></svg>Comenta “2 MIL”`);
+  `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="${C.verde}" stroke-width="6" stroke-linejoin="round"><path d="M27 37 L37 27"/><path d="M30 18 L36 12 Q44 4 52 12 Q60 20 52 28 L46 34"/><path d="M34 46 L28 52 Q20 60 12 52 Q4 44 12 36 L18 30"/></svg>Link na bio`);
 const salva = el('div', `left:540px;top:880px;padding:14px 26px;border:7px solid ${C.verm};border-radius:16px;font:800 54px/1 'Bricolage';color:${C.verm};white-space:nowrap;transform-origin:50% 50%`, 'SALVA<br>ESSE VÍDEO');
 
 
@@ -158,7 +158,7 @@ for (let n = 1; n <= N; n += 7) ev(numT(n), 'tic');
 Object.values(ringT).forEach(t => ev(t, 'marca'));
 for (let d = 0; d <= 14; d += 2) ev(sm.t0 + .15 + d * .085, 'onda');
 ev(.25, 'pop'); ev(ph('soma', 1).t0 + .2, 'total'); Object.values(pickT).forEach(t => ev(t, 'marca'));
-ev(cta.t0 + .2, 'folha'); ev(ph('cta', 0).t0 + .1, 'pop'); ev(ph('cta', 2).t0 + .1, 'carimbo');
+ev(cta.t0 + .2, 'folha'); ev(ph('cta', 1).t0 + .1, 'pop'); ev(ph('cta', 2).t0 + .1, 'carimbo');
 window.__events = EV;
 
 // posição da caneta: vai até cada quadradinho marcado
@@ -229,8 +229,8 @@ window.renderAt = t => {
   put(nota, vis(t, ph('conta', 1).t0 + .6, ct.t1, .3));
   // CTA
   put(folha, vis(t, cta.t0 + .1, TL.dur + 1, .4), 0, 140 * (1 - eo(lin(t, cta.t0 + .1, cta.t0 + .6))), 1, -4 * eo(lin(t, cta.t0 + .1, cta.t0 + .7)));
-  put(ctaTxt, vis(t, ph('cta', 1).t0, TL.dur + 1, .3), 0, 20 * (1 - eo(lin(t, ph('cta', 1).t0, ph('cta', 1).t0 + .4))));
-  const b0 = ph('cta', 0).t0 - .05, pulse = t > b0 + .5 ? 1 + .04 * Math.max(0, Math.sin((t - b0 - .5) * 6.3)) : 1;
+  put(ctaTxt, vis(t, ph('cta', 0).t0 + .3, TL.dur + 1, .3), 0, 20 * (1 - eo(lin(t, ph('cta', 0).t0 + .3, ph('cta', 0).t0 + .7))));
+  const b0 = ph('cta', 1).t0 - .05, pulse = t > b0 + .5 ? 1 + .04 * Math.max(0, Math.sin((t - b0 - .5) * 6.3)) : 1;
   put(btn, vis(t, b0, TL.dur + 1, .3), 0, 40 * (1 - eo(lin(t, b0, b0 + .4))), (.85 + .15 * back(lin(t, b0, b0 + .4))) * pulse);
   const s0 = ph('cta', 2).t0 + .1, sa = lin(t, s0, s0 + .22);
   put(salva, sa > 0 ? 1 : 0, 0, 0, 1.6 - .6 * eo(sa), -8);
@@ -255,7 +255,7 @@ window.renderAt = t => {
     if (t >= ph('ordem', 2).t0) { aR = -155 + 12 * ss; expr = 'uau'; } }
   else if (t < od.t0) { const c0 = Math.max(ph('soma', 1).t0, sm.t0 + 1.4); if (t >= c0) { aL = 155 + 10 * ss; aR = -155 - 10 * ss; expr = 'uau'; bounce = -14 * Math.abs(Math.sin(t * 7)); } else { aL = aim(GX + GW / 2, GY + GH / 2 - 20); look = [-1, 0]; } }
   else if (t < cta.t0) { aL = aim(300, 820); look = [-1, -.3]; }
-  else { const b0 = ph('cta', 0).t0; aL = t < b0 + .2 ? 8 : aim(420, 1255); aR = t >= ph('cta', 2).t0 ? -150 + 14 * ss : -8; look = [-1, .3];
+  else { const b0 = ph('cta', 1).t0; aL = t < b0 + .2 ? 8 : aim(420, 1255); aR = t >= ph('cta', 2).t0 ? -150 + 14 * ss : -8; look = [-1, .3];
     if (t >= ph('cta', 2).t0 + .3) expr = 'pisca'; }
   put(bon, vis(t, -1, TL.dur + 1), bx, by - 60 * hop * 1, bs);
   B.bb.setAttribute('transform', `translate(0 ${bounce.toFixed(1)})`);

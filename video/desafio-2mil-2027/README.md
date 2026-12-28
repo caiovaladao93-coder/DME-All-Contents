@@ -4,7 +4,7 @@ Reels 9:16 (1080×1920, 30 fps, 41,0 s) do perfil **Fora Dívida**, no mesmo for
 
 - **A conta:** 63 quadradinhos numerados de 1 a 63. Cada número é um depósito em reais, e marcar todos dá **R$ 2.016** (1 + 2 + … + 63). Janeiro e fevereiro de 2027 somam 59 dias, então são cerca de **R$ 34 por dia** (R$ 34,17).
 - **Grade:** 7 colunas × 9 linhas. Os quadradinhos marcados no vídeo são o 1, o 30 e o 63; os escolhidos são o 3 (dia apertado) e o 60 + 63 (dia de salário).
-- **CTA:** "Comenta DOIS MIL" (o botão mostra "2 MIL"), "SALVA ESSE VÍDEO".
+- **CTA:** "A tabela pronta pra imprimir tá no link da bio." (botão "Link na bio") e "E salva esse vídeo pra começar em janeiro." (carimbo "SALVA ESSE VÍDEO"). A 1ª versão pedia para comentar "DOIS MIL"; o usuário trocou pelo link da bio.
 
 ## Arquivos
 - `video.html`: animação (`renderAt(t)`), adaptada do vídeo de 5 mil (grade parametrizada por `COLS`, `ROWS`, `N`).
@@ -18,7 +18,7 @@ Reels 9:16 (1080×1920, 30 fps, 41,0 s) do perfil **Fora Dívida**, no mesmo for
 
 ## Gerar de novo
 ```
-python3 scripts/alinhar_voz.py take3
+python3 scripts/alinhar_voz.py montagem   # take3 (cenas 1–6) + cta3 (fecho do link da bio), mapa em voz/montagem-palavras.json
 # eventos: abrir video.html no Playwright e salvar window.__events em data/eventos.json
 python3 scripts/trilha.py
 node render.js video.html out/mudo.mp4 1080 1920 30 41.019

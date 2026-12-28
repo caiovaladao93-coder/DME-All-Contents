@@ -1,1 +1,1 @@
-Tomada escolhida: take3 (tempos de palavra da ElevenLabs em voz/take3-palavras.json; cortes exatos entre trechos)
+Montagem: cenas 1–6 da take3 (tempos em voz/take3-palavras.json) + fecho "link da bio" da cta3 (escolhida entre 3 tomadas por ser a mais parecida em timbre com a take3). Mapa em voz/montagem-palavras.json.
