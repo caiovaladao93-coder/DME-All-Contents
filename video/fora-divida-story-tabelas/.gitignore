@@ -1,0 +1,5 @@
+out/testes/
+node_modules/
+__pycache__/
+out/mudo.mp4
+out/trilha.wav

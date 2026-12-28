@@ -1,0 +1,8 @@
+0,15 pop (título)
+0,6 pop (balão "Psiu!")
+1,7–2,3 whooshes (4 tabelas entram)
+2,6–3,1 etiquetas R$ 2/5/10/20 mil
+4,6 troca para o CTA "Pega a sua no LINK DA BIO"
+5,0 pop (balão "Corre lá!")
+5,5 ding (seta e @foradivida)
+9,0 fim
