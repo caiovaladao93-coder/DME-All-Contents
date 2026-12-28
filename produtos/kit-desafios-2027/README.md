@@ -26,3 +26,7 @@ O de 20 mil é novo (só a tabela; o vídeo fica para depois).
 - Pasta do kit: https://drive.google.com/drive/folders/1XJ1ZskbS2EqQo1hJPCwyCuQlUPGLGnYg
 - Planilha: https://drive.google.com/file/d/1fqfI-BpsCVNpJAXtkMBE1I3cwF2Oxm2F/view?usp=drivesdk
 - Tabelas: 2 mil https://drive.google.com/file/d/1cYXv31d_XLvSInOjBYjaC_pZ3qCBEQcs/view · 5 mil https://drive.google.com/file/d/1MAMYL-OxRdrr8HDvCMjNmTWB4BA6yaWb/view · 10 mil https://drive.google.com/file/d/1mONZTz6Nm0DB_-TnpQEBy1qELRaNnyRa/view · 20 mil https://drive.google.com/file/d/1BcKRAJv9ZJlr3RKIPBWrdoqiF_tLMKFw/view
+
+## Capa do produto
+- `capa/capa-quadrada.png` (1:1, 2160 × 2160, para a Cakto e o feed) e `capa/capa-4x5.png` (4:5, 2160 × 2700, para o feed do Instagram).
+- Montadas em HTML (`capa/capa-*.html`) com as tabelas reais e uma captura da planilha com depósitos de exemplo (selo "imagem ilustrativa"). Para regerar: abrir no Playwright a 1080 px de largura e `deviceScaleFactor: 2`.
