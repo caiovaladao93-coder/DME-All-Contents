@@ -1,0 +1,58 @@
+MARCAS · Desafio R$ 20 mil em 12 meses · 44.80 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–5.12 s
+    0.25–  3.19  Vinte mil reais em 2027.
+    3.23–  4.67  Um quadradinho de cada vez.
+
+Cena 2 · tabela · 5.12–10.74 s
+    5.37–  6.59  O segredo é uma tabela
+    6.64–  7.88  com cem quadradinhos,
+    7.94– 10.29  do quatro ao quatrocentos, de quatro em quatro.
+
+Cena 3 · deposito · 10.74–17.96 s
+   10.99– 12.47  Cada número é um depósito.
+   12.53– 14.23  O quatro vale quatro reais.
+   14.27– 16.02  O duzentos, duzentos reais.
+   16.10– 17.51  E o maior, quatrocentos.
+
+Cena 4 · soma · 17.96–22.96 s
+   18.21– 19.02  Marcou todos?
+   19.09– 21.18  Você juntou vinte mil e duzentos reais.
+
+Cena 5 · ordem · 22.96–29.66 s
+   23.21– 24.86  E a ordem é você que escolhe.
+   25.14– 26.99  Dia apertado, marca um pequeno.
+   27.20– 29.21  Dia de salário, marca os grandes.
+
+Cena 6 · conta · 29.66–34.16 s
+   29.91– 31.88  Dá uns cinquenta e cinco reais por dia,
+   31.95– 33.03  de janeiro a dezembro.
+
+Cena 7 · cta · 34.16–44.50 s
+   34.41– 35.85  A tabela pronta pra imprimir
+   35.92– 36.85  tá no link da bio.
+   36.91– 37.79  Salva esse vídeo
+   37.86– 40.70  e segue o perfil pra não perder o próximo desafio.
+   40.82– 41.81  E comenta eu topo
+   41.84– 44.05  se você vai começar comigo em janeiro.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  5.12  entra o pulso leve (kick e shaker)
+  6.64  clique dos números
+ 12.68  marca-texto marcando
+ 14.47  marca-texto marcando
+ 16.30  marca-texto marcando
+ 17.96  melodia no agudo: a tabela se enche
+ 18.11  notas subindo (onda verde)
+ 19.29  sino: R$ 20.200
+ 26.04  marca-texto marcando
+ 28.10  marca-texto marcando
+ 28.55  marca-texto marcando
+ 34.16  textura só de piano e pad no CTA
+ 34.36  folha entra (whoosh)
+ 37.01  carimbo SALVA ESSE VÍDEO
