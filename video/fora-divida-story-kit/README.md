@@ -27,3 +27,29 @@ Story de 15 s (9:16, 1080 × 1920, 30 fps, HTML + Playwright). Tem outra pegada 
 - `out/Story-Kit-Desafios-2027.mp4` (só trilha)
 - `out/capa.png`
 - `out/marcas-som.txt`
+
+## v2 (a pedido do usuário: outra fala, sem a conta do cupom)
+
+Story de 14,5 s, gerado com `video-v2.html` a partir de `scripts/modelo-v2.html`.
+
+**Fala** (`voz/v2-narracao.mp3`, tomada 1 de 2, 12,6 s; os tempos de palavra estão em `voz/v2-palavras.json`): "Psiu! Já imaginou juntar dois, cinco, dez mil reais? A gente tem as tabelas avulsas, mas você pode ter o kit: quatro tabelas mais a planilha inteligente, pra você juntar esse dinheiro de um jeito rápido e tranquilo. Clica no link aqui!"
+
+**Na tela:**
+1. "JÁ IMAGINOU JUNTAR".
+2. As tabelas de R$ 2, 5 e 10 mil entram uma a uma.
+3. A etiqueta "tabelas avulsas · R$ 9,90 cada".
+4. As avulsas saem e entra o card "KIT DESAFIOS 2027", com as 4 tabelas e a planilha.
+5. O selo "KIT COMPLETO POR R$ 14,90" e os selos "✓ rápido" e "✓ tranquilo".
+6. "CLICA NO LINK", com as setas em volta do espaço do adesivo de link (o mesmo da v1).
+
+**Regerar:**
+1. `python3 scripts/boca.py v2 && python3 scripts/gerar.py v2-palavras.json`
+2. `node render.js video-v2.html out/mudo-v2.mp4 1080 1920 30 14.5`
+3. `python3 scripts/trilha.py v2`
+4. Mixagem como na v1.
+
+**Saídas:**
+- `out/Story-Kit-Desafios-2027-v2-narrado.mp4`
+- `out/Story-Kit-Desafios-2027-v2.mp4`
+- `out/capa-v2.png`
+- `out/marcas-som-v2.txt`

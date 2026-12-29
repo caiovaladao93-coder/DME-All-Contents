@@ -1,0 +1,62 @@
+MARCAS · Story Kit Desafios 2027 v2 · 14.5 s · 30 fps
+Trilha original: dedilhado a 105 BPM (G Em C D), voz em 0,25 s.
+
+FALA
+  0.25 s  Psiu!
+  0.91 s  Já
+  1.07 s  imaginou
+  1.53 s  juntar
+  1.90 s  dois,
+  2.25 s  cinco,
+  2.71 s  dez
+  2.94 s  mil
+  3.07 s  reais?
+  3.59 s  A
+  3.72 s  gente
+  3.94 s  tem
+  4.09 s  as
+  4.16 s  tabelas
+  4.53 s  avulsas,
+  5.07 s  mas
+  5.28 s  você
+  5.80 s  pode
+  6.07 s  ter
+  6.19 s  o
+  6.26 s  kit:
+  6.73 s  quatro
+  7.10 s  tabelas
+  7.67 s  mais
+  7.92 s  a
+  7.98 s  planilha
+  8.38 s  inteligente,
+  9.03 s  pra
+  9.19 s  você
+  9.46 s  juntar
+  9.79 s  esse
+  9.97 s  dinheiro
+ 10.35 s  de
+ 10.43 s  um
+ 10.53 s  jeito
+ 10.80 s  rápido
+ 11.15 s  e
+ 11.21 s  tranquilo.
+ 11.89 s  Clica
+ 12.23 s  no
+ 12.34 s  link
+ 12.54 s  aqui!
+
+EFEITOS
+  0.25 s  pop
+  1.90 s  pop (R$ 2 mil)
+  2.25 s  pop (R$ 5 mil)
+  2.71 s  pop (R$ 10 mil)
+  4.16 s  caixa registradora (avulsas R$ 9,90)
+  5.07 s  whoosh (avulsas saem)
+  6.26 s  pop (card do kit)
+  7.98 s  pop (planilha)
+  9.46 s  caixa registradora + brilho (R$ 14,90)
+ 10.80 s  pop (rápido)
+ 11.21 s  pop (tranquilo)
+ 11.89 s  whoosh (setas)
+
+ 11.89 s  setas e espaço livre para o adesivo de link (centro x 540, y 1420; entre y 1300 e 1540)

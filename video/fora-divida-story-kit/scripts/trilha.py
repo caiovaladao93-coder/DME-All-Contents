@@ -1,11 +1,14 @@
 """Trilha ORIGINAL (numpy) do story do kit: dedilhado alegre a 105 BPM (Sol maior), baixo e palmas leves,
 com 'caixa registradora' nos preços, pops, whoosh e brilho no R$ 14,90. Lê os tempos de voz/palavras.json.
 python3 scripts/trilha.py → out/trilha.wav e out/marcas-som.txt"""
-import numpy as np, wave, os, json
+import numpy as np, wave, os, json, sys
+V2 = len(sys.argv) > 1 and sys.argv[1] == 'v2'
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SR = 44100; D = 15.0; n = int(SR * D); y = np.zeros(n); O = 0.25
-W = json.load(open(f'{R}/voz/palavras.json')); T = lambda i: W[i][1] + O
+SR = 44100; D = 14.5 if V2 else 15.0; n = int(SR * D); y = np.zeros(n); O = 0.25
+W = json.load(open(f'{R}/voz/' + ('v2-palavras.json' if V2 else 'palavras.json'))); T = lambda i: W[i][1] + O
 K = dict(psiu=T(0), conta=T(3), cada=T(4), nove=T(8), mas=T(11), kit=T(13), plan=T(22), por=T(24), cat=T(25), toca=T(28), fim=W[-1][2] + O)
+if V2:
+    K = dict(psiu=T(0), conta=T(1), cada=T(4), dois=T(4), cinco=T(5), dez=T(6), nove=T(13), mas=T(15), kit=T(20), plan=T(25), cat=T(29), rap=T(35), tra=T(37), toca=T(38), fim=W[-1][2] + O)
 def add(sig, at, g=1.0):
     i = int(at * SR)
     if i < 0 or i >= n: return
@@ -46,13 +49,18 @@ EV = [(K['psiu'], 'pop', pop), (K['conta'], 'whoosh (cupom desce)', whoosh), (K[
       (K['nove'], 'caixa registradora (R$ 9,90)', caixa), (K['mas'], 'whoosh (risco no total)', whoosh), (K['kit'], 'pop (card do kit)', pop),
       (K['plan'], 'pop (planilha)', pop), (K['cat'], 'caixa registradora + brilho (R$ 14,90)', caixa), (K['cat'] + .1, '', brilho),
       (K['toca'], 'whoosh (setas)', whoosh)]
+if V2:
+    EV = [(K['psiu'], 'pop', pop), (K['dois'], 'pop (R$ 2 mil)', pop), (K['cinco'], 'pop (R$ 5 mil)', pop), (K['dez'], 'pop (R$ 10 mil)', pop),
+          (K['nove'], 'caixa registradora (avulsas R$ 9,90)', caixa), (K['mas'], 'whoosh (avulsas saem)', whoosh), (K['kit'], 'pop (card do kit)', pop),
+          (K['plan'], 'pop (planilha)', pop), (K['cat'], 'caixa registradora + brilho (R$ 14,90)', caixa), (K['cat'] + .1, '', brilho),
+          (K['rap'], 'pop (rápido)', pop), (K['tra'], 'pop (tranquilo)', pop), (K['toca'], 'whoosh (setas)', whoosh)]
 for at, nome, f in EV: f(at)
 fo = int(.5 * SR); y[-fo:] *= np.linspace(1, 0, fo)
 y = y / np.max(np.abs(y)) * .8
-with wave.open(f'{R}/out/trilha.wav', 'wb') as w:
+with wave.open(f'{R}/out/' + ('trilha-v2.wav' if V2 else 'trilha.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.stack([y, y], 1) * 32767).astype(np.int16).tobytes())
-L = [f'MARCAS · Story Kit Desafios 2027 · {D:.1f} s · 30 fps', 'Trilha original: dedilhado a 105 BPM (G Em C D), voz em 0,25 s.', '', 'FALA']
+L = [f'MARCAS · Story Kit Desafios 2027' + (' v2' if V2 else '') + f' · {D:.1f} s · 30 fps', 'Trilha original: dedilhado a 105 BPM (G Em C D), voz em 0,25 s.', '', 'FALA']
 L += [f'{T(i):6.2f} s  {W[i][0]}' for i in range(len(W))]
 L += ['', 'EFEITOS'] + [f'{at:6.2f} s  {nome}' for at, nome, f in EV if nome]
 L += ['', f'{K["toca"]:6.2f} s  setas e espaço livre para o adesivo de link (centro x 540, y 1420; entre y 1300 e 1540)']
-open(f'{R}/out/marcas-som.txt', 'w').write('\n'.join(L) + '\n'); print('ok')
+open(f'{R}/out/' + ('marcas-som-v2.txt' if V2 else 'marcas-som.txt'), 'w').write('\n'.join(L) + '\n'); print('ok')
