@@ -1,0 +1,40 @@
+MARCAS · Desafio R$ 10 mil · versão perfil · 37.47 s · 30 fps
+Voz em 0,3 s (corpo: take1 do vídeo alcance até 'guardados.'; fecho: voz/cta.mp3 a partir de 20.25 s)
+
+EVENTOS
+  0.00 s  carimbo
+  2.48 s  whoosh
+  3.45 s  risco
+  6.07 s  whoosh
+  7.65 s  ding
+  8.01 s  ding
+  9.65 s  pinta
+ 10.40 s  pop
+ 11.76 s  pinta
+ 12.23 s  pop
+ 13.72 s  pinta
+ 14.28 s  whoosh
+ 17.24 s  festa
+ 20.15 s  whoosh
+ 20.81 s  pop
+ 22.43 s  pop
+ 24.00 s  whoosh
+ 26.12 s  risco
+ 26.96 s  risco
+ 29.48 s  whoosh
+ 30.09 s  ding
+ 31.78 s  pop
+ 32.13 s  ding
+ 33.14 s  pop
+
+FECHO SOBRE O PERFIL
+ 20.81 s  Comenta EU TOPO (circulado)
+ 22.43 s  Salva esse vídeo (circulado)
+ 24.11 s  print do perfil entra
+ 26.12 s  círculo na foto e no nome
+ 26.96 s  marca-texto na bio
+ 29.48 s  zoom no Seguir
+ 29.89 s  toque no Seguir → Seguindo
+ 31.78 s  círculo e toque no link da bio
+ 33.14 s  tabela de 10 mil sai do link
+ 35.67 s  fim da fala

@@ -1,0 +1,1 @@
+cta2 (15,4 s) escolhida: centroide espectral mais próximo da take1 (3090 vs 3347 Hz; cta1 3001) e um pouco mais rápida.
