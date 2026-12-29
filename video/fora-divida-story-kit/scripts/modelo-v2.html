@@ -1,0 +1,115 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:'Bricolage';font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:'Source';font-weight:700;src:url(fonts/source-sans-3-latin-700-normal.woff2)}
+@font-face{font-family:'Source';font-weight:600;src:url(fonts/source-sans-3-latin-600-normal.woff2)}
+html,body{margin:0;background:#FBFAF6}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FBFAF6;color:#0E3B2C;font-family:Source;
+ background-image:linear-gradient(rgba(14,59,44,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(14,59,44,.07) 2px,transparent 2px);background-size:40px 40px}
+.a{position:absolute}.c{left:0;width:1080px;text-align:center}
+#tt{top:250px;font:800 92px/1 Bricolage;letter-spacing:-.03em;z-index:12}
+#tt b{color:#C8372D}
+#rec{left:190px;top:400px;width:700px;z-index:6;filter:drop-shadow(0 24px 30px rgba(14,59,44,.25))}
+#rec .p{background:#fff;padding:40px 50px 30px;border-radius:14px 14px 0 0}
+#rec .z{height:30px;background:linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/30px 30px repeat-x,linear-gradient(225deg,#fff 50%,transparent 50%) 0 0/30px 30px repeat-x}
+#rec .hd{text-align:center;font:800 40px Bricolage;letter-spacing:.1em;border-bottom:4px dashed #0E3B2C;padding-bottom:20px;margin-bottom:16px}
+.ln{display:flex;justify-content:space-between;font:700 46px/1.9 Source}
+.ln span:last-child{font-family:Bricolage;font-weight:800}
+#tot{border-top:4px dashed #0E3B2C;margin-top:12px;padding-top:12px;font-size:50px}
+#tot span:last-child{color:#C8372D}
+#tot{position:relative}#tot:after{content:'';position:absolute;left:-12px;right:-12px;top:58%;height:12px;background:#C8372D;border-radius:6px;transform-origin:0 50%;transform:rotate(-3deg) scaleX(var(--k,0))}
+#rstrike{left:0;top:0;height:14px;background:#C8372D;border-radius:7px;transform-origin:0 50%;z-index:7}
+#card{left:90px;top:360px;width:900px;height:560px;background:#0E3B2C;border-radius:40px;z-index:8;box-shadow:0 18px 0 #082419}
+#card .h{position:absolute;left:0;width:900px;top:30px;text-align:center;color:#FBFAF6;font:700 40px Source}
+#card .h b{color:#F4C95D}
+.sh{position:absolute;width:170px;background:#fff;border-radius:8px;box-shadow:6px 10px 18px rgba(0,0,0,.35)}
+.sh img{width:100%;display:block;border-radius:8px}
+#pl{left:620px;top:140px;width:230px;height:300px;background:#FBFAF6;border-radius:16px;box-shadow:6px 10px 18px rgba(0,0,0,.35);overflow:hidden}
+#pl .t{height:56px;background:#5FD39A;font:800 26px/56px Bricolage;text-align:center;color:#0E3B2C}
+#pl .g{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:12px}
+#pl .g i{height:26px;border-radius:5px;background:#E6EFEA}
+#pl .g i.v{background:#5FD39A}
+#pl .f{position:absolute;bottom:14px;width:230px;text-align:center;font:800 22px Bricolage;color:#0E3B2C;line-height:1.05}
+#de{left:110px;top:965px;font:700 56px Source;color:#0E3B2C;z-index:9}
+#de s{text-decoration:none;position:relative}
+#de s:after{content:'';position:absolute;left:-6px;right:-6px;top:52%;height:8px;background:#C8372D;border-radius:4px;transform:rotate(-6deg)}
+#por{left:470px;top:925px;z-index:10;background:#F4C95D;border:7px solid #0E3B2C;border-radius:30px;padding:8px 34px 14px;box-shadow:10px 12px 0 #0E3B2C;white-space:nowrap}
+#por small{display:block;font:800 34px Bricolage;letter-spacing:.04em}
+#por b{font:800 124px/1 Bricolage;letter-spacing:-.03em}
+#av{left:0;top:430px;width:1080px;height:600px;z-index:6}
+.as{position:absolute;top:0;width:250px;background:#fff;border-radius:10px;box-shadow:10px 16px 26px rgba(14,59,44,.28)}
+.as img{width:100%;display:block;border-radius:10px}
+.am{position:absolute;top:380px;width:300px;text-align:center;font:800 64px/1 Bricolage;color:#0E3B2C}
+.am b{color:#C8372D}
+#avl{top:1000px;font:700 46px Source;z-index:6}
+#avl span{background:#0E3B2C;color:#FBFAF6;border-radius:30px;padding:8px 28px}
+.ok{position:absolute;left:100px;background:#fff;border:5px solid #0E3B2C;border-radius:30px;padding:6px 24px 8px;font:800 44px Bricolage;z-index:9;white-space:nowrap}
+.ok i{font-style:normal;color:#1F7A4D}
+#toca{top:1190px;font:800 76px/1 Bricolage;z-index:10}
+#toca span{background:#0E3B2C;color:#F4C95D;border-radius:24px;padding:8px 30px}
+.ar{position:absolute;z-index:11}
+#bal{left:470px;top:1210px;background:#fff;border:6px solid #0E3B2C;border-radius:34px;padding:16px 30px;font:800 54px Bricolage;box-shadow:10px 10px 0 #F4C95D;z-index:9;white-space:nowrap}
+#masc{left:780px;top:1260px;width:240px;height:500px;z-index:8}
+#perf{top:1650px;font:800 44px Bricolage;z-index:10;opacity:.9}
+</style></head><body><div id="s">
+<div class="a c" id="tt"></div>
+<div class="a" id="av">
+ <div class="as" id="a2" style="left:75px"><img src="assets/t2.png"></div><div class="as" id="a5" style="left:415px"><img src="assets/t5.png"></div><div class="as" id="a10" style="left:755px"><img src="assets/t10.png"></div>
+ <div class="am" id="m2" style="left:50px">R$ <b>2</b> MIL</div><div class="am" id="m5" style="left:390px">R$ <b>5</b> MIL</div><div class="am" id="m10" style="left:730px">R$ <b>10</b> MIL</div></div>
+<div class="a c" id="avl"><span>tabelas avulsas · R$ 9,90 cada</span></div>
+<div class="a" id="card"><div class="h">4 tabelas A4 <b>+</b> planilha inteligente</div>
+ <div class="sh" id="s2" style="left:40px;top:150px"><img src="assets/t2.png"></div><div class="sh" id="s5" style="left:180px;top:130px"><img src="assets/t5.png"></div>
+ <div class="sh" id="s10" style="left:320px;top:150px"><img src="assets/t10.png"></div><div class="sh" id="s20" style="left:460px;top:130px"><img src="assets/t20.png"></div>
+ <div class="a" id="pl"><div class="t">PLANILHA</div><div class="g">%%PL%%</div><div class="f">fica verde<br>sozinha</div></div></div>
+<div class="ok" id="ok1" style="top:950px"><i>✓</i> rápido</div><div class="ok" id="ok2" style="top:1040px"><i>✓</i> tranquilo</div>
+<div class="a" id="por"><small>KIT COMPLETO POR</small><b>R$ 14,90</b></div>
+<div class="a c" id="toca"><span>CLICA NO LINK</span></div>
+%%ARROWS%%
+<div class="a" id="bal">Psiu!</div>
+<div class="a" id="masc">%%SVG%%</div>
+<div class="a c" id="perf">@foradivida</div>
+</div><script src="data/boca.js"></script><script>
+const O=0.25, W=%%W%%; const T=i=>W[i][1]+O;
+const K={psiu:T(0),ja:T(1),dois:T(4),cinco:T(5),dez:T(6),av:T(13),mas:T(15),kit:T(20),quatro:T(21),plan:T(25),juntar:T(29),rap:T(35),tra:T(37),toca:T(38),link:T(40),fim:W[W.length-1][2]+O};
+window.__K=K;
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c=2.2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const pop=(e,t,t0,d=.35)=>{e.style.opacity=t>=t0?cl((t-t0)/.06):0; return back((t-t0)/d);};
+window.renderAt=t=>{
+ // título
+ const tt=$('tt'); const tk=t<K.mas?-1:(t<K.toca?K.kit:K.toca);
+ tt.innerHTML=t<K.mas?'JÁ IMAGINOU <b>JUNTAR</b>':'KIT DESAFIOS <b>2027</b>';
+ tt.style.opacity=t<K.mas?1:cl((t-K.kit+0.1)/.08)*(t<K.kit-0.1?0:1); tt.style.transform='scale('+(t<K.mas?lerp(1.04,1,eo(t/.3)):lerp(.6,1,back((t-K.kit+0.1)/.35)))+')';
+ // avulsas
+ const out=eio((t-K.mas)/.5);
+ [['a2','m2',K.dois],['a5','m5',K.cinco],['a10','m10',K.dez]].forEach(([a,m,t0],i)=>{const q=pop($(a),t,t0,.35);
+  $(a).style.transform=`translate(${lerp(0,(i-1)*-150,out)}px,${lerp(0,-60,out)}px) rotate(${[-6,0,6][i]+lerp(0,[10,0,-10][i],out)}deg) scale(${lerp(.4,1,q)*lerp(1,.4,out)})`;
+  $(a).style.opacity=(t>=t0?cl((t-t0)/.06):0)*(1-out);
+  const p=pop($(m),t,t0,.35); $(m).style.transform='scale('+lerp(.4,1,p)+')'; $(m).style.opacity=(t>=t0?1:0)*(1-cl((t-K.mas)/.25));});
+ const al=pop($('avl'),t,K.av,.35); $('avl').style.transform='scale('+lerp(.6,1,al)+')'; $('avl').style.opacity=(t>=K.av?1:0)*(1-cl((t-K.mas)/.25));
+ // card do kit
+ const cq=pop($('card'),t,K.kit,.45); $('card').style.transform='translateY('+lerp(500,0,eo((t-K.kit)/.45))+'px) scale('+lerp(.8,1,cq)+')';
+ ['s2','s5','s10','s20'].forEach((id,i)=>{const t0=K.kit+0.15+i*0.12; const e=$(id); const q=pop(e,t,t0,.35); e.style.transform=`translateY(${lerp(-200,0,eo((t-t0)/.35))}px) rotate(${[-8,-3,3,8][i]}deg) scale(${lerp(.5,1,q)*(1+0.08*Math.sin(Math.PI*cl((t-K.quatro-i*0.1)/.3)))})`;});
+ const pq=pop($('pl'),t,K.plan,.4); $('pl').style.transform=`rotate(4deg) scale(${lerp(.4,1,pq)})`;
+ document.querySelectorAll('#pl .g i').forEach((e,i)=>{e.className=(t>K.plan+0.35+i*0.04)?'v':''});
+ // preço
+ [['ok1',K.rap],['ok2',K.tra]].forEach(([id,t0])=>{const q=pop($(id),t,t0,.35);$(id).style.transform='scale('+lerp(.4,1,q)+') rotate(-3deg)';});
+ const pp=pop($('por'),t,K.juntar,.45); $('por').style.transform=`rotate(${lerp(-25,-4,eo((t-K.juntar)/.45))}deg) scale(${lerp(2.2,1,pp)*(t>K.fim?1+0.04*Math.sin((t-K.fim)*6):1)})`;
+ // toca no link + setas
+ const tq=pop($('toca'),t,K.toca,.35); $('toca').style.transform='scale('+lerp(.5,1,tq)+')';
+ document.querySelectorAll('.ar').forEach((e,i)=>{const t0=K.toca+0.1+i*0.06; const d=+e.dataset.d; e.style.opacity=t>=t0?cl((t-t0)/.1):0;
+  const b=Math.abs(Math.sin((t-t0)*6+i*.6))*22; const [dx,dy]=JSON.parse(e.dataset.v);
+  e.style.transform=`translate(${dx*b}px,${dy*b}px) rotate(${d}deg) scale(${lerp(.3,1,back((t-t0)/.3))})`;});
+ // bonequinho
+ const M=$('masc'); const mq=back((t+0.3)/.45); const mv=eio((t-K.toca)/.5);
+ M.style.transform=`translate(${lerp(0,-740,mv)}px,${lerp(700,0,mq)+lerp(0,-20,mv)}px) scale(${lerp(1,.78,mv)})`; M.style.transformOrigin='50% 100%';
+ const aR=M.querySelector('#aR'); aR.setAttribute('transform','rotate('+(t<K.toca?(-150+Math.sin(t*8)*14):(-60+Math.sin(t*9)*10))+' 158 186)');
+ const ey=M.querySelector('#eyes'); ey.style.transformOrigin='120px 98px'; ey.style.transform=((t%2.6)>2.48)?'scaleY(.1)':'';
+ const o=(window.BOCA||[])[Math.floor(t*30)]||0;
+ M.querySelector('#mouth').style.display=o>0.06?'':'none'; M.querySelector('#smile').style.display=o>0.06?'none':''; M.querySelector('#mouth').setAttribute('ry',(4+11*o).toFixed(1));
+ const bq=back((t+0.2)/.35); $('bal').style.opacity=(t<K.dois)?1:0; $('bal').style.transform='scale('+lerp(.4,1,bq)+') rotate(-4deg)'; $('bal').style.transformOrigin='100% 100%';
+ $('perf').style.opacity=cl((t-K.toca-0.4)/.2);
+};
+window.renderAt(0); document.fonts.ready.then(()=>{window.renderAt(0);window.__ready=true});
+</script></body></html>
