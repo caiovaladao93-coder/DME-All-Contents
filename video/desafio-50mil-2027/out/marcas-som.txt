@@ -1,0 +1,47 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 25.15 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–6.56 s
+    0.25–  2.34  Falta pouco pra 2027.
+    2.42–  6.11  Se começar dia primeiro, termina o ano com cinquenta mil reais.
+
+Cena 2 · tabela · 6.56–9.56 s
+    6.81–  8.20  São cem quadradinhos,
+    8.24–  9.11  do dez ao mil.
+
+Cena 3 · deposito · 9.56–12.92 s
+    9.81– 11.32  Cada número é um depósito,
+   11.39– 12.47  na ordem que quiser.
+
+Cena 4 · soma · 12.92–16.50 s
+   13.17– 14.09  Marcou todos?
+   14.18– 16.05  Cinquenta mil e quinhentos reais.
+
+Cena 5 · outras · 16.50–21.45 s
+   16.75– 17.56  Achou muito?
+   17.74– 21.00  Tem tabela de dois, cinco, dez e vinte mil no link da bio.
+
+Cena 6 · cta · 21.45–24.85 s
+   21.70– 22.11  Salva
+   22.18– 23.36  e segue o perfil!
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.90  clique dos números
+  1.55  sino: R$ 10.100
+  5.23  pop
+  6.56  entra o pulso leve (kick e shaker)
+  8.41  marca-texto marcando
+  8.79  marca-texto marcando
+ 10.51  marca-texto marcando
+ 11.49  marca-texto marcando
+ 11.84  marca-texto marcando
+ 12.19  marca-texto marcando
+ 12.92  melodia no agudo: a tabela se enche
+ 13.07  notas subindo (onda verde)
+ 14.28  sino: R$ 10.100
+ 16.65  folha entra (whoosh)
+ 21.45  textura só de piano e pad no CTA
+ 21.75  carimbo SALVA ESSE VÍDEO
