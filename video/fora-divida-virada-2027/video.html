@@ -1,0 +1,332 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Fora Dívida · Virada 2027</title>
+<style>
+@font-face{font-family:'Bricolage';font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage';font-weight:700;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:400;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:600;src:url(fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source';font-weight:700;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
+html,body{margin:0;background:#FBFAF6;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FBFAF6;
+  background-image:linear-gradient(rgba(14,59,44,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(14,59,44,.07) 2px,transparent 2px);
+  background-size:40px 40px;background-position:20px 20px}
+#stage *{box-sizing:border-box}
+</style></head><body><div id="stage"></div>
+<script src="data/tl.js"></script>
+<script src="data/boca.js"></script>
+<script>
+Promise.all(['800 40px Bricolage','700 40px Bricolage','400 40px Source','600 40px Source','700 40px Source'].map(f=>document.fonts.load(f,'ÁÉçãõ'))).then(()=>{
+const C = { verde: '#0E3B2C', creme: '#FBFAF6', verm: '#C8372D', verm2: '#E0533F', sol: '#5FD39A', amar: '#F4C95D' };
+const TL = window.TL, stage = document.getElementById('stage');
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lin = (t, a, b) => clamp((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3), eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const fmt = n => Math.round(n).toLocaleString('pt-BR');
+const SC = Object.fromEntries(TL.scenes.map(s => [s.key, s])), ph = (k, i) => SC[k].phrases[i];
+const el = (tag, css = '', html = '', parent = stage) => { const e = document.createElement(tag); e.style.cssText = 'position:absolute;' + css; e.innerHTML = html; parent.appendChild(e); return e; };
+const vis = (t, a, b, ain = .35, aout = .3) => Math.min(eo(lin(t, a, a + ain)), 1 - lin(t, b - aout, b));
+function put(e, o, x = 0, y = 0, s = 1, r = 0) {
+  e.style.opacity = o.toFixed(3); e.style.visibility = o <= .001 ? 'hidden' : 'visible';
+  e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s.toFixed(4)}) rotate(${r.toFixed(2)}deg)`;
+}
+const EV = [];   // eventos de som (tempo, tipo) lidos pelo script da trilha
+const ev = (t, k) => EV.push([+t.toFixed(3), k]);
+
+// ---------- fixos: perfil e título do desafio ----------
+const perfil = el('div', `left:90px;top:200px;padding:9px 20px 8px;border:2.5px solid ${C.verde};border-radius:40px;font:800 28px 'Bricolage';letter-spacing:.07em;color:${C.verde}`, 'FORA DÍVIDA');
+const head = el('div', `left:90px;top:300px;transform-origin:0 0`,
+  `<div style="font:800 80px/1 Bricolage;color:${C.verde};letter-spacing:-.02em;white-space:nowrap">DESAFIO <span style="color:${C.verm}">2027</span></div>
+   <div style="margin-top:12px;font:700 48px Source;color:${C.verde};opacity:.85">comece amanhã, 1º de janeiro</div>`);
+
+// ---------- legenda palavra por palavra (embaixo, acima da área de interface) ----------
+const capBox = el('div', `left:90px;width:840px;top:1478px;height:100px;display:flex;justify-content:center;align-items:center`);
+const chunks = [];
+TL.scenes.forEach(sc => { let cur = []; const flush = () => { if (cur.length) chunks.push(cur); cur = []; };
+  sc.words.forEach(w => { const len = cur.map(x => x.w).join(' ').length + w.w.length;
+    if (cur.length && (cur[0].p !== w.p || cur.length >= 4 || len > 24)) flush(); cur.push(w); }); flush(); });
+chunks.forEach((ch, i) => {
+  const d = el('div', `left:0;right:0;top:0;bottom:0;display:flex;justify-content:center;align-items:center`, '', capBox);
+  const pill = el('div', `position:relative;padding:12px 26px 14px;border-radius:18px;background:${C.verde};white-space:nowrap;font:700 56px/1 'Source';color:${C.creme}`, '', d);
+  ch.spans = ch.map((w, j) => { const s = document.createElement('span'); s.textContent = w.w; s.style.display = 'inline-block'; s.style.marginRight = j < ch.length - 1 ? '.26em' : '0'; pill.appendChild(s); return s; });
+  ch.div = d; ch.t0 = ch[0].t0;
+  ch.t1 = (i + 1 < chunks.length && chunks[i + 1][0].p === ch[0].p && chunks[i + 1].t0 - ch[ch.length - 1].t1 < .6) ? chunks[i + 1][0].t0 : ch[ch.length - 1].t1 + .35;
+  if (i + 1 < chunks.length) ch.t1 = Math.min(ch.t1, chunks[i + 1][0].t0 - .02);
+});
+function captions(t) {
+  chunks.forEach(ch => { const on = t >= ch.t0 - .02 && t < ch.t1; ch.div.style.visibility = on ? 'visible' : 'hidden'; if (!on) return;
+    ch.forEach((w, j) => { const s = ch.spans[j], a = lin(t, w.t0 - .04, w.t0 + .08);
+      s.style.opacity = a < .01 ? 0 : (.25 + .75 * a).toFixed(3);
+      s.style.color = (t >= w.t0 - .04 && t < w.t1 + .04) ? C.amar : C.creme;
+      s.style.transform = `translateY(${(6 * (1 - a)).toFixed(1)}px)`; }); });
+}
+
+// ---------- cena 1 · gancho ----------
+const g = SC.gancho;
+const bigN = el('div', `left:90px;top:580px;font:800 196px/1 'Bricolage';color:${C.verde};letter-spacing:-.03em;white-space:nowrap`, 'R$ 0');
+const big2 = el('div', `left:94px;top:800px;font:800 110px/1 'Bricolage';color:${C.verm};white-space:nowrap`, 'em 4 meses');
+const quer = el('div', `left:92px;top:470px;font:800 76px/1 'Bricolage';color:${C.verde};white-space:nowrap`, 'Quer juntar');
+const ctaIni = el('div', `left:90px;top:1230px;height:104px;padding:0 32px 0 22px;border-radius:60px;background:${C.amar};display:flex;align-items:center;gap:16px;white-space:nowrap;
+  box-shadow:0 8px 0 #C79A2E;font:800 50px Bricolage;color:${C.verde};transform-origin:0 50%`,
+  `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="${C.verde}" stroke-width="7" stroke-linecap="round"><path d="M27 37 L37 27"/><path d="M22 30 L16 36 A9 9 0 0 0 28 48 L34 42"/><path d="M42 34 L48 28 A9 9 0 0 0 36 16 L30 22"/></svg>Tabela no <span style="color:${C.verm}">LINK DA BIO</span>`);
+const selo = el('div', `left:340px;top:200px;padding:9px 20px 8px;border-radius:40px;background:${C.amar};font:800 28px 'Bricolage';letter-spacing:.05em;color:${C.verde};white-space:nowrap;box-shadow:0 4px 0 #C79A2E`, 'TABELA NO LINK DA BIO ↑');
+const DIAS = [['DEZ 2026', '31'], ['JAN 2027', '1º']];
+const cal = el('div', `left:90px;top:520px;width:330px;height:350px;border-radius:26px;background:#fff;border:6px solid ${C.verde};overflow:hidden;
+  box-shadow:0 20px 44px rgba(14,59,44,.22);transform-origin:50% 0`,
+  `<div id="calH" style="height:96px;background:${C.verm};display:flex;align-items:center;justify-content:center;font:800 50px Bricolage;color:${C.creme};letter-spacing:.04em"></div>
+   <div id="calD" style="height:242px;display:flex;align-items:center;justify-content:center;font:800 190px/1 Bricolage;color:${C.verde};letter-spacing:-.04em"></div>`);
+const calH = cal.querySelector('#calH'), calD = cal.querySelector('#calD');
+const amanha = el('div', `left:90px;top:930px;white-space:nowrap`, `<div style="font:800 84px/1 Bricolage;color:${C.verde}">Amanhã começa</div><div style="margin-top:14px;font:800 84px/1 Bricolage;color:${C.verm}">o seu desafio</div>`);
+const muito = el('div', `left:90px;top:540px;font:800 84px/1 Bricolage;color:${C.verde};white-space:nowrap`, 'Escolhe <span style="color:' + C.verm + '">a sua meta</span>');
+const THS = [['2', 't2'], ['5', 't5'], ['10', 't10'], ['20', 't20']].map(([v, f], i) => el('div', `left:${90 + (i % 2) * 250}px;top:${680 + Math.floor(i / 2) * 330}px;width:226px;height:306px;transform-origin:50% 60%`,
+  `<img src="assets/${f}.png" style="position:absolute;left:0;top:0;width:226px;height:${Math.round(226 * 1.4142)}px;border-radius:6px;box-shadow:10px 14px 30px rgba(14,59,44,.28)">
+   <div style="position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);padding:8px 18px;border-radius:12px;background:${C.verde};font:800 38px Bricolage;color:${C.amar};white-space:nowrap">R$ ${v} MIL</div>`));
+const big3 = el('div', `left:90px;top:960px;display:flex;align-items:center;gap:26px;font:700 46px 'Source';color:${C.verde};white-space:nowrap`,
+  `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+   <rect x="8" y="16" width="76" height="68" rx="10"/><line x1="8" y1="38" x2="84" y2="38"/><line x1="28" y1="6" x2="28" y2="24"/><line x1="64" y1="6" x2="64" y2="24"/>
+   <rect x="22" y="50" width="16" height="14" rx="3" fill="${C.amar}" stroke="none"/></svg><span>começando em janeiro de 2027</span>`);
+
+// ---------- grade 10 × 10 (100 quadradinhos de 6 em 6 reais) ----------
+const GX = 90, GY = 650, CELL = 64, COLS = 10, ROWS = 10, N = 100, GW = CELL * COLS, GH = CELL * ROWS, VAL = n => 2 * n;
+const grid = el('div', `left:${GX}px;top:${GY}px;width:${GW}px;height:${GH}px;border-radius:14px;background:${C.creme};box-shadow:0 18px 40px rgba(14,59,44,.18)`);
+const lines = el('div', `left:0;top:0;width:100%;height:100%`, (() => {
+  let s = `<svg width="${GW}" height="${GH}" viewBox="0 0 ${GW} ${GH}" fill="none" stroke="${C.verde}" stroke-linecap="round">`;
+  s += `<rect id="gb" x="3" y="3" width="${GW - 6}" height="${GH - 6}" rx="12" stroke-width="6"/>`;
+  for (let i = 1; i < COLS; i++) s += `<line class="gl" x1="${i * CELL}" y1="4" x2="${i * CELL}" y2="${GH - 4}" stroke-width="2.5" opacity=".55"/>`;
+  for (let i = 1; i < ROWS; i++) s += `<line class="gl" x1="4" y1="${i * CELL}" x2="${GW - 4}" y2="${i * CELL}" stroke-width="2.5" opacity=".55"/>`;
+  return s + '</svg>'; })(), grid);
+const gb = lines.querySelector('#gb'), gls = [...lines.querySelectorAll('.gl')];
+const cells = [];
+for (let n = 1; n <= N; n++) {
+  const r = Math.floor((n - 1) / COLS), c = (n - 1) % COLS;
+  const fill = el('div', `left:${c * CELL + 6}px;top:${r * CELL + 6}px;width:${CELL - 12}px;height:${CELL - 12}px;border-radius:10px;background:${C.sol}`, '', grid);
+  const ring = el('div', `left:${c * CELL + 3}px;top:${r * CELL + 3}px;width:${CELL - 6}px;height:${CELL - 6}px;border-radius:50%;border:5px solid ${C.amar}`, '', grid);
+  const num = el('div', `left:${c * CELL}px;top:${r * CELL}px;width:${CELL}px;height:${CELL}px;display:flex;align-items:center;justify-content:center;font:800 ${VAL(n) >= 100 ? 21 : 26}px 'Bricolage';color:${C.verde}`, VAL(n), grid);
+  cells.push({ n, r, c, fill, ring, num, cx: GX + c * CELL + CELL / 2, cy: GY + r * CELL + CELL / 2 });
+}
+const chip = el('div', `left:90px;top:560px;height:66px;padding:0 24px;border-radius:12px;background:${C.verde};color:${C.creme};display:flex;align-items:center;
+  font:800 42px 'Bricolage';letter-spacing:.02em;white-space:nowrap;transform-origin:0 50%`, '');
+const total = el('div', `left:${GX - 10}px;top:${GY + (GH - 260) / 2}px;width:660px;height:260px;border-radius:28px;background:${C.verde};color:${C.creme};
+  display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 24px 60px rgba(14,59,44,.4);transform-origin:50% 50%`,
+  `<div style="font:700 44px Source;opacity:.9">você juntou</div><div id="tv" style="font:800 120px/1 Bricolage;color:${C.amar};letter-spacing:-.02em;white-space:nowrap">R$ 10.100</div>`);
+// caneta marca-texto
+const pen = el('div', `left:0;top:0;width:150px;height:150px;transform-origin:0 0`,
+  `<svg width="150" height="150" viewBox="0 0 150 150" fill="none" stroke-linejoin="round" stroke-linecap="round">
+   <g transform="rotate(-35 75 75)"><rect x="60" y="0" width="34" height="96" rx="9" fill="${C.amar}" stroke="${C.verde}" stroke-width="5"/>
+   <rect x="60" y="66" width="34" height="18" fill="${C.verde}" stroke="${C.verde}" stroke-width="5"/>
+   <path d="M64 96 L90 96 L84 124 L70 124 Z" fill="${C.creme}" stroke="${C.verde}" stroke-width="5"/><path d="M71 124 L83 124 L80 134 L74 134 Z" fill="${C.sol}" stroke="${C.verde}" stroke-width="4"/></g></svg>`);
+
+// ---------- cena 6 · a conta por dia ----------
+const porDia = el('div', `left:90px;top:640px`, `<div style="font:800 64px Bricolage;color:${C.verde}">dá uns</div>
+  <div style="font:800 180px/1 Bricolage;color:${C.verde};letter-spacing:-.03em;margin-top:4px">R$ 250</div>
+  <div style="font:800 84px Bricolage;color:${C.verm};margin-top:6px">por dia</div>`);
+const meses = ['JAN', 'FEV', 'MAR', 'ABR'].map((m, i) => el('div', `left:${90 + (i % 3) * 280}px;top:${1110 + Math.floor(i / 3) * 140}px;width:260px;height:124px;border-radius:18px;border:5px solid ${C.verde};background:${C.creme};
+  display:flex;flex-direction:column;align-items:center;justify-content:center`, `<div style="font:800 38px/1.05 Bricolage;color:${C.verm}">${m}</div><div style="font:700 40px/1.1 Source;color:${C.verde}">${[31, 28, 31, 30][i]} dias</div>`));
+const nota = el('div', `left:90px;top:1400px;font:600 36px 'Source';color:${C.verde};opacity:.85`, 'R$ 30.300 ÷ 120 dias = R$ 252,50 por dia');
+
+// ---------- cena 7 · fecho sobre o print do perfil ----------
+const coment = el('div', `left:90px;top:610px;height:120px;padding:0 44px 0 30px;border-radius:30px 30px 30px 8px;background:#fff;border:6px solid ${C.verde};display:flex;align-items:center;gap:22px;
+  white-space:nowrap;transform-origin:0 100%;box-shadow:0 12px 30px rgba(14,59,44,.2)`,
+  `<svg width="66" height="66" viewBox="0 0 54 54" fill="none" stroke="${C.verde}" stroke-width="5" stroke-linejoin="round"><path d="M8 10 H46 V36 H24 L13 46 V36 H8 Z"/></svg><span style="font:700 50px 'Source';color:${C.verde}">comenta</span><span style="font:800 66px 'Bricolage';color:${C.verm}">EU VOU</span>`);
+const salva = el('div', `left:90px;top:830px;height:120px;padding:0 44px 0 30px;border-radius:60px;background:${C.verde};display:flex;align-items:center;gap:22px;
+  white-space:nowrap;transform-origin:20% 50%;box-shadow:0 12px 30px rgba(14,59,44,.25);font:800 60px Bricolage;color:${C.creme}`,
+  `<svg width="46" height="58" viewBox="0 0 40 50"><path d="M4 4 H36 V46 L20 34 L4 46Z" fill="${C.amar}"/></svg>Salva esse vídeo`);
+const rCom = el('div', `left:70px;top:590px`, '<svg id="rc" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>'), rSal = el('div', `left:70px;top:810px`, '<svg id="rs" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>');
+const vem = el('div', `left:90px;top:520px;font:800 76px/1 Bricolage;color:${C.verde};white-space:nowrap`, 'Vem pro meu <span style="color:${C.verm}">perfil</span>'.replace('${C.verm}', C.verm));
+const PW = 1000, PH = 660, IW = 1206, IH = 934, S0 = PW / IW;
+const pff = el('div', `left:40px;top:640px;width:${PW}px;height:${PH}px;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(14,59,44,.45),0 0 0 6px ${C.verde};background:#0D0E10`);
+const pfw = el('div', `left:0;top:0;width:${IW}px;height:${IH}px;transform-origin:0 0`,
+  `<img src="assets/perfil.jpg" style="position:absolute;left:0;top:0;width:${IW}px;height:${IH}px">
+   <div id="hlT" style="position:absolute;left:44px;top:603px;width:706px;height:60px;border-radius:10px;background:rgba(244,201,93,.45);transform-origin:0 50%"></div>
+   <div id="segd" style="position:absolute;left:48px;top:822px;width:492px;height:96px;border-radius:18px;background:#2C2F34;color:#FBFAF6;font:700 44px/96px Source;text-align:center">Seguindo ✓</div>
+   <div style="position:absolute;left:28px;top:802px"><svg id="rg" width="572" height="176" viewBox="-20 -20 572 176" style="position:absolute;overflow:visible"><path d="M266.0 4 C516.04 2 530 40.8 528 68.0 C526 119.68 361.76000000000005 134 266.0 132 C106.4 132 4 111.52 4 68.0 C4 24.48 133.0 6 308.56 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div><div style="position:absolute;left:24px;top:716px"><svg id="rl" width="600" height="122" viewBox="-20 -20 600 122" style="position:absolute;overflow:visible"><path d="M280.0 4 C543.1999999999999 2 558 24.599999999999998 556 41.0 C554 72.16 380.8 80 280.0 78 C112.0 78 4 67.24 4 41.0 C4 14.76 140.0 6 324.79999999999995 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
+   <div id="tapS" style="position:absolute;left:294px;top:869px"></div><div id="tapL" style="position:absolute;left:320px;top:757px"></div>`, pff);
+const hlT = pfw.querySelector('#hlT'), segd = pfw.querySelector('#segd');
+const tapEl = host => { const r = el('div', `left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:10px solid #FBFAF6`, '', host);
+  const d = el('div', `left:-32px;top:-32px;width:64px;height:64px;border-radius:50%;background:rgba(251,250,246,.9);box-shadow:0 0 0 6px rgba(14,59,44,.5)`, '', host); return [r, d]; };
+const TS = tapEl(pfw.querySelector('#tapS')), TLk = tapEl(pfw.querySelector('#tapL'));
+const tab = el('div', `left:700px;top:720px;width:240px;transform-origin:20% 0`,
+  `<img src="assets/t10.png" style="width:240px;display:block;border-radius:8px;box-shadow:0 16px 40px rgba(14,59,44,.4)">
+   <div style="position:absolute;left:-24px;top:-34px;background:${C.amar};color:${C.verde};border-radius:30px;padding:8px 22px;font:800 34px Bricolage;box-shadow:0 6px 0 #C79A2E;white-space:nowrap">Escolhe a sua</div>`);
+const drawRing = (svgHost, t0, out = 1) => { const p = svgHost.querySelector('path'); p.style.strokeDashoffset = (1 - eio(lin(window.__t, t0, t0 + .45))).toFixed(3); svgHost.style.opacity = out; };
+function tap(T, t0) { const k = lin(window.__t, t0, t0 + .45); const on = window.__t >= t0 && window.__t < t0 + .5;
+  T[0].style.opacity = on ? (1 - k).toFixed(2) : 0; T[0].style.transform = `scale(${(.4 + 1.1 * k).toFixed(3)})`;
+  T[1].style.opacity = on ? (1 - lin(window.__t, t0 + .25, t0 + .5)).toFixed(2) : 0; T[1].style.transform = `scale(${(1 - .25 * Math.sin(Math.PI * k)).toFixed(3)})`; }
+
+// ---------- o bonequinho (personagem próprio, traço verde como os ícones) ----------
+const K = C.verde, PELE = '#EDBE93';
+const bon = el('div', `left:0;top:0;width:240px;height:500px;transform-origin:0 0`, `<svg width="240" height="500" viewBox="0 0 240 500" fill="none" stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" style="overflow:visible">
+ <g id="bb">
+  <rect x="86" y="318" width="30" height="128" rx="12" fill="${K}"/><rect x="124" y="318" width="30" height="128" rx="12" fill="${K}"/>
+  <path d="M74 452 Q74 436 100 436 L118 436 L118 462 L80 462 Q74 462 74 452Z" fill="#fff"/><path d="M166 452 Q166 436 140 436 L122 436 L122 462 L160 462 Q166 462 166 452Z" fill="#fff"/>
+  <g id="aL" transform="rotate(8 82 186)"><rect x="66" y="176" width="32" height="118" rx="16" fill="${C.amar}"/><circle cx="82" cy="300" r="17" fill="${PELE}"/></g>
+  <g id="aR" transform="rotate(-8 158 186)"><rect x="142" y="176" width="32" height="118" rx="16" fill="${C.amar}"/><circle cx="158" cy="300" r="17" fill="${PELE}"/></g>
+  <path d="M72 200 Q72 164 120 164 Q168 164 168 200 L168 318 Q168 334 152 334 L88 334 Q72 334 72 318Z" fill="${C.amar}"/>
+  <path d="M100 166 Q120 190 140 166" fill="${C.creme}"/><line x1="96" y1="262" x2="144" y2="262" stroke-width="5"/>
+  <circle cx="120" cy="290" r="15" fill="${C.sol}" stroke-width="5"/><text x="120" y="298" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="22" fill="${K}" stroke="none">$</text>
+  <g id="hd">
+   <rect x="108" y="140" width="24" height="30" fill="${PELE}"/>
+   <ellipse cx="120" cy="92" rx="62" ry="66" fill="${PELE}"/>
+   <path d="M60 86 Q58 30 112 24 Q150 18 172 46 Q182 62 180 86 Q170 58 140 54 Q150 40 128 36 Q112 58 60 86Z" fill="#3B2A1E"/>
+   <ellipse cx="57" cy="100" rx="9" ry="13" fill="${PELE}"/><ellipse cx="183" cy="100" rx="9" ry="13" fill="${PELE}"/>
+   <g id="eyes"><g id="eL"><ellipse cx="96" cy="98" rx="14" ry="17" fill="#fff" stroke-width="5"/><circle class="pu" cx="98" cy="100" r="7" fill="${K}" stroke="none"/></g>
+   <g id="eR"><ellipse cx="144" cy="98" rx="14" ry="17" fill="#fff" stroke-width="5"/><circle class="pu" cx="146" cy="100" r="7" fill="${K}" stroke="none"/></g></g>
+   <path id="brL" d="M82 74 Q96 66 108 72" stroke-width="6"/><path id="brR" d="M132 72 Q144 66 158 74" stroke-width="6"/>
+   <ellipse cx="78" cy="124" rx="10" ry="6" fill="${C.verm2}" stroke="none" opacity=".35"/><ellipse cx="162" cy="124" rx="10" ry="6" fill="${C.verm2}" stroke="none" opacity=".35"/>
+   <path id="smile" d="M104 128 Q120 142 136 128" stroke-width="6"/>
+   <ellipse id="mouth" cx="120" cy="134" rx="13" ry="9" fill="${C.verm}" stroke-width="5"/>
+  </g>
+ </g></svg>`);
+const bq = id => bon.querySelector('#' + id);
+const B = { bb: bq('bb'), aL: bq('aL'), aR: bq('aR'), hd: bq('hd'), eL: bq('eL'), eR: bq('eR'), brL: bq('brL'), brR: bq('brR'), smile: bq('smile'), mouth: bq('mouth'), pu: [...bon.querySelectorAll('.pu')] };
+const WORDS = TL.scenes.flatMap(sc => sc.words);
+const falando = t => WORDS.find(w => t >= w.t0 && t < w.t1);
+
+// ---------- ordem dos eventos ----------
+const tb = SC.tabela, dp = SC.deposito, sm = SC.soma, od = SC.ordem, cta = SC.cta, ou = SC.outras, ct = ou;
+const numT = n => ph('tabela', 1).t0 + (n - 1) * .016;          // números entram em sequência
+const ringT = { 1: ph('deposito', 1).t0 + .15, 50: ph('deposito', 2).t0 + .2, 100: ph('deposito', 3).t0 + .2 };
+const waveT = c => sm.t0 + .15 + (c.r + c.c) * .07;              // onda verde na diagonal
+const pickT = { 3: ph('ordem', 1).t0 + .9, 98: ph('ordem', 2).t0 + .9, 100: ph('ordem', 2).t0 + 1.35 };
+for (let n = 1; n <= N; n += 9) ev(numT(n), 'tic');
+Object.values(ringT).forEach(t => ev(t, 'marca'));
+for (let d = 0; d <= 18; d += 2) ev(sm.t0 + .15 + d * .07, 'onda');
+ev(.25, 'pop'); ev(ph('gancho', 2).t0, 'carimbo'); ev(ph('soma', 1).t0 + .2, 'total'); Object.values(pickT).forEach(t => ev(t, 'marca'));
+const cw = (i, w) => (SC.cta.words.find(q => q.p === i && q.w.toLowerCase().replace(/[^a-zà-ú]/g, '') === w) || ph('cta', i)).t0;
+const KC = { com: cw(0, 'comenta'), sal: 1e6, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
+ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
+ev(KC.seg + .25, 'carimbo'); ev(KC.link + .3, 'carimbo'); ev(KC.tab, 'pop');
+window.__events = EV;
+
+// posição da caneta: vai até cada quadradinho marcado
+const penKeys = [[dp.t0 - .1, cells[0], 0], [ringT[1], cells[0], 1], [ringT[50], cells[49], 1], [ringT[100], cells[99], 1], [dp.t1, cells[99], 0],
+  [od.t0 + .2, cells[44], 0], [pickT[3], cells[2], 1], [pickT[98], cells[97], 1], [pickT[100], cells[99], 1], [od.t1, cells[99], 0]];
+function penAt(t) {
+  if (t < penKeys[0][0] || t > penKeys[penKeys.length - 1][0]) return null;
+  for (let i = 0; i < penKeys.length - 1; i++) { const [a, ca, oa] = penKeys[i], [b, cb, ob] = penKeys[i + 1];
+    if (t >= a && t <= b) { const u = eio(lin(t, a, Math.max(a + .01, b - .12)));
+      const vis_ = (t > dp.t1 && t < od.t0 + .2) ? 0 : 1;
+      return { x: ca.cx + (cb.cx - ca.cx) * u, y: ca.cy + (cb.cy - ca.cy) * u - 40 * Math.sin(Math.PI * u), o: vis_, tap: Math.max(0, 1 - Math.abs(t - b) / .12) }; } }
+  return null;
+}
+
+window.renderAt = t => {
+  // gancho
+  const gEnd = g.t1;
+  bigN.textContent = 'R$ 30.000';
+  { const fl = SC.gancho.words.find(w => w.p === 1).t0, k = t >= fl ? 1 : 0; calH.textContent = DIAS[k][0]; calD.textContent = DIAS[k][1];
+    calH.style.background = k ? C.verde : C.verm; const sq = Math.abs(t - fl) < .12 ? Math.abs(t - fl) / .12 : 1;
+    put(cal, vis(t, -1, gEnd, .3), 0, 0, 1 + (k ? .08 * Math.max(0, Math.sin(Math.PI * lin(t, fl, fl + .4))) : 0)); cal.style.transform += ` scaleY(${(.15 + .85 * sq).toFixed(3)})`;
+    put(amanha, vis(t, fl + .1, gEnd, .3), 0, 30 * (1 - eo(lin(t, fl + .1, fl + .5)))); }
+  put(quer, 0); put(bigN, 0); put(big2, 0); put(big3, 0);
+  // outras tabelas
+  { const tw = SC.outras.words.filter(w => w.p === 0), thT = [tw[4].t0, tw[5].t0, tw[6].t0, tw[8].t0];
+    put(muito, vis(t, ou.t0 + .1, cta.t0 + .2, .3), 0, 20 * (1 - eo(lin(t, ou.t0 + .1, ou.t0 + .45))));
+    THS.forEach((e, i) => { const a = thT[i] - .08; put(e, vis(t, a, cta.t0 + .2, .25), 0, 60 * (1 - eo(lin(t, a, a + .35))), .8 + .2 * back(lin(t, a, a + .35)), [-4, 3, -2, 4][i] * eo(lin(t, a, a + .4))); }); }
+  { const c0 = ph('gancho', 2).t0; put(ctaIni, vis(t, c0 - .05, gEnd, .25), 0, 0, .7 + .3 * back(lin(t, c0 - .05, c0 + .3))); }
+  { const c0 = gEnd - .2; put(selo, vis(t, c0, 1e6, .3), 0, 0, .7 + .3 * back(lin(t, c0, c0 + .35))); }
+  put(perfil, 1 - lin(t, TL.dur - .2, TL.dur));
+  put(head, vis(t, gEnd - .2, ct.t1 + 50, .4) * (1 - .0 * 0), 0, -20 * (1 - eo(lin(t, gEnd - .2, gEnd + .3))));
+  // grade
+  const gOn = vis(t, tb.t0, ct.t0 + .35, .3, .35);
+  put(grid, gOn, 0, 30 * (1 - eo(lin(t, tb.t0, tb.t0 + .4))));
+  const dl = eio(lin(t, tb.t0 + .1, tb.t0 + 1.0)); const P = 2 * (GW + GH - 12);
+  gb.style.strokeDasharray = P; gb.style.strokeDashoffset = P * (1 - dl);
+  gls.forEach((l, i) => l.style.opacity = (.55 * lin(t, tb.t0 + .3 + i * .03, tb.t0 + .6 + i * .03)).toFixed(3));
+  cells.forEach(c => {
+    const a = lin(t, numT(c.n), numT(c.n) + .15); c.num.style.opacity = a; c.num.style.transform = `scale(${(.6 + .4 * back(a)).toFixed(3)})`;
+    // anéis (cena 4) e anéis-piscar de 1 e 100 (cena 2)
+    let ring = 0;
+    if (ringT[c.n]) ring = vis(t, ringT[c.n], sm.t0 + .2, .2, .3);
+    if ((c.n === 1 || c.n === N) && t < dp.t0) ring = Math.max(ring, vis(t, ph('tabela', 2).t0 + (c.n === 1 ? .5 : 1.3), ph('tabela', 2).t0 + (c.n === 1 ? 1.4 : 2.3), .15, .3));
+    c.ring.style.opacity = ring; c.ring.style.transform = `scale(${(.7 + .3 * back(lin(t, ringT[c.n] || 0, (ringT[c.n] || 0) + .25))).toFixed(3)})`;
+    // preenchimento: onda (cena 5) e escolhas (cena 6)
+    let f = 0;
+    const wt = waveT(c); f = lin(t, wt, wt + .18) * (1 - lin(t, od.t0 - .1, od.t0 + .35));
+    if (pickT[c.n]) f = Math.max(f, lin(t, pickT[c.n] - .05, pickT[c.n] + .2));
+    c.fill.style.opacity = f > 0 ? 1 : 0; c.fill.style.clipPath = `inset(0 ${(100 - 100 * f).toFixed(1)}% 0 0)`;
+    c.fill.style.background = (pickT[c.n] && t > od.t0) ? C.amar : C.sol;
+  });
+  // chips de cada cena
+  const chipTxt = [
+    [dp.t0, ph('deposito', 1).t0, 'CADA NÚMERO = UM DEPÓSITO'], [ph('deposito', 1).t0, ph('deposito', 2).t0, 'o 2 = R$ 2'],
+    [ph('deposito', 2).t0, ph('deposito', 3).t0, 'o 100 = R$ 100'], [ph('deposito', 3).t0, dp.t1, 'o 200 = R$ 200'],
+    [sm.t0, od.t0, null], [od.t0, ph('ordem', 1).t0, 'VOCÊ ESCOLHE A ORDEM'], [ph('ordem', 1).t0, ph('ordem', 2).t0, 'DIA APERTADO → R$ 6'],
+    [ph('ordem', 2).t0, od.t1, 'DIA DE SALÁRIO → R$ 196 + R$ 200']];
+  let shown = false;
+  for (const [a, b, txt] of chipTxt) {
+    if (t >= a && t < b) { shown = true;
+      if (txt === null) { const s = cells.filter(c => t >= waveT(c) + .09).reduce((x, c) => x + VAL(c.n), 0);
+        chip.innerHTML = `TOTAL: R$ ${fmt(s)}`; chip.style.background = C.verde; }
+      else { chip.textContent = txt; chip.style.background = /APERTADO|SALÁRIO/.test(txt) ? C.verm : C.verde; }
+      put(chip, vis(t, a, b, .18, .08), 0, 0, .9 + .1 * back(lin(t, a, a + .25))); }
+  }
+  if (!shown) put(chip, 0);
+  // total no centro
+  const tt0 = Math.max(ph('soma', 1).t0 + .1, sm.t0 + 1.6); put(total, vis(t, tt0, od.t0 + .1, .25, .3), 0, 0, .7 + .3 * back(lin(t, tt0, tt0 + .35)));
+  // caneta
+  const p = penAt(t);
+  if (p) put(pen, p.o * Math.min(vis(t, dp.t0 - .1, dp.t1, .25, .25) + vis(t, od.t0 + .1, od.t1, .25, .25), 1), p.x - 76, p.y - 128 + 10 * p.tap, 1, 0); else put(pen, 0);
+  // conta por dia
+  put(porDia, 0); meses.forEach(m => put(m, 0)); put(nota, 0);   // cena do valor por dia removida
+  // fecho: comenta e salva circulados, depois o perfil
+  window.__t = t; const P2 = KC.ago, out = 1 - lin(t, P2 - .1, P2 + .2);
+  put(coment, vis(t, KC.com - .1, P2 + .2, .25) * 1, 0, 30 * (1 - eo(lin(t, KC.com - .1, KC.com + .3))), .75 + .25 * back(lin(t, KC.com - .1, KC.com + .35)));
+  put(salva, vis(t, KC.sal - .1, P2 + .2, .25), 0, 30 * (1 - eo(lin(t, KC.sal - .1, KC.sal + .3))), .75 + .25 * back(lin(t, KC.sal - .1, KC.sal + .35)));
+  drawRing(rCom, KC.com + .35, t >= KC.com + .35 ? out : 0); drawRing(rSal, KC.sal + .3, t >= KC.sal + .3 ? out : 0);
+  put(vem, vis(t, P2, TL.dur + 1, .3), 0, 20 * (1 - eo(lin(t, P2, P2 + .4))));
+  const pin = back(lin(t, P2, P2 + .6)); put(pff, t >= P2 ? 1 : 0, 0, (1 - pin) * 1300, 1, 4 * (1 - eo(lin(t, P2, P2 + .6))));
+  const z = eio(lin(t, ph('cta', 3).t0 - .1, ph('cta', 3).t0 + .6)), S = S0 + (1.15 - S0) * z, fx = 603 + (400 - 603) * z, fy = 542 + (760 - 542) * z;
+  pfw.style.transform = `translate(${(PW / 2 - fx * S).toFixed(1)}px,${(PH / 2 - fy * S).toFixed(1)}px) scale(${S.toFixed(4)})`;
+  drawRing(pfw.querySelector('#rg'), KC.seg - .2, t >= KC.seg - .2 ? 1 : 0); tap(TS, KC.seg + .2);
+  const sg = back(lin(t, KC.seg + .25, KC.seg + .6)); segd.style.opacity = t >= KC.seg + .25 ? 1 : 0; segd.style.transform = `scale(${(.6 + .4 * sg).toFixed(3)})`;
+  drawRing(pfw.querySelector('#rl'), KC.link - .05, t >= KC.link - .05 ? 1 : 0); tap(TLk, KC.link + .3);
+  hlT.style.opacity = t >= KC.link + .5 ? 1 : 0; hlT.style.transform = `scaleX(${eo(lin(t, KC.link + .5, KC.link + 1.1)).toFixed(3)})`;
+  const tb_ = lin(t, KC.tab, KC.tab + .5), tpul = t > KC.tab + 1 ? 1 + .03 * Math.sin((t - KC.tab - 1) * 6) : 1;
+  put(tab, t >= KC.tab ? 1 : 0, -380 * (1 - eo(tb_)), 300 * (1 - eo(tb_)), (.1 + .9 * back(tb_)) * tpul, 4);
+
+  // ---------- bonequinho ----------
+  const LUG = [ // [t, x, y, escala]
+    [0, 880, 1040, .85], [g.t1 - .3, 880, 1040, .85], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
+  let bx = 690, by = 1040, bs = .9, hop = 0;
+  for (let i = 0; i < LUG.length - 1; i++) { const [a, x1, y1, s1] = LUG[i], [b, x2, y2, s2] = LUG[i + 1];
+    if (t >= a && t <= b) { const u = eio(lin(t, a, b)); bx = x1 + (x2 - x1) * u; by = y1 + (y2 - y1) * u; bs = s1 + (s2 - s1) * u;
+      if (x1 !== x2 || y1 !== y2) hop = Math.sin(Math.PI * lin(t, a, b)); break; } }
+  const sh = { x: bx + 82 * bs, y: by + 186 * bs };           // ombro esquerdo (na tela)
+  const aim = (tx, ty) => Math.max(20, Math.min(165, Math.atan2(-(tx - sh.x), ty - sh.y) * 180 / Math.PI));
+  let aL = 8, aR = -8, look = [0, 0], expr = 'feliz', bounce = 3 * Math.sin(t * 2 * Math.PI * 1.6);
+  const ss = Math.sin(t * 11);
+  if (t >= ph('gancho', 2).t0 && t < g.t1 - .2) { aL = aim(600, 1280); look = [-1, .2]; expr = 'feliz'; }
+  else if (t < tb.t0) { aR = -150 + 14 * ss; expr = t < ph('gancho', 1).t0 ? 'uau' : 'feliz'; look = [-1, -.2]; }
+  else if (t < dp.t0) { aL = aim(GX + GW / 2, GY + GH / 2); look = [-1, .2]; }
+  else if (t < sm.t0 || (t >= od.t0 && t < od.t1)) { const p = penAt(t); const tx = p ? p.x : GX + GW / 2, ty = p ? p.y + 30 : GY + GH / 2;
+    aL = aim(tx, ty); look = [-1, Math.max(-1, Math.min(1, (ty - sh.y) / 400))];
+    if (t >= ph('ordem', 1).t0 && t < ph('ordem', 2).t0) { aR = -40; expr = 'preoc'; }
+    if (t >= ph('ordem', 2).t0) { aR = -155 + 12 * ss; expr = 'uau'; } }
+  else if (t < od.t0) { const c0 = Math.max(ph('soma', 1).t0, sm.t0 + 1.4); if (t >= c0) { aL = 155 + 10 * ss; aR = -155 - 10 * ss; expr = 'uau'; bounce = -14 * Math.abs(Math.sin(t * 7)); } else { aL = aim(GX + GW / 2, GY + GH / 2 - 20); look = [-1, 0]; } }
+  else if (t < cta.t0) { aL = aim(420, 1000); look = [-1, -.1]; if (t >= ph('outras', 2).t0) { aR = -150 + 14 * ss; expr = 'uau'; } }
+  else { const P2 = ph('cta', 2).t0, P3 = ph('cta', 3).t0, P4 = ph('cta', 4).t0;
+    if (t < ph('cta', 1).t0) { aL = aim(420, 670); look = [-1, -.2]; }
+    else if (t < P2) { aL = aim(420, 890); look = [-1, 0]; }
+    else if (t < P3) { aR = -150 + 14 * ss; look = [-1, -.3]; }
+    else if (t < P4) { aL = aim(380, 1150); look = [-1, -.6]; }
+    else if (t < KC.tab) { aL = aim(330, 1010); look = [-1, -.6]; }
+    else { aL = aim(800, 900); aR = -150 + 14 * ss; look = [-1, -.6]; expr = 'pisca'; } }
+  put(bon, vis(t, -1, TL.dur + 1), bx, by - 60 * hop * 1, bs);
+  B.bb.setAttribute('transform', `translate(0 ${bounce.toFixed(1)})`);
+  B.aL.setAttribute('transform', `rotate(${aL.toFixed(1)} 82 186)`); B.aR.setAttribute('transform', `rotate(${aR.toFixed(1)} 158 186)`);
+  B.hd.setAttribute('transform', `rotate(${(-4 * look[0] + 2 * Math.sin(t * 1.3)).toFixed(1)} 120 160)`);
+  B.pu.forEach(c => c.setAttribute('transform', `translate(${(4 * look[0]).toFixed(1)} ${(5 * look[1]).toFixed(1)})`));
+  const pisc = (t % 3.3) < .12 || expr === 'pisca';
+  B.eL.setAttribute('transform', pisc && expr !== 'pisca' ? 'translate(0 88) scale(1 .1) translate(0 -88)' : '');
+  B.eR.setAttribute('transform', pisc ? 'translate(0 88) scale(1 .1) translate(0 -88)' : '');
+  const up = expr === 'uau' ? -8 : expr === 'preoc' ? 0 : 0;
+  B.brL.setAttribute('transform', expr === 'preoc' ? 'rotate(-12 96 72)' : `translate(0 ${up})`);
+  B.brR.setAttribute('transform', expr === 'preoc' ? 'rotate(12 144 72)' : `translate(0 ${up})`);
+  const w = window.BOCA ? (BOCA[Math.min(BOCA.length - 1, Math.floor(t * 30))] > .06 ? 1 : 0) : falando(t);
+  if (w) { const o = window.BOCA ? BOCA[Math.min(BOCA.length - 1, Math.floor(t * 30))] : .35 + .65 * Math.abs(Math.sin((t - w.t0) * 22)); B.mouth.setAttribute('ry', (4 + 11 * o).toFixed(1)); B.mouth.setAttribute('rx', (11 + 3 * o).toFixed(1)); B.mouth.style.display = ''; B.smile.style.display = 'none'; }
+  else if (expr === 'uau') { B.mouth.setAttribute('ry', 14); B.mouth.setAttribute('rx', 13); B.mouth.style.display = ''; B.smile.style.display = 'none'; }
+  else { B.mouth.style.display = 'none'; B.smile.style.display = ''; B.smile.setAttribute('d', expr === 'preoc' ? 'M106 136 Q120 128 134 136' : 'M104 128 Q120 142 136 128'); }
+  captions(t);
+};
+window.renderAt(0); window.__ready = true;
+});
+</script></body></html>

@@ -1,0 +1,63 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 48.94 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–7.49 s
+    0.25–  1.57  Hoje é dia 31.
+    1.67–  3.79  Amanhã já é 2027.
+    3.87–  5.93  A tabela pra começar tá no link da bio.
+    6.01–  7.04  Olha como funciona.
+
+Cena 2 · tabela · 7.49–13.32 s
+    7.74–  9.04  O segredo é uma tabela
+    9.10– 10.53  com cem quadradinhos,
+   10.57– 12.87  do dois ao duzentos, de dois em dois.
+
+Cena 3 · deposito · 13.32–19.48 s
+   13.57– 15.07  Cada número é um depósito.
+   15.14– 16.60  O dois vale dois reais.
+   16.64– 17.90  O cem, cem reais.
+   17.94– 19.03  E o maior, duzentos.
+
+Cena 4 · soma · 19.48–24.48 s
+   19.73– 20.47  Marcou todos?
+   20.54– 22.57  Você juntou dez mil e cem reais.
+
+Cena 5 · ordem · 24.48–30.48 s
+   24.73– 26.19  E a ordem é você que escolhe.
+   26.24– 27.93  Dia apertado, marca um pequeno.
+   27.98– 29.83  Dia de salário, marca os grandes.
+
+Cena 6 · outras · 30.48–37.64 s
+   30.73– 33.69  E tem tabela de dois, cinco, dez e vinte mil.
+   33.76– 35.10  Escolhe a sua hoje,
+   35.12– 37.19  e amanhã você marca o primeiro quadradinho.
+
+Cena 7 · cta · 37.64–48.64 s
+   37.89– 39.22  Gostou? Comenta eu vou,
+   39.28– 40.68  se você começa comigo amanhã.
+   40.74– 41.98  Agora vem aqui no meu perfil.
+   42.03– 43.67  Clica em seguir pra não perder nada.
+   43.69– 47.01  E no link da bio, você escolhe a sua tabela, pronta pra imprimir.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  3.87  carimbo SALVA ESSE VÍDEO
+  7.49  entra o pulso leve (kick e shaker)
+  9.10  clique dos números
+ 15.29  marca-texto marcando
+ 16.84  marca-texto marcando
+ 18.14  marca-texto marcando
+ 19.48  melodia no agudo: a tabela se enche
+ 19.63  notas subindo (onda verde)
+ 20.74  sino: R$ 10.100
+ 27.14  marca-texto marcando
+ 28.88  marca-texto marcando
+ 29.33  marca-texto marcando
+ 37.64  textura só de piano e pad no CTA
+ 38.61  folha entra (whoosh)
+ 40.74  folha entra (whoosh)
+ 42.69  carimbo SALVA ESSE VÍDEO
+ 44.22  carimbo SALVA ESSE VÍDEO
