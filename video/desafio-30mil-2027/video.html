@@ -165,7 +165,7 @@ const WORDS = TL.scenes.flatMap(sc => sc.words);
 const falando = t => WORDS.find(w => t >= w.t0 && t < w.t1);
 
 // ---------- ordem dos eventos ----------
-const tb = SC.tabela, dp = SC.deposito, sm = SC.soma, od = SC.ordem, ct = SC.conta, cta = SC.cta;
+const tb = SC.tabela, dp = SC.deposito, sm = SC.soma, od = SC.ordem, cta = SC.cta, ct = { t0: cta.t0, t1: cta.t0 };
 const numT = n => ph('tabela', 1).t0 + (n - 1) * .016;          // números entram em sequência
 const ringT = { 1: ph('deposito', 1).t0 + .15, 50: ph('deposito', 2).t0 + .2, 100: ph('deposito', 3).t0 + .2 };
 const waveT = c => sm.t0 + .15 + (c.r + c.c) * .07;              // onda verde na diagonal
@@ -242,10 +242,7 @@ window.renderAt = t => {
   const p = penAt(t);
   if (p) put(pen, p.o * Math.min(vis(t, dp.t0 - .1, dp.t1, .25, .25) + vis(t, od.t0 + .1, od.t1, .25, .25), 1), p.x - 76, p.y - 128 + 10 * p.tap, 1, 0); else put(pen, 0);
   // conta por dia
-  const c0 = ct.t0 + .1;
-  put(porDia, vis(t, c0, ct.t1, .35), 0, 30 * (1 - eo(lin(t, c0, c0 + .4))));
-  meses.forEach((m, i) => put(m, vis(t, ph('conta', 1).t0 + i * .15, ct.t1, .3), 0, 40 * (1 - eo(lin(t, ph('conta', 1).t0 + i * .15, ph('conta', 1).t0 + i * .15 + .35)))));
-  put(nota, vis(t, ph('conta', 1).t0 + .6, ct.t1, .3));
+  put(porDia, 0); meses.forEach(m => put(m, 0)); put(nota, 0);   // cena do valor por dia removida
   // fecho: comenta e salva circulados, depois o perfil
   window.__t = t; const P2 = KC.ago, out = 1 - lin(t, P2 - .1, P2 + .2);
   put(coment, vis(t, KC.com - .1, P2 + .2, .25) * 1, 0, 30 * (1 - eo(lin(t, KC.com - .1, KC.com + .3))), .75 + .25 * back(lin(t, KC.com - .1, KC.com + .35)));
@@ -264,8 +261,7 @@ window.renderAt = t => {
 
   // ---------- bonequinho ----------
   const LUG = [ // [t, x, y, escala]
-    [0, 690, 1040, .9], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [ct.t0, 702, 830, .95], [ct.t0 + .5, 700, 600, 1.0],
-    [cta.t0, 700, 600, 1.0], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
+    [0, 690, 1040, .9], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
   let bx = 690, by = 1040, bs = .9, hop = 0;
   for (let i = 0; i < LUG.length - 1; i++) { const [a, x1, y1, s1] = LUG[i], [b, x2, y2, s2] = LUG[i + 1];
     if (t >= a && t <= b) { const u = eio(lin(t, a, b)); bx = x1 + (x2 - x1) * u; by = y1 + (y2 - y1) * u; bs = s1 + (s2 - s1) * u;

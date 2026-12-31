@@ -22,7 +22,6 @@ PARTES = {
   ('deposito', 6, "Cada número é um depósito. | O seis vale seis reais. | O trezentos, trezentos reais. | E o maior, seiscentos."),
   ('soma', 5, "Marcou todos? | Você juntou trinta mil e trezentos reais."),
   ('ordem', 6, "E a ordem é você que escolhe. | Dia apertado, marca um pequeno. | Dia de salário, marca os grandes."),
-  ('conta', 4.5, "Dá uns duzentos e cinquenta reais por dia, | de janeiro a abril."),
   ('cta', 11, "Gostou? Comenta eu topo aqui embaixo. | E salva esse vídeo. | Agora vem aqui no meu perfil. | Clica em seguir pra não perder nada. | E no link da bio, você pega essa tabela, pronta pra imprimir."),
  ],
 }

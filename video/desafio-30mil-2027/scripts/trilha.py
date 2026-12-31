@@ -22,7 +22,7 @@ def main():
         L[i:j, 0] += s * l * .707; L[i:j, 1] += s * r * .707
         send[i:j, 0] += s * rev * l * .707; send[i:j, 1] += s * rev * r * .707
     PROG = [(48, 52, 55), (55, 59, 62), (57, 60, 64), (53, 57, 60)]   # C G Am F
-    pulso = (SC['tabela']['t0'], SC['conta']['t1'])
+    pulso = (SC['tabela']['t0'], SC['ordem']['t1'])
     EV += [(0.0, 'piano e pad em Dó maior, 96 BPM'), (round(pulso[0], 2), 'entra o pulso leve (kick e shaker)'),
            (round(SC['soma']['t0'], 2), 'melodia no agudo: a tabela se enche'), (round(SC['cta']['t0'], 2), 'textura só de piano e pad no CTA')]
     t, k = 0.0, 0

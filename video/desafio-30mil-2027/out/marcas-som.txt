@@ -1,4 +1,4 @@
-MARCAS · Desafio R$ 10 mil em 6 meses · 46.04 s · 30 fps
+MARCAS · Desafio R$ 10 mil em 6 meses · 41.54 s · 30 fps
 Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
 
 CENAS E FALAS (entrada de cada trecho da narração)
@@ -27,16 +27,12 @@ Cena 5 · ordem · 24.24–30.24 s
    26.09– 27.75  Dia apertado, marca um pequeno.
    27.81– 29.59  Dia de salário, marca os grandes.
 
-Cena 6 · conta · 30.24–34.74 s
-   30.49– 32.61  Dá uns duzentos e cinquenta reais por dia,
-   32.73– 33.63  de janeiro a abril.
-
-Cena 7 · cta · 34.74–45.74 s
-   34.99– 36.89  Gostou? Comenta eu topo aqui embaixo.
-   36.93– 37.94  E salva esse vídeo.
-   37.98– 39.27  Agora vem aqui no meu perfil.
-   39.33– 40.92  Clica em seguir pra não perder nada.
-   41.01– 44.17  E no link da bio, você pega essa tabela, pronta pra imprimir.
+Cena 6 · cta · 30.24–41.24 s
+   30.49– 32.39  Gostou? Comenta eu topo aqui embaixo.
+   32.43– 33.44  E salva esse vídeo.
+   33.48– 34.77  Agora vem aqui no meu perfil.
+   34.83– 36.42  Clica em seguir pra não perder nada.
+   36.51– 39.67  E no link da bio, você pega essa tabela, pronta pra imprimir.
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
@@ -52,9 +48,9 @@ TRILHA E EFEITOS
  26.99  marca-texto marcando
  28.71  marca-texto marcando
  29.16  marca-texto marcando
- 34.74  textura só de piano e pad no CTA
- 35.60  folha entra (whoosh)
- 37.31  folha entra (whoosh)
- 37.98  folha entra (whoosh)
- 39.99  carimbo SALVA ESSE VÍDEO
- 41.59  carimbo SALVA ESSE VÍDEO
+ 30.24  textura só de piano e pad no CTA
+ 31.11  folha entra (whoosh)
+ 32.81  folha entra (whoosh)
+ 33.48  folha entra (whoosh)
+ 35.49  carimbo SALVA ESSE VÍDEO
+ 37.09  carimbo SALVA ESSE VÍDEO
