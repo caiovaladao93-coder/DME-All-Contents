@@ -1,0 +1,60 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 47.66 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–4.75 s
+    0.25–  2.20  Trinta mil reais em quatro meses.
+    2.58–  4.30  Começando em janeiro de 2027.
+
+Cena 2 · tabela · 4.75–10.76 s
+    5.00–  6.37  O segredo é uma tabela
+    6.59–  7.82  com cem quadradinhos,
+    8.04– 10.31  do seis ao seiscentos, de seis em seis.
+
+Cena 3 · deposito · 10.76–18.40 s
+   11.01– 12.55  Cada número é um depósito.
+   12.93– 14.30  O seis vale seis reais.
+   14.68– 16.33  O trezentos, trezentos reais.
+   16.71– 17.95  E o maior, seiscentos.
+
+Cena 4 · soma · 18.40–23.40 s
+   18.65– 19.42  Marcou todos?
+   19.80– 22.22  Você juntou trinta mil e trezentos reais.
+
+Cena 5 · ordem · 23.40–30.27 s
+   23.65– 25.39  E a ordem é você que escolhe.
+   25.77– 27.54  Dia apertado, marca um pequeno.
+   27.92– 29.82  Dia de salário, marca os grandes.
+
+Cena 6 · conta · 30.27–34.81 s
+   30.52– 33.01  Dá uns duzentos e cinquenta reais por dia,
+   33.23– 34.36  de janeiro a abril.
+
+Cena 7 · cta · 34.81–47.66 s
+   35.06– 37.19  Gostou? Comenta eu topo aqui embaixo.
+   37.57– 38.70  E salva esse vídeo.
+   39.08– 40.80  Agora vem aqui no meu perfil.
+   41.18– 43.32  Clica em seguir pra não perder nada.
+   43.70– 47.21  E no link da bio, você pega essa tabela, pronta pra imprimir.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  4.75  entra o pulso leve (kick e shaker)
+  6.59  clique dos números
+ 13.08  marca-texto marcando
+ 14.88  marca-texto marcando
+ 16.91  marca-texto marcando
+ 18.40  melodia no agudo: a tabela se enche
+ 18.55  notas subindo (onda verde)
+ 20.00  sino: R$ 10.100
+ 26.67  marca-texto marcando
+ 28.82  marca-texto marcando
+ 29.27  marca-texto marcando
+ 34.81  textura só de piano e pad no CTA
+ 35.67  folha entra (whoosh)
+ 37.89  folha entra (whoosh)
+ 39.08  folha entra (whoosh)
+ 41.97  carimbo SALVA ESSE VÍDEO
+ 44.31  carimbo SALVA ESSE VÍDEO
