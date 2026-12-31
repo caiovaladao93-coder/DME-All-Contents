@@ -137,14 +137,14 @@ const salva = el('div', `left:250px;top:780px;height:120px;padding:0 44px 0 30px
   `partiu! começamos hoje`);
 const rCom = el('div', `left:70px;top:590px`, '<svg id="rc" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>'), rSal = el('div', `left:70px;top:810px`, '<svg id="rs" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>');
 const vem = el('div', `left:90px;top:520px;font:800 76px/1 Bricolage;color:${C.verde};white-space:nowrap`, 'Vem pro meu <span style="color:${C.verm}">perfil</span>'.replace('${C.verm}', C.verm));
-const PW = 1000, PH = 660, IW = 1206, IH = 934, S0 = PW / IW;
+const PW = 1000, PH = 660, IW = 1206, IH = 885, S0 = PW / IW;
 const pff = el('div', `left:40px;top:640px;width:${PW}px;height:${PH}px;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(14,59,44,.45),0 0 0 6px ${C.verde};background:#0D0E10`);
 const pfw = el('div', `left:0;top:0;width:${IW}px;height:${IH}px;transform-origin:0 0`,
   `<img src="assets/perfil.jpg" style="position:absolute;left:0;top:0;width:${IW}px;height:${IH}px">
-   <div id="hlT" style="position:absolute;left:44px;top:603px;width:706px;height:60px;border-radius:10px;background:rgba(244,201,93,.45);transform-origin:0 50%"></div>
-   <div id="segd" style="position:absolute;left:48px;top:822px;width:492px;height:96px;border-radius:18px;background:#2C2F34;color:#FBFAF6;font:700 44px/96px Source;text-align:center">Seguindo ✓</div>
-   <div style="position:absolute;left:28px;top:802px"><svg id="rg" width="572" height="176" viewBox="-20 -20 572 176" style="position:absolute;overflow:visible"><path d="M266.0 4 C516.04 2 530 40.8 528 68.0 C526 119.68 361.76000000000005 134 266.0 132 C106.4 132 4 111.52 4 68.0 C4 24.48 133.0 6 308.56 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div><div style="position:absolute;left:24px;top:716px"><svg id="rl" width="600" height="122" viewBox="-20 -20 600 122" style="position:absolute;overflow:visible"><path d="M280.0 4 C543.1999999999999 2 558 24.599999999999998 556 41.0 C554 72.16 380.8 80 280.0 78 C112.0 78 4 67.24 4 41.0 C4 14.76 140.0 6 324.79999999999995 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
-   <div id="tapS" style="position:absolute;left:294px;top:869px"></div><div id="tapL" style="position:absolute;left:320px;top:757px"></div>`, pff);
+   <div id="hlT" style="position:absolute;left:44px;top:595px;width:560px;height:60px;border-radius:10px;background:rgba(244,201,93,.45);transform-origin:0 50%"></div>
+   <div id="segd" style="position:absolute;left:48px;top:757px;width:492px;height:94px;border-radius:18px;background:#2C2F34;color:#FBFAF6;font:700 44px/94px Source;text-align:center">Seguindo ✓</div>
+   <div style="position:absolute;left:28px;top:737px"><svg id="rg" width="572" height="176" viewBox="-20 -20 572 176" style="position:absolute;overflow:visible"><path d="M266.0 4 C516.04 2 530 40.8 528 68.0 C526 119.68 361.76000000000005 134 266.0 132 C106.4 132 4 111.52 4 68.0 C4 24.48 133.0 6 308.56 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div><div style="position:absolute;left:24px;top:651px"><svg id="rl" width="600" height="122" viewBox="-20 -20 600 122" style="position:absolute;overflow:visible"><path d="M280.0 4 C543.1999999999999 2 558 24.599999999999998 556 41.0 C554 72.16 380.8 80 280.0 78 C112.0 78 4 67.24 4 41.0 C4 14.76 140.0 6 324.79999999999995 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
+   <div id="tapS" style="position:absolute;left:294px;top:804px"></div><div id="tapL" style="position:absolute;left:285px;top:692px"></div>`, pff);
 const hlT = pfw.querySelector('#hlT'), segd = pfw.querySelector('#segd');
 const tapEl = host => { const r = el('div', `left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:10px solid #FBFAF6`, '', host);
   const d = el('div', `left:-32px;top:-32px;width:64px;height:64px;border-radius:50%;background:rgba(251,250,246,.9);box-shadow:0 0 0 6px rgba(14,59,44,.5)`, '', host); return [r, d]; };
@@ -195,7 +195,7 @@ const pickT = {};
 for (let n = 1; n <= N; n += 14) ev(numT(n), 'tic');
 Object.values(ringT).forEach(t => ev(t, 'marca'));
 for (let d = 0; d <= 26; d += 2) ev(sm.t0 + .15 + d * .07, 'onda');
-ev(.25, 'pop'); ev(ph('gancho', 2).t0, 'carimbo'); ev(ph('soma', 3).t0 + .2, 'total'); ev(ph('ordem', 1).t0 + .1, 'carimbo'); Object.values(pickT).forEach(t => ev(t, 'marca'));
+ev(.25, 'pop');  ev(ph('soma', 3).t0 + .2, 'total'); ev(ph('ordem', 1).t0 + .1, 'carimbo'); Object.values(pickT).forEach(t => ev(t, 'marca'));
 const cw = (i, w) => (SC.cta.words.find(q => q.p === i && q.w.toLowerCase().replace(/[^a-zà-ú]/g, '') === w) || ph('cta', i)).t0;
 const KC = { com: cw(0, 'marca'), sal: ph('cta', 1).t0 + .1, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
 ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
@@ -230,8 +230,8 @@ window.renderAt = t => {
   { const d0 = ou.t0 + .1; put(dica, vis(t, d0, cta.t0 + .2, .3), 0, 40 * (1 - eo(lin(t, d0, d0 + .4))), .85 + .15 * back(lin(t, d0, d0 + .4)));
     const e1 = ou.t0 + .9, e2 = ph('outras', 1).t0 + .3; put(d1, t >= e1 ? 1 : 0, 0, 0, .6 + .4 * back(lin(t, e1, e1 + .3))); put(d2, t >= e2 ? 1 : 0, 0, 0, .6 + .4 * back(lin(t, e2, e2 + .3))); }
   { const j0 = ph('ordem', 1).t0 + .1; put(juntos, vis(t, j0, ou.t0 + .25, .2, .25), 0, 0, 1.6 - .6 * eo(lin(t, j0, j0 + .25)), -8); }
-  { const c0 = ph('gancho', 2).t0; put(ctaIni, vis(t, c0 - .05, gEnd, .25), 0, 0, .7 + .3 * back(lin(t, c0 - .05, c0 + .3))); }
-  { const c0 = gEnd - .2; put(selo, vis(t, c0, 1e6, .3), 0, 0, .7 + .3 * back(lin(t, c0, c0 + .35))); }
+  put(ctaIni, 0);   // CTA do início removido a pedido do usuário
+  { const c0 = cta.t0; put(selo, vis(t, c0, 1e6, .3), 0, 0, .7 + .3 * back(lin(t, c0, c0 + .35))); }
   put(perfil, 1 - lin(t, TL.dur - .2, TL.dur));
   put(head, vis(t, gEnd - .2, ct.t1 + 50, .4) * (1 - .0 * 0), 0, -20 * (1 - eo(lin(t, gEnd - .2, gEnd + .3))));
   // grade
@@ -283,7 +283,7 @@ window.renderAt = t => {
   rCom.style.opacity = 0; rSal.style.opacity = 0;
   put(vem, vis(t, P2, TL.dur + 1, .3), 0, 20 * (1 - eo(lin(t, P2, P2 + .4))));
   const pin = back(lin(t, P2, P2 + .6)); put(pff, t >= P2 ? 1 : 0, 0, (1 - pin) * 1300, 1, 4 * (1 - eo(lin(t, P2, P2 + .6))));
-  const z = eio(lin(t, ph('cta', 3).t0 - .1, ph('cta', 3).t0 + .6)), S = S0 + (1.15 - S0) * z, fx = 603 + (400 - 603) * z, fy = 542 + (760 - 542) * z;
+  const z = eio(lin(t, ph('cta', 3).t0 - .1, ph('cta', 3).t0 + .6)), S = S0 + (1.15 - S0) * z, fx = 603 + (400 - 603) * z, fy = 500 + (695 - 500) * z;
   pfw.style.transform = `translate(${(PW / 2 - fx * S).toFixed(1)}px,${(PH / 2 - fy * S).toFixed(1)}px) scale(${S.toFixed(4)})`;
   drawRing(pfw.querySelector('#rg'), KC.seg - .2, t >= KC.seg - .2 ? 1 : 0); tap(TS, KC.seg + .2);
   const sg = back(lin(t, KC.seg + .25, KC.seg + .6)); segd.style.opacity = t >= KC.seg + .25 ? 1 : 0; segd.style.transform = `scale(${(.6 + .4 * sg).toFixed(3)})`;
@@ -303,7 +303,7 @@ window.renderAt = t => {
   const aim = (tx, ty) => Math.max(20, Math.min(165, Math.atan2(-(tx - sh.x), ty - sh.y) * 180 / Math.PI));
   let aL = 8, aR = -8, look = [0, 0], expr = 'feliz', bounce = 3 * Math.sin(t * 2 * Math.PI * 1.6);
   const ss = Math.sin(t * 11);
-  if (t >= ph('gancho', 2).t0 && t < g.t1 - .2) { aL = aim(600, 1280); look = [-1, .2]; expr = 'feliz'; }
+  if (false) { aL = aim(600, 1280); look = [-1, .2]; expr = 'feliz'; }
   else if (t < tb.t0) { aR = -150 + 14 * ss; expr = t < ph('gancho', 1).t0 ? 'uau' : 'feliz'; look = [-1, -.2]; }
   else if (t < dp.t0) { aL = aim(GX + GW / 2, GY + GH / 2); look = [-1, .2]; }
   else if (t < sm.t0 || (t >= od.t0 && t < od.t1)) { const p = penAt(t); const tx = p ? p.x : GX + GW / 2, ty = p ? p.y + 30 : GY + GH / 2;

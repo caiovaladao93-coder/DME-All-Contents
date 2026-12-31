@@ -17,7 +17,7 @@ LEAD, TAIL = .25, .45         # respiro no começo e no fim de cada cena
 # cada cena: (chave, duração mínima pedida no roteiro, frases). '|' separa trechos com pausa.
 PARTES = {
  1: [
-  ('gancho', 4.2, "Bora juntar quinze mil reais a dois? | Começando com um real. | A tabela tá no link da bio. | Olha como funciona."),
+  ('gancho', 4.2, "Bora juntar quinze mil reais a dois? | Começando com um real."),
   ('tabela', 4.8, "Sozinho parece muito, mas a dois fica leve. | É uma tabela só, com cento e setenta e seis quadradinhos, | do um ao cento e setenta e seis."),
   ('deposito', 6, "Cada um tem uma cor. | Você guardou quarenta? Pinta o quarenta de verde. | Quem tá com você guardou cem? | Pinta o cem de amarelo."),
   ('soma', 5, "Cada um no seu ritmo, | mas a tabela é uma só. | Marcaram todos? | Vocês juntaram mais de quinze mil reais."),
