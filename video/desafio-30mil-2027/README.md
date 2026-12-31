@@ -6,21 +6,25 @@ Reels 9:16 (1080×1920, 30 fps, 41,5 s) do perfil **Fora Dívida**. O corpo segu
 - 100 quadradinhos **de 6 em 6 reais**, de R$ 6 a R$ 600 (`VAL(n) = 6n`), que somam **R$ 30.300**.
 - Janeiro a abril de 2027 (120 dias). O vídeo e a tabela **não mostram o valor por dia**, porque o usuário pediu para tirar em 31/12 (quebra a expectativa).
 
-## Fecho (cena `cta`)
-1. "Gostou? Comenta eu topo aqui embaixo.": balão "comenta EU TOPO", circulado.
-2. "E salva esse vídeo.": botão "Salva esse vídeo", circulado.
-3. "Agora vem aqui no meu perfil.": o print sobe com o título "Vem pro meu perfil".
-4. "Clica em seguir pra não perder nada.": zoom no print, círculo e toque no Seguir, que vira "Seguindo ✓".
-5. "E no link da bio, você pega essa tabela, pronta pra imprimir.":
-   - círculo e toque no link;
-   - marca-texto em "Clique no Link e Baixe a Tabela!";
-   - a tabela de 30 mil (`assets/t30.png`) sai do link.
+## v2 (atual) · CTA mais claro, no formato do vídeo de 10 mil que viralizou
+- **Gancho em pergunta:** "Quer juntar trinta mil reais em quatro meses? Começando em janeiro de 2027."
+- **CTA logo no início:** "A tabela tá no link da bio. Mas olha como funciona." Entra o botão amarelo "Tabela no LINK DA BIO" (o bonequinho aponta para ele) e, depois, o selo fixo "TABELA NO LINK DA BIO ↑" ao lado de FORA DÍVIDA, até o fim.
+- **Sem valores:** não fala preço nem valor por dia (pedido do usuário).
+- **Fecho:**
+  1. "Gostou? Comenta eu vou, se você vai começar essa jornada comigo.", com o balão "comenta EU VOU" circulado.
+  2. O print do perfil.
+  3. Seguir → "Seguindo ✓".
+  4. Link da bio → a tabela de 30 mil sai do link.
+  - O "salva esse vídeo" saiu.
 
-## Voz
-A narração usa a voz do bonequinho (`UwBqabfIgmkKBSj6580V`, eleven_multilingual_v2, stability 0,45, similarity 0,8, style 0,3), gerada pelo MCP da ElevenLabs em 31/12. Das duas tomadas, entrou a take1 (`voz/take1.mp3`), com os tempos de palavra em `voz/take1-palavras.json`, alinhada por `python3 scripts/alinhar_voz.py take1`: a fala do valor por dia foi cortada (as palavras do fecho levam a origem `take1b`, cópia da take1, para o corte ficar logo depois de "os grandes."), e as outras frases casaram e o vídeo dura 41,5 s. A mixagem tem sidechain e loudnorm a -14 LUFS (resultado: -14,2 LUFS, pico -2,5 dBFS).
+A voz é uma tomada nova (`voz/take1.mp3` + `voz/take1-palavras.json`), alinhada por `python3 scripts/alinhar_voz.py take1`: as 20 frases casaram, o vídeo tem 46,0 s e a mixagem ficou em -14,0 LUFS. A v1 (41,5 s: gancho afirmativo, comenta EU TOPO + salva) está em `out/*-v1-*.mp4`, com a voz em `voz/v1/`.
+
+**Antes de postar:** a tabela de 30 mil precisa estar na página do link da bio. A página tem só as de 2, 5, 10 e 20 mil, e o vídeo promete a de 30.
 
 ## Saídas
-- `out/Desafio-30mil-4meses-2027-narrado.mp4`, com a versão só com trilha em `out/Desafio-30mil-4meses-2027-so-trilha.mp4`
+- `out/Desafio-30mil-4meses-2027-v2-narrado.mp4` (atual)
+- `out/Desafio-30mil-4meses-2027-v1-narrado.mp4`
+- `out/Desafio-30mil-4meses-2027-v1-so-trilha.mp4`
 - `out/capa.png`
 - `out/legenda-instagram.txt`
 - `out/marcas-som.txt`
