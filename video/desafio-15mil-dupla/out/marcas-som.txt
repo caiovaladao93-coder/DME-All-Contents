@@ -1,0 +1,60 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 47.74 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–6.52 s
+    0.25–  2.03  Bora juntar quinze mil reais a dois?
+    2.21–  3.69  Começando com um real.
+    3.89–  5.13  A tabela tá no link da bio.
+    5.29–  6.07  Olha como funciona.
+
+Cena 2 · tabela · 6.52–14.80 s
+    6.77–  9.03  Sozinho parece muito, mas a dois fica leve.
+    9.23– 12.49  É uma tabela só, com cento e setenta e seis quadradinhos,
+   12.69– 14.35  do um ao cento e setenta e seis.
+
+Cena 3 · deposito · 14.80–22.06 s
+   15.05– 15.91  Cada um tem uma cor.
+   16.05– 18.45  Você guardou quarenta? Pinta o quarenta de verde.
+   18.65– 20.33  Quem tá com você guardou cem?
+   20.49– 21.61  Pinta o cem de amarelo.
+
+Cena 4 · soma · 22.06–28.42 s
+   22.31– 23.37  Cada um no seu ritmo,
+   23.47– 24.73  mas a tabela é uma só.
+   24.93– 25.73  Marcaram todos?
+   25.97– 27.97  Vocês juntaram mais de quinze mil reais.
+
+Cena 5 · ordem · 28.42–31.62 s
+   28.67– 29.73  Sozinho dá preguiça.
+   29.95– 31.17  A dois, um lembra o outro.
+
+Cena 6 · outras · 31.62–35.88 s
+   31.87– 33.79  Dica: guardem numa conta separada,
+   33.93– 35.43  que os dois consigam acompanhar.
+
+Cena 7 · cta · 35.88–47.44 s
+   36.13– 37.55  Marca aqui quem vai guardar com você.
+   37.77– 39.79  Se a pessoa topar, vocês começam juntos.
+   40.01– 41.23  Agora vem aqui no meu perfil.
+   41.45– 43.31  Clica em seguir pra não perder nada.
+   43.57– 46.99  E no link da bio, você pega a tabela de quinze mil a dois.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.25  pop
+  3.89  carimbo SALVA ESSE VÍDEO
+  6.52  entra o pulso leve (kick e shaker)
+  9.23  clique dos números
+ 17.53  marca-texto marcando
+ 20.99  marca-texto marcando
+ 22.06  melodia no agudo: a tabela se enche
+ 22.21  notas subindo (onda verde)
+ 26.17  sino: R$ 10.100
+ 30.05  carimbo SALVA ESSE VÍDEO
+ 35.88  textura só de piano e pad no CTA
+ 36.33  folha entra (whoosh)
+ 40.01  folha entra (whoosh)
+ 42.14  carimbo SALVA ESSE VÍDEO
+ 44.11  carimbo SALVA ESSE VÍDEO
