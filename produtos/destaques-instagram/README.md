@@ -17,7 +17,7 @@ Capas e stories dos destaques do perfil, mais a tabela grátis de R$ 1 mil e a b
 ## Tabela grátis
 - Arquivo: `gratis/tabela-gratis-1mil.pdf` (A4) e `.png`.
 - Conteúdo: 45 quadradinhos, do R$ 1 ao R$ 45, que somam R$ 1.035. Não tem data, então serve para começar a qualquer momento.
-- Coloque o PDF num link aberto (Drive ou a sua página) e use esse link no story Grátis e no direct.
+- Link aberto no Drive (qualquer pessoa com o link pode ver e baixar): https://drive.google.com/file/d/15MJuiVbubpzMTrNK5eAO4SieNiCVE-Zd/view?usp=drivesdk. Use esse link no story Grátis e no direct.
 
 ## Bio
 Está em `bio.txt`. A página do link precisa ter as tabelas de R$ 1 mil (grátis), R$ 30 mil e R$ 50 mil.
