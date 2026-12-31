@@ -21,6 +21,7 @@ A ideia é uma tabela só para duas pessoas, cada uma com uma cor: **verde** par
 
 ## Tabela (produto na Cakto)
 - `tabela.html` gera `out/tabela-15mil-a-dois.pdf` (A4, uma página) e o `.png` com `node scripts/exportar.js`.
+- No Google Drive (leitura por link, para a entrega da Cakto): https://drive.google.com/file/d/1yJ4lI_DxUT95wtqY16QRzKyGLVQ9oTlj/view
 - O mesmo comando gera a miniatura do vídeo, os eventos de som e a capa.
 
 ## Saídas
