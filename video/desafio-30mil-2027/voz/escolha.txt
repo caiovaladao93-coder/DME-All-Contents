@@ -1,2 +1,2 @@
 Tomada escolhida: take1 (menor custo de alinhamento)
-  take1: custo 0.00, fronteiras casadas com pausa 18/18
+  take1: custo 0.00, fronteiras casadas com pausa 20/20

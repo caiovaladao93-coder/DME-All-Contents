@@ -63,6 +63,11 @@ function captions(t) {
 const g = SC.gancho;
 const bigN = el('div', `left:90px;top:580px;font:800 196px/1 'Bricolage';color:${C.verde};letter-spacing:-.03em;white-space:nowrap`, 'R$ 0');
 const big2 = el('div', `left:94px;top:800px;font:800 110px/1 'Bricolage';color:${C.verm};white-space:nowrap`, 'em 4 meses');
+const quer = el('div', `left:92px;top:470px;font:800 76px/1 'Bricolage';color:${C.verde};white-space:nowrap`, 'Quer juntar');
+const ctaIni = el('div', `left:90px;top:1110px;height:104px;padding:0 32px 0 22px;border-radius:60px;background:${C.amar};display:flex;align-items:center;gap:16px;white-space:nowrap;
+  box-shadow:0 8px 0 #C79A2E;font:800 50px Bricolage;color:${C.verde};transform-origin:0 50%`,
+  `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="${C.verde}" stroke-width="7" stroke-linecap="round"><path d="M27 37 L37 27"/><path d="M22 30 L16 36 A9 9 0 0 0 28 48 L34 42"/><path d="M42 34 L48 28 A9 9 0 0 0 36 16 L30 22"/></svg>Tabela no <span style="color:${C.verm}">LINK DA BIO</span>`);
+const selo = el('div', `left:340px;top:200px;padding:9px 20px 8px;border-radius:40px;background:${C.amar};font:800 28px 'Bricolage';letter-spacing:.05em;color:${C.verde};white-space:nowrap;box-shadow:0 4px 0 #C79A2E`, 'TABELA NO LINK DA BIO ↑');
 const big3 = el('div', `left:90px;top:960px;display:flex;align-items:center;gap:26px;font:700 46px 'Source';color:${C.verde};white-space:nowrap`,
   `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
    <rect x="8" y="16" width="76" height="68" rx="10"/><line x1="8" y1="38" x2="84" y2="38"/><line x1="28" y1="6" x2="28" y2="24"/><line x1="64" y1="6" x2="64" y2="24"/>
@@ -109,7 +114,7 @@ const nota = el('div', `left:90px;top:1400px;font:600 36px 'Source';color:${C.ve
 // ---------- cena 7 · fecho sobre o print do perfil ----------
 const coment = el('div', `left:90px;top:610px;height:120px;padding:0 44px 0 30px;border-radius:30px 30px 30px 8px;background:#fff;border:6px solid ${C.verde};display:flex;align-items:center;gap:22px;
   white-space:nowrap;transform-origin:0 100%;box-shadow:0 12px 30px rgba(14,59,44,.2)`,
-  `<svg width="66" height="66" viewBox="0 0 54 54" fill="none" stroke="${C.verde}" stroke-width="5" stroke-linejoin="round"><path d="M8 10 H46 V36 H24 L13 46 V36 H8 Z"/></svg><span style="font:700 50px 'Source';color:${C.verde}">comenta</span><span style="font:800 66px 'Bricolage';color:${C.verm}">EU TOPO</span>`);
+  `<svg width="66" height="66" viewBox="0 0 54 54" fill="none" stroke="${C.verde}" stroke-width="5" stroke-linejoin="round"><path d="M8 10 H46 V36 H24 L13 46 V36 H8 Z"/></svg><span style="font:700 50px 'Source';color:${C.verde}">comenta</span><span style="font:800 66px 'Bricolage';color:${C.verm}">EU VOU</span>`);
 const salva = el('div', `left:90px;top:830px;height:120px;padding:0 44px 0 30px;border-radius:60px;background:${C.verde};display:flex;align-items:center;gap:22px;
   white-space:nowrap;transform-origin:20% 50%;box-shadow:0 12px 30px rgba(14,59,44,.25);font:800 60px Bricolage;color:${C.creme}`,
   `<svg width="46" height="58" viewBox="0 0 40 50"><path d="M4 4 H36 V46 L20 34 L4 46Z" fill="${C.amar}"/></svg>Salva esse vídeo`);
@@ -173,10 +178,10 @@ const pickT = { 3: ph('ordem', 1).t0 + .9, 98: ph('ordem', 2).t0 + .9, 100: ph('
 for (let n = 1; n <= N; n += 9) ev(numT(n), 'tic');
 Object.values(ringT).forEach(t => ev(t, 'marca'));
 for (let d = 0; d <= 18; d += 2) ev(sm.t0 + .15 + d * .07, 'onda');
-ev(.25, 'pop'); ev(ph('soma', 1).t0 + .2, 'total'); Object.values(pickT).forEach(t => ev(t, 'marca'));
+ev(.25, 'pop'); ev(ph('gancho', 2).t0, 'carimbo'); ev(ph('soma', 1).t0 + .2, 'total'); Object.values(pickT).forEach(t => ev(t, 'marca'));
 const cw = (i, w) => (SC.cta.words.find(q => q.p === i && q.w.toLowerCase().replace(/[^a-zà-ú]/g, '') === w) || ph('cta', i)).t0;
-const KC = { com: cw(0, 'comenta'), sal: cw(1, 'salva'), ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
-ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.sal, 'pop'); ev(KC.sal + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
+const KC = { com: cw(0, 'comenta'), sal: 1e6, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
+ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
 ev(KC.seg + .25, 'carimbo'); ev(KC.link + .3, 'carimbo'); ev(KC.tab, 'pop');
 window.__events = EV;
 
@@ -198,6 +203,9 @@ window.renderAt = t => {
   bigN.textContent = 'R$ 30.000';
   put(bigN, vis(t, -1, gEnd, .2), 0, 0, 1 + .05 * Math.max(0, Math.sin(Math.PI * lin(t, .25, .65))));
   put(big2, vis(t, -1, gEnd, .25));
+  put(quer, vis(t, -1, gEnd, .2));
+  { const c0 = ph('gancho', 2).t0; put(ctaIni, vis(t, c0 - .05, gEnd, .25), 0, 0, .7 + .3 * back(lin(t, c0 - .05, c0 + .3))); }
+  { const c0 = gEnd - .2; put(selo, vis(t, c0, 1e6, .3), 0, 0, .7 + .3 * back(lin(t, c0, c0 + .35))); }
   put(big3, vis(t, ph('gancho', 1).t0, gEnd, .3), 0, 30 * (1 - eo(lin(t, ph('gancho', 1).t0, ph('gancho', 1).t0 + .4))));
   put(perfil, 1 - lin(t, TL.dur - .2, TL.dur));
   put(head, vis(t, gEnd - .2, ct.t1 + 50, .4) * (1 - .0 * 0), 0, -20 * (1 - eo(lin(t, gEnd - .2, gEnd + .3))));
@@ -261,7 +269,7 @@ window.renderAt = t => {
 
   // ---------- bonequinho ----------
   const LUG = [ // [t, x, y, escala]
-    [0, 690, 1040, .9], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
+    [0, 690, 1040, .9], [ph('gancho', 2).t0 - .2, 690, 1040, .9], [ph('gancho', 2).t0 + .3, 880, 1040, .85], [g.t1 - .3, 880, 1040, .85], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
   let bx = 690, by = 1040, bs = .9, hop = 0;
   for (let i = 0; i < LUG.length - 1; i++) { const [a, x1, y1, s1] = LUG[i], [b, x2, y2, s2] = LUG[i + 1];
     if (t >= a && t <= b) { const u = eio(lin(t, a, b)); bx = x1 + (x2 - x1) * u; by = y1 + (y2 - y1) * u; bs = s1 + (s2 - s1) * u;
@@ -270,7 +278,8 @@ window.renderAt = t => {
   const aim = (tx, ty) => Math.max(20, Math.min(165, Math.atan2(-(tx - sh.x), ty - sh.y) * 180 / Math.PI));
   let aL = 8, aR = -8, look = [0, 0], expr = 'feliz', bounce = 3 * Math.sin(t * 2 * Math.PI * 1.6);
   const ss = Math.sin(t * 11);
-  if (t < tb.t0) { aR = -150 + 14 * ss; expr = t < ph('gancho', 1).t0 ? 'uau' : 'feliz'; look = [-1, -.2]; }
+  if (t >= ph('gancho', 2).t0 && t < g.t1 - .2) { aL = aim(600, 1160); look = [-1, .2]; expr = 'feliz'; }
+  else if (t < tb.t0) { aR = -150 + 14 * ss; expr = t < ph('gancho', 1).t0 ? 'uau' : 'feliz'; look = [-1, -.2]; }
   else if (t < dp.t0) { aL = aim(GX + GW / 2, GY + GH / 2); look = [-1, .2]; }
   else if (t < sm.t0 || (t >= od.t0 && t < od.t1)) { const p = penAt(t); const tx = p ? p.x : GX + GW / 2, ty = p ? p.y + 30 : GY + GH / 2;
     aL = aim(tx, ty); look = [-1, Math.max(-1, Math.min(1, (ty - sh.y) / 400))];

@@ -17,12 +17,12 @@ LEAD, TAIL = .25, .45         # respiro no começo e no fim de cada cena
 # cada cena: (chave, duração mínima pedida no roteiro, frases). '|' separa trechos com pausa.
 PARTES = {
  1: [
-  ('gancho', 4.2, "Trinta mil reais em quatro meses. | Começando em janeiro de 2027."),
+  ('gancho', 4.2, "Quer juntar trinta mil reais em quatro meses? | Começando em janeiro de 2027. | A tabela tá no link da bio. | Mas olha como funciona."),
   ('tabela', 4.8, "O segredo é uma tabela | com cem quadradinhos, | do seis ao seiscentos, de seis em seis."),
   ('deposito', 6, "Cada número é um depósito. | O seis vale seis reais. | O trezentos, trezentos reais. | E o maior, seiscentos."),
   ('soma', 5, "Marcou todos? | Você juntou trinta mil e trezentos reais."),
   ('ordem', 6, "E a ordem é você que escolhe. | Dia apertado, marca um pequeno. | Dia de salário, marca os grandes."),
-  ('cta', 11, "Gostou? Comenta eu topo aqui embaixo. | E salva esse vídeo. | Agora vem aqui no meu perfil. | Clica em seguir pra não perder nada. | E no link da bio, você pega essa tabela, pronta pra imprimir."),
+  ('cta', 11, "Gostou? Comenta eu vou, | se você vai começar essa jornada comigo. | Agora vem aqui no meu perfil. | Clica em seguir pra não perder nada. | E no link da bio, você pega a tabela de trinta mil, pronta pra imprimir."),
  ],
 }
 

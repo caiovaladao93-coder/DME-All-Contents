@@ -1,56 +1,58 @@
-MARCAS · Desafio R$ 10 mil em 6 meses · 41.54 s · 30 fps
+MARCAS · Desafio R$ 10 mil em 6 meses · 45.99 s · 30 fps
 Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
 
 CENAS E FALAS (entrada de cada trecho da narração)
 
-Cena 1 · gancho · 0.00–5.98 s
-    0.25–  2.38  Trinta mil reais em quatro meses.
-    2.46–  5.53  Começando em janeiro de 2027.
+Cena 1 · gancho · 0.00–8.86 s
+    0.25–  2.86  Quer juntar trinta mil reais em quatro meses?
+    2.88–  5.74  Começando em janeiro de 2027.
+    5.82–  7.16  A tabela tá no link da bio.
+    7.20–  8.41  Mas olha como funciona.
 
-Cena 2 · tabela · 5.98–11.76 s
-    6.23–  7.37  O segredo é uma tabela
-    7.42–  8.68  com cem quadradinhos,
-    8.76– 11.31  do seis ao seiscentos, de seis em seis.
+Cena 2 · tabela · 8.86–14.64 s
+    9.11– 10.48  O segredo é uma tabela
+   10.53– 11.71  com cem quadradinhos,
+   11.76– 14.19  do seis ao seiscentos, de seis em seis.
 
-Cena 3 · deposito · 11.76–19.24 s
-   12.01– 13.45  Cada número é um depósito.
-   13.53– 15.08  O seis vale seis reais.
-   15.13– 17.05  O trezentos, trezentos reais.
-   17.13– 18.79  E o maior, seiscentos.
+Cena 3 · deposito · 14.64–21.96 s
+   14.89– 16.52  Cada número é um depósito.
+   16.59– 18.31  O seis vale seis reais.
+   18.38– 20.14  O trezentos, trezentos reais.
+   20.17– 21.52  E o maior, seiscentos.
 
-Cena 4 · soma · 19.24–24.24 s
-   19.49– 20.32  Marcou todos?
-   20.38– 22.45  Você juntou trinta mil e trezentos reais.
+Cena 4 · soma · 21.96–26.96 s
+   22.21– 23.10  Marcou todos?
+   23.21– 25.52  Você juntou trinta mil e trezentos reais.
 
-Cena 5 · ordem · 24.24–30.24 s
-   24.49– 26.04  E a ordem é você que escolhe.
-   26.09– 27.75  Dia apertado, marca um pequeno.
-   27.81– 29.59  Dia de salário, marca os grandes.
+Cena 5 · ordem · 26.96–33.63 s
+   27.21– 29.00  E a ordem é você que escolhe.
+   29.21– 31.08  Dia apertado, marca um pequeno.
+   31.23– 33.18  Dia de salário, marca os grandes.
 
-Cena 6 · cta · 30.24–41.24 s
-   30.49– 32.39  Gostou? Comenta eu topo aqui embaixo.
-   32.43– 33.44  E salva esse vídeo.
-   33.48– 34.77  Agora vem aqui no meu perfil.
-   34.83– 36.42  Clica em seguir pra não perder nada.
-   36.51– 39.67  E no link da bio, você pega essa tabela, pronta pra imprimir.
+Cena 6 · cta · 33.63–45.69 s
+   33.88– 35.22  Gostou? Comenta eu vou,
+   35.33– 37.78  se você vai começar essa jornada comigo.
+   37.90– 39.49  Agora vem aqui no meu perfil.
+   39.57– 41.46  Clica em seguir pra não perder nada.
+   41.62– 45.24  E no link da bio, você pega a tabela de trinta mil, pronta pra imprimir.
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
   0.25  pop
-  5.98  entra o pulso leve (kick e shaker)
-  7.42  clique dos números
- 13.68  marca-texto marcando
- 15.33  marca-texto marcando
- 17.33  marca-texto marcando
- 19.24  melodia no agudo: a tabela se enche
- 19.39  notas subindo (onda verde)
- 20.58  sino: R$ 10.100
- 26.99  marca-texto marcando
- 28.71  marca-texto marcando
- 29.16  marca-texto marcando
- 30.24  textura só de piano e pad no CTA
- 31.11  folha entra (whoosh)
- 32.81  folha entra (whoosh)
- 33.48  folha entra (whoosh)
- 35.49  carimbo SALVA ESSE VÍDEO
- 37.09  carimbo SALVA ESSE VÍDEO
+  5.82  carimbo SALVA ESSE VÍDEO
+  8.86  entra o pulso leve (kick e shaker)
+ 10.53  clique dos números
+ 16.74  marca-texto marcando
+ 18.58  marca-texto marcando
+ 20.37  marca-texto marcando
+ 21.96  melodia no agudo: a tabela se enche
+ 22.11  notas subindo (onda verde)
+ 23.41  sino: R$ 10.100
+ 30.11  marca-texto marcando
+ 32.13  marca-texto marcando
+ 32.58  marca-texto marcando
+ 33.63  textura só de piano e pad no CTA
+ 34.52  folha entra (whoosh)
+ 37.90  folha entra (whoosh)
+ 40.31  carimbo SALVA ESSE VÍDEO
+ 42.19  carimbo SALVA ESSE VÍDEO
