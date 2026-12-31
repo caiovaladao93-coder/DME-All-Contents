@@ -32,3 +32,12 @@ def capa(n, em, quad, periodo, total, hlw):
 capa(2, 'EM 2 MESES', '63 quadradinhos', 'jan e fev 2027', '2.016', 590)
 capa(5, 'EM 3 MESES', '100 quadradinhos', 'jan a mar 2027', '5.050', 590)
 capa(10, 'EM 6 MESES', '100 quadradinhos', 'jan a jun 2027', '10.100', 590)
+
+# R$ 15 mil a dois (sem período): tabela para duas pessoas, cada uma com a sua cor
+LEG = ('<div class="a" style="left:72px;top:690px;font:700 34px/1.5 Source">'
+       '<div><i style="display:inline-block;width:34px;height:34px;border-radius:9px;background:#5FD39A;border:4px solid #0E3B2C;vertical-align:-8px;margin-right:14px"></i>você</div>'
+       '<div><i style="display:inline-block;width:34px;height:34px;border-radius:9px;background:#F4C95D;border:4px solid #0E3B2C;vertical-align:-8px;margin-right:14px"></i>quem guarda com você</div></div>')
+capa(15, 'A DOIS', '176 quadradinhos', 'do R$ 1 ao R$ 176', '15.576', 390)
+p = os.path.join(D, 'capa-tabela-15mil.html'); h = open(p).read()
+h = h.replace('TABELA DESAFIO 2027', 'TABELA DESAFIO A DOIS').replace('top:760px;transform:rotate(-8deg)', 'top:830px;transform:rotate(-8deg)').replace('</div></body>', LEG + '</div></body>')
+open(p, 'w').write(h)

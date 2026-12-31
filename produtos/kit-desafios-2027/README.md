@@ -34,3 +34,10 @@ O de 20 mil é novo (só a tabela; o vídeo fica para depois).
 ## Banners do checkout (Cakto)
 - `checkout/banner-tabela-2mil.png`, `banner-tabela-5mil.png`, `banner-tabela-10mil.png` e `banner-kit-desafio-2027.png` (16:9, 1600 × 900), para o espaço de imagem acima do formulário do checkout. Versão 2: fundo verde, bonequinho com balão de fala, moedas, quadradinhos e brilhos. Gerados por `python3 checkout/gerar.py` (HTML) e Playwright a 1600 × 900.
 - Capas quadradas das tabelas avulsas (2160 × 2160): `capa/capa-tabela-2mil.png`, `capa-tabela-5mil.png` e `capa-tabela-10mil.png`, geradas por `python3 capa/gerar_tabelas.py` + Playwright (1080 px, `deviceScaleFactor: 2`).
+
+## Tabela R$ 15 mil a dois (produto avulso na Cakto)
+- **Capa:** `capa/capa-tabela-15mil.png`, quadrada, 2160 × 2160. Traz a legenda das duas cores: verde para você e amarelo para quem guarda com você.
+- **Banner do checkout:** `checkout/banner-tabela-15mil.png`, 1600 × 900. Traz dois bonequinhos, o segundo de moletom verde, e o balão "A dois fica leve!".
+- **Sem período nem valor por dia:** 176 quadradinhos, do R$ 1 ao R$ 176, que somam R$ 15.576.
+- **Ilustração da tabela:** `capa/t15.png` mostra quadradinhos pintados nas duas cores, só como ilustração. É gerada por `node capa/t15-pintada.js` a partir de `video/desafio-15mil-dupla/tabela.html`.
+- **O PDF do produto** está em `video/desafio-15mil-dupla/out/tabela-15mil-a-dois.pdf`.

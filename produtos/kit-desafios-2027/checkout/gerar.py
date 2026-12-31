@@ -74,3 +74,17 @@ kit = (deco(99) + '<div class="a k">O PACOTE COMPLETO</div><div class="hl" style
        + MASC(940, 320, 540) + '<div class="a bal r" style="left:880px;top:170px">Tudo num<br>lugar só!</div>'
        + '<div class="a selo" style="left:1395px;top:250px;width:170px;height:170px"><b style="font-size:60px">4</b>tabelas</div>')
 open(os.path.join(D, 'banner-kit-desafio-2027.html'), 'w').write(page(kit))
+
+
+# R$ 15 mil a dois: dois bonequinhos (o segundo com moletom verde), sem período nem valor por dia
+svg2 = svg.replace('#F4C95D', '#TMP').replace('#5FD39A', '#F4C95D').replace('#TMP', '#5FD39A')
+MASC2 = lambda x, y, h: f'<div class="a masc" style="left:{x}px;top:{y}px;width:{h * .48:.0f}px;height:{h}px;transform:scaleX(-1)">{svg2}</div>'
+b = (deco(15) + '<div class="a k">TABELA DESAFIO</div><div class="hl" style="left:84px;top:432px;width:470px"></div><h1 style="z-index:1">R$ 15 MIL<br><span>A DOIS</span></h1>'
+     + ul(['176 quadradinhos, do R$ 1 ao R$ 176', 'Uma tabela só, pra duas pessoas', 'Cada um pinta com a sua cor'], 470)
+     + '<div class="a tag">PDF A4 pronto pra imprimir</div>' + SETA
+     + '<div class="sheet" style="left:1160px;top:120px;width:380px;transform:rotate(7deg);z-index:2"><img src="../capa/t15.png"></div>'
+     + COIN(1440, 680, 96, 12, 6) + COIN(1505, 630, 64, -18, 5)
+     + MASC(930, 330, 520) + MASC2(1185, 360, 490)
+     + '<div class="a bal r" style="left:880px;top:180px">A dois<br>fica leve!</div>'
+     + '<div class="a selo" style="left:1360px;top:40px"><b>15.576</b>reais</div>')
+open(os.path.join(D, 'banner-tabela-15mil.html'), 'w').write(page(b))
