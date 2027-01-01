@@ -1,4 +1,4 @@
-MARCAS · Desafio R$ 10 mil em 6 meses · 42.21 s · 30 fps
+MARCAS · Desafio R$ 10 mil em 6 meses · 45.22 s · 30 fps
 Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
 
 CENAS E FALAS (entrada de cada trecho da narração)
@@ -28,14 +28,16 @@ Cena 6 · outras · 24.18–26.78 s
    24.43– 25.37  Dá pra começar hoje,
    25.39– 26.04  com um real.
 
-Cena 7 · cta · 26.78–41.91 s
+Cena 7 · cta · 26.78–40.58 s
    27.03– 30.45  Se você vai começar dois mil e vinte e sete guardando dinheiro comigo,
    30.49– 33.20  comenta aqui: esse ano eu vou guardar dinheiro!
    33.32– 34.74  Agora vem aqui no meu perfil.
    34.79– 35.76  Clica em seguir
    35.83– 37.70  e no link da bio, você pega essa tabela.
-   37.81– 38.47  Bora juntos?
-   38.56– 41.46  Vamos começar dois mil e vinte e sete guardando dinheiro!
+
+Cena 8 · fim · 40.58–44.92 s
+   40.83– 41.49  Bora juntos?
+   41.57– 44.47  Vamos começar dois mil e vinte e sete guardando dinheiro!
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
@@ -53,4 +55,4 @@ TRILHA E EFEITOS
  33.32  folha entra (whoosh)
  35.52  carimbo SALVA ESSE VÍDEO
  36.35  carimbo SALVA ESSE VÍDEO
- 37.81  carimbo SALVA ESSE VÍDEO
+ 40.83  carimbo SALVA ESSE VÍDEO
