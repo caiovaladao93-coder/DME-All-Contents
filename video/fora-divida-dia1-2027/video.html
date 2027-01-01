@@ -79,8 +79,8 @@ const muito = el('div', `left:90px;top:540px;font:800 84px/1 Bricolage;color:${C
 const THS = [['2', 't2'], ['5', 't5'], ['10', 't10'], ['20', 't20']].map(([v, f], i) => el('div', `left:${90 + (i % 2) * 250}px;top:${680 + Math.floor(i / 2) * 330}px;width:226px;height:306px;transform-origin:50% 60%`,
   `<img src="assets/${f}.png" style="position:absolute;left:0;top:0;width:226px;height:${Math.round(226 * 1.4142)}px;border-radius:6px;box-shadow:10px 14px 30px rgba(14,59,44,.28)">
    <div style="position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);padding:8px 18px;border-radius:12px;background:${C.verde};font:800 38px Bricolage;color:${C.amar};white-space:nowrap">R$ ${v} MIL</div>`));
-const big3 = el('div', `left:90px;top:1170px;display:flex;align-items:center;gap:26px;font:700 46px 'Source';color:${C.verde};white-space:nowrap`,
-  `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7"><circle cx="46" cy="46" r="38" fill="${C.amar}"/><text x="46" y="62" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="44" fill="${C.verde}" stroke="none">1</text></svg><span>começando com <b style="color:${C.verm}">R$ 1</b></span>`);
+const big3 = el('div', `left:90px;top:1150px;display:flex;align-items:center;gap:26px;font:700 56px/1.15 'Source';color:${C.verde};white-space:nowrap`,
+  `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7"><circle cx="46" cy="46" r="38" fill="${C.amar}"/><text x="46" y="62" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="44" fill="${C.verde}" stroke="none">$</text></svg><span>guardando dinheiro<br>de um jeito <b style="color:${C.verm}">simples?</b></span>`);
 
 // ---------- grade 10 × 10 (100 quadradinhos de 6 em 6 reais) ----------
 const GX = 90, GY = 640, CELL = 50, COLS = 11, ROWS = 13, N = 143, GW = CELL * COLS, GH = CELL * ROWS, VAL = n => n;
@@ -134,10 +134,10 @@ const nota = el('div', `left:90px;top:1400px;font:600 36px 'Source';color:${C.ve
 // ---------- cena 7 · fecho sobre o print do perfil ----------
 const coment = el('div', `left:90px;top:790px;height:120px;padding:0 44px 0 30px;border-radius:30px 30px 30px 8px;background:#fff;border:6px solid ${C.verde};display:flex;align-items:center;gap:22px;
   white-space:nowrap;transform-origin:0 100%;box-shadow:0 12px 30px rgba(14,59,44,.2)`,
-  `<svg width="66" height="66" viewBox="0 0 54 54" fill="none" stroke="${C.verde}" stroke-width="5" stroke-linejoin="round"><path d="M8 10 H46 V36 H24 L13 46 V36 H8 Z"/></svg><span style="font:800 50px 'Bricolage';color:${C.verm}">2027,</span><span style="font:800 50px 'Bricolage';color:${C.verde}">eu vou começar!</span>`);
+  `<svg width="66" height="66" viewBox="0 0 54 54" fill="none" stroke="${C.verde}" stroke-width="5" stroke-linejoin="round"><path d="M8 10 H46 V36 H24 L13 46 V36 H8 Z"/></svg><span style="font:800 50px 'Bricolage';color:${C.verde}">esse ano vai ser</span><span style="font:800 50px 'Bricolage';color:${C.verm}">diferente!</span>`);
 const salva = el('div', `left:90px;top:620px;height:120px;padding:0 44px 0 30px;border-radius:60px;background:${C.verde};display:flex;align-items:center;gap:22px;
   white-space:nowrap;transform-origin:20% 50%;box-shadow:0 12px 30px rgba(14,59,44,.25);font:800 60px Bricolage;color:${C.creme}`,
-  `Vem começar comigo!`);
+  `Esse ano vai ser diferente?`);
 const rCom = el('div', `left:70px;top:590px`, '<svg id="rc" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>'), rSal = el('div', `left:70px;top:810px`, '<svg id="rs" width="680" height="200" viewBox="-20 -20 680 200" style="position:absolute;overflow:visible"><path d="M320.0 4 C620.8 2 638 48.0 636 80.0 C634 140.8 435.20000000000005 158 320.0 156 C128.0 156 4 131.2 4 80.0 C4 28.799999999999997 160.0 6 371.2 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>');
 const vem = el('div', `left:90px;top:520px;font:800 76px/1 Bricolage;color:${C.verde};white-space:nowrap`, 'Vem pro meu <span style="color:${C.verm}">perfil</span>'.replace('${C.verm}', C.verm));
 const PW = 1000, PH = 660, IW = 1206, IH = 885, S0 = PW / IW;
@@ -155,6 +155,9 @@ const TS = tapEl(pfw.querySelector('#tapS')), TLk = tapEl(pfw.querySelector('#ta
 const tab = el('div', `left:700px;top:720px;width:240px;transform-origin:20% 0`,
   `<img src="assets/t10r1.png" style="width:240px;display:block;border-radius:8px;box-shadow:0 16px 40px rgba(14,59,44,.4)">
    <div style="position:absolute;left:-24px;top:-34px;background:${C.amar};color:${C.verde};border-radius:30px;padding:8px 22px;font:800 34px Bricolage;box-shadow:0 6px 0 #C79A2E;white-space:nowrap">Sua tabela</div>`);
+const fin = el('div', `left:90px;top:560px;white-space:nowrap`, `<div id="f1" style="font:800 170px/1 Bricolage;color:${C.verde};letter-spacing:-.03em">Bora<br>juntos?</div>
+  <div id="f2" style="margin-top:34px;font:800 66px/1.1 Bricolage;color:${C.verm}">2027 guardando<br>dinheiro</div>`);
+const f1 = fin.querySelector('#f1'), f2 = fin.querySelector('#f2');
 const drawRing = (svgHost, t0, out = 1) => { const p = svgHost.querySelector('path'); p.style.strokeDashoffset = (1 - eio(lin(window.__t, t0, t0 + .45))).toFixed(3); svgHost.style.opacity = out; };
 function tap(T, t0) { const k = lin(window.__t, t0, t0 + .45); const on = window.__t >= t0 && window.__t < t0 + .5;
   T[0].style.opacity = on ? (1 - k).toFixed(2) : 0; T[0].style.transform = `scale(${(.4 + 1.1 * k).toFixed(3)})`;
@@ -192,16 +195,16 @@ const falando = t => WORDS.find(w => t >= w.t0 && t < w.t1);
 // ---------- ordem dos eventos ----------
 const tb = SC.tabela, dp = SC.deposito, sm = SC.soma, od = SC.ordem, cta = SC.cta, ou = SC.outras, ct = ou;
 const numT = n => ph('tabela', 1).t0 + (n - 1) * .011;          // números entram em sequência
-const ringT = { 1: ph('deposito', 2).t0 + .15 };
+const ringT = { 1: SC.deposito.words.filter(w => w.p === 1).slice(-1)[0].t0 };
 const waveT = c => 1e9;   // sem onda: só o 1 é pintado
 const pickT = {};
 for (let n = 1; n <= N; n += 14) ev(numT(n), 'tic');
 Object.values(ringT).forEach(t => ev(t, 'marca'));
 ev(.5, 'pop'); ev(ph('gancho', 1).t0, 'pop'); ev(ph('soma', 1).t0 + .1, 'total'); ev(ringT[1] + .25, 'carimbo'); ev(od.t0 + .35, 'carimbo'); ev(ph('outras', 1).t0, 'pop'); Object.values(pickT).forEach(t => ev(t, 'marca'));
 const cw = (i, w) => (SC.cta.words.find(q => q.p === i && q.w.toLowerCase().replace(/[^a-zà-ú]/g, '') === w) || ph('cta', i)).t0;
-const KC = { com: cw(1, 'comenta'), sal: ph('cta', 0).t0 + .45, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
+const KC = { com: cw(1, 'comenta'), sal: ph('cta', 0).t0 + .1, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
 ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
-ev(KC.seg + .25, 'carimbo'); ev(KC.link + .3, 'carimbo'); ev(KC.tab, 'pop');
+ev(KC.seg + .25, 'carimbo'); ev(KC.link + .3, 'carimbo'); ev(KC.tab, 'pop'); ev(ph('cta', 5).t0, 'total'); ev(ph('cta', 6).t0, 'pop');
 window.__events = EV;
 
 // posição da caneta: vai até cada quadradinho marcado
@@ -257,8 +260,9 @@ window.renderAt = t => {
   });
   // chips de cada cena
   const chipTxt = [
-    [tb.t0 + .2, ph('tabela', 1).t0, 'MAIS DE R$ 10 MIL'], [ph('tabela', 1).t0, dp.t0, '143 QUADRADINHOS · DO 1 AO 143'],
-    [dp.t0, ph('deposito', 1).t0, 'HOJE: COMEÇO COM R$ 1'], [ph('deposito', 1).t0, dp.t1, 'GUARDEI R$ 1 → PINTO O 1'],
+    [tb.t0 + .2, ph('tabela', 1).t0, 'A MINHA TABELA DE 2027'], [ph('tabela', 1).t0, ph('tabela', 2).t0, 'MAIS DE R$ 10 MIL · 143 QUADRADINHOS'],
+    [ph('tabela', 2).t0, dp.t0, 'VOCÊ COMEÇA COM R$ 1'],
+    [dp.t0, ph('deposito', 1).t0, 'HOJE: O 1 = R$ 1'], [ph('deposito', 1).t0, dp.t1, 'GUARDEI R$ 1 → PINTEI'],
     [dp.t1, od.t0, null]];
   let shown = false;
   for (const [a, b, txt] of chipTxt) {
@@ -294,9 +298,13 @@ window.renderAt = t => {
   const tb_ = lin(t, KC.tab, KC.tab + .5), tpul = t > KC.tab + 1 ? 1 + .03 * Math.sin((t - KC.tab - 1) * 6) : 1;
   put(tab, t >= KC.tab ? 1 : 0, -380 * (1 - eo(tb_)), 300 * (1 - eo(tb_)), (.1 + .9 * back(tb_)) * tpul, 4);
 
+  { const F0 = ph('cta', 5).t0 - .1, F1 = ph('cta', 6).t0 - .05, fo = lin(t, F0 - .1, F0 + .25);
+    pff.style.opacity = (Math.min(+pff.style.opacity, 1 - fo)).toFixed(3); vem.style.opacity = (Math.min(+vem.style.opacity, 1 - fo)).toFixed(3); tab.style.opacity = (Math.min(+tab.style.opacity, 1 - fo)).toFixed(3);
+    put(fin, t >= F0 ? 1 : 0); f1.style.opacity = eo(lin(t, F0, F0 + .3)).toFixed(3); f1.style.transform = `scale(${(.7 + .3 * back(lin(t, F0, F0 + .35))).toFixed(3)})`; f1.style.transformOrigin = '0 50%';
+    f2.style.opacity = eo(lin(t, F1, F1 + .3)).toFixed(3); f2.style.transform = `translateY(${(30 * (1 - eo(lin(t, F1, F1 + .4)))).toFixed(1)}px)`; }
   // ---------- bonequinho ----------
   const LUG = [ // [t, x, y, escala]
-    [0, 880, 1040, .85], [g.t1 - .3, 880, 1040, .85], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [99, 820, 1310, .6]];
+    [0, 880, 1040, .85], [g.t1 - .3, 880, 1040, .85], [tb.t0, 690, 1040, .9], [tb.t0 + .55, 702, 830, .95], [cta.t0, 702, 830, .95], [cta.t0 + .5, 712, 990, .95], [ph('cta', 2).t0, 712, 990, .95], [ph('cta', 2).t0 + .55, 820, 1310, .6], [ph('cta', 5).t0 - .1, 820, 1310, .6], [ph('cta', 5).t0 + .45, 690, 960, .95], [99, 690, 960, .95]];
   let bx = 690, by = 1040, bs = .9, hop = 0;
   for (let i = 0; i < LUG.length - 1; i++) { const [a, x1, y1, s1] = LUG[i], [b, x2, y2, s2] = LUG[i + 1];
     if (t >= a && t <= b) { const u = eio(lin(t, a, b)); bx = x1 + (x2 - x1) * u; by = y1 + (y2 - y1) * u; bs = s1 + (s2 - s1) * u;
@@ -321,7 +329,8 @@ window.renderAt = t => {
     else if (t < P3) { aR = -150 + 14 * ss; look = [-1, -.3]; }
     else if (t < P4) { aL = aim(380, 1150); look = [-1, -.6]; }
     else if (t < KC.tab) { aL = aim(330, 1010); look = [-1, -.6]; }
-    else { aL = aim(800, 900); aR = -150 + 14 * ss; look = [-1, -.6]; expr = 'pisca'; } }
+    else if (t < ph('cta', 5).t0) { aL = aim(800, 900); aR = -150 + 14 * ss; look = [-1, -.6]; expr = 'pisca'; }
+    else { aL = 155 + 10 * ss; aR = -155 - 10 * ss; expr = 'uau'; bounce = -14 * Math.abs(Math.sin(t * 7)); } }
   put(bon, vis(t, -1, TL.dur + 1), bx, by - 60 * hop * 1, bs);
   B.bb.setAttribute('transform', `translate(0 ${bounce.toFixed(1)})`);
   B.aL.setAttribute('transform', `rotate(${aL.toFixed(1)} 82 186)`); B.aR.setAttribute('transform', `rotate(${aR.toFixed(1)} 158 186)`);
