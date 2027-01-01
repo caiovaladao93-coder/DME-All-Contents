@@ -99,16 +99,17 @@ const pen = el('div', `left:0;top:0;width:150px;height:150px;transform-origin:0 
 
 
 // ---------- seguir ----------
-const seg = el('div', `left:90px;top:600px;width:900px;padding:40px 44px;border-radius:34px;background:#fff;border:6px solid ${C.verde};box-shadow:0 14px 0 ${C.verde}`,
-  `<div style="display:flex;align-items:center;gap:30px">
-     <div style="flex:none;width:150px;height:150px;border-radius:50%;background:${C.verde};display:flex;align-items:center;justify-content:center;font:800 60px Bricolage;color:${C.amar}">FD</div>
-     <div><div style="font:800 60px Bricolage;color:${C.verde}">@foradivida</div><div style="font:700 38px Source;color:${C.verde};opacity:.8;margin-top:6px">desafio ao vivo · 1 quadradinho por post</div></div></div>
-   <div id="bt" style="position:relative;margin-top:34px;height:100px;border-radius:20px;background:${C.verde};font:800 52px/100px Bricolage;color:${C.creme};text-align:center">+ Seguir</div>
-   <div style="display:flex;gap:14px;margin-top:34px" id="dias"></div>`);
-const bt = seg.querySelector('#bt'), diasH = seg.querySelector('#dias');
+const SW = 900, SK = SW / 1206, SH = Math.round(885 * SK);
+const seg = el('div', `left:90px;top:560px;width:${SW}px;height:${SH}px;border-radius:30px;overflow:hidden;background:#0D0E10;box-shadow:0 30px 70px rgba(14,59,44,.45),0 0 0 6px ${C.verde}`);
+const segIn = el('div', `left:0;top:0;width:1206px;height:885px;transform-origin:0 0`,
+  `<img src="assets/perfil.jpg" style="position:absolute;left:0;top:0;width:1206px;height:885px">
+   <div id="bt" style="position:absolute;left:48px;top:757px;width:492px;height:94px;border-radius:18px;background:#2C2F34;color:#FBFAF6;font:700 44px/94px Source;text-align:center">Seguindo ✓</div>
+   <div style="position:absolute;left:28px;top:737px"><svg id="rg" width="572" height="176" viewBox="-20 -20 572 176" style="position:absolute;overflow:visible"><path d="M266.0 4 C516.04 2 530 40.8 528 68.0 C526 119.68 361.76000000000005 134 266.0 132 C106.4 132 4 111.52 4 68.0 C4 24.48 133.0 6 308.56 8" fill="none" stroke="#C8372D" stroke-width="11" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>`, seg);
+const bt = segIn.querySelector('#bt'), rgP = segIn.querySelector('#rg path');
+const diasH = el('div', `left:90px;top:${560 + SH + 36}px;width:640px;display:flex;gap:12px`);
 const DS = [1, 2, 3, 4, 5, 6].map(d => { const e = document.createElement('div');
-  e.style.cssText = `flex:1;height:120px;border-radius:16px;border:5px solid ${C.verde};background:${d === 1 ? C.sol : C.creme};display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 30px Bricolage;color:${C.verde}`;
-  e.innerHTML = `<div style="opacity:.7">DIA</div><div style="font-size:48px;line-height:1">${d === 1 ? '1 ✓' : d}</div>`; diasH.appendChild(e); return e; });
+  e.style.cssText = `flex:1;height:110px;border-radius:16px;border:5px solid ${C.verde};background:${d === 1 ? C.sol : C.creme};display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 28px Bricolage;color:${C.verde}`;
+  e.innerHTML = `<div style="opacity:.7">DIA</div><div style="font-size:44px;line-height:1">${d === 1 ? '1 ✓' : d}</div>`; diasH.appendChild(e); return e; });
 const tapB = el('div', `left:0;top:0;width:120px;height:120px;border-radius:50%;border:10px solid ${C.amar}`);
 // ---------- link da bio ----------
 const tab = el('div', `left:110px;top:700px;width:400px;transform-origin:50% 0`,
@@ -213,17 +214,21 @@ window.renderAt = t => {
   const p = penAt(t);
   if (p) put(pen, vis(t, dp.t0 - .1, dp.t1 + .1, .25, .25), p.x - 76, p.y - 128 + 10 * p.tap); else put(pen, 0);
   // seguir
-  put(seg, vis(t, ou.t0, cta.t0 + .15, .3, .3), 0, 40 * (1 - eo(lin(t, ou.t0, ou.t0 + .4))), .85 + .15 * back(lin(t, ou.t0, ou.t0 + .4)));
-  { const d = t >= SEG; bt.textContent = d ? 'Seguindo ✓' : '+ Seguir'; bt.style.background = d ? '#DDD9CF' : C.verde; bt.style.color = d ? C.verde : C.creme;
-    bt.style.transform = `scale(${(1 - .06 * Math.sin(Math.PI * lin(t, SEG - .1, SEG + .2))).toFixed(3)})`;
-    const k2 = lin(t, SEG - .15, SEG + .35); put(tapB, t >= SEG - .15 && t < SEG + .35 ? 1 - k2 : 0, 540 - 60, 600 + 46 + 150 + 34 + 50 - 60 + 40, .4 + 1.1 * k2);
-    DS.forEach((e, i) => { const a = ph('outras', 1).t0 + i * .12; e.style.opacity = t >= a ? 1 : .0; e.style.transform = `scale(${(.6 + .4 * back(lin(t, a, a + .3))).toFixed(3)})`; }); }
+  { const so = vis(t, ou.t0, cta.t0 + .15, .3, .3), pin = back(lin(t, ou.t0, ou.t0 + .6));
+    put(seg, so, 0, (1 - pin) * 1200, 1, 4 * (1 - eo(lin(t, ou.t0, ou.t0 + .6)))); put(diasH, so);
+    const z = eio(lin(t, SEG - .9, SEG - .2)), S = SK + (1.05 - SK) * z, fx = 603 + (330 - 603) * z, fy = 442 + (700 - 442) * z;
+    segIn.style.transform = `translate(${(SW / 2 - fx * S).toFixed(1)}px,${(SH / 2 - fy * S).toFixed(1)}px) scale(${S.toFixed(4)})`;
+    rgP.style.strokeDashoffset = (1 - eio(lin(t, SEG - .5, SEG - .05))).toFixed(3);
+    const d = t >= SEG; bt.style.opacity = d ? 1 : 0; bt.style.transform = `scale(${(.6 + .4 * back(lin(t, SEG, SEG + .3))).toFixed(3)})`;
+    const k2 = lin(t, SEG - .15, SEG + .35), bx_ = 90 + SW / 2 - (330 - 294) * 1.05, by_ = 560 + SH / 2 + (804 - 700) * 1.05;
+    put(tapB, t >= SEG - .15 && t < SEG + .35 ? 1 - k2 : 0, bx_ - 60, by_ - 60, .4 + 1.1 * k2);
+    DS.forEach((e, i) => { const a = ph('outras', 1).t0 + i * .12; e.style.opacity = t >= a ? 1 : 0; e.style.transform = `scale(${(.6 + .4 * back(lin(t, a, a + .3))).toFixed(3)})`; }); }
   // link da bio
   { const c0 = cta.t0, o = vis(t, c0, L0 + .2, .3, .3); put(link, o, 0, 0, .8 + .2 * back(lin(t, c0, c0 + .35)));
     const k3 = lin(t, c0 + .2, c0 + .7); put(tab, o, 0, 200 * (1 - eo(k3)), .6 + .4 * back(k3), 3);
     put(selo, vis(t, c0, 1e6, .3), 0, 0, .7 + .3 * back(lin(t, c0, c0 + .35))); }
   // ---------- bonequinho ----------
-  const LUG = [[0, 830, 1230, .62], [Z0 + .2, 830, 1230, .62], [Z1, 702, 830, .95], [ou.t0 - .2, 702, 830, .95], [ou.t0 + .3, 800, 1270, .6], [cta.t0, 800, 1270, .6], [cta.t0 + .4, 640, 860, .95], [L0, 640, 860, .95], [L1, 830, 1230, .62], [99, 830, 1230, .62]];
+  const LUG = [[0, 830, 1230, .62], [Z0 + .2, 830, 1230, .62], [Z1, 702, 830, .95], [ou.t0 - .2, 702, 830, .95], [ou.t0 + .3, 790, 1250, .6], [cta.t0, 790, 1250, .6], [cta.t0 + .4, 640, 860, .95], [L0, 640, 860, .95], [L1, 830, 1230, .62], [99, 830, 1230, .62]];
   let bx = 800, by = 1150, bs = .7, hop = 0;
   for (let i = 0; i < LUG.length - 1; i++) { const [a, x1, y1, s1] = LUG[i], [b, x2, y2, s2] = LUG[i + 1];
     if (t >= a && t <= b) { const q = eio(lin(t, a, b)); bx = x1 + (x2 - x1) * q; by = y1 + (y2 - y1) * q; bs = s1 + (s2 - s1) * q;
@@ -237,7 +242,7 @@ window.renderAt = t => {
   else if (t < sm.t0) { const q = penAt(t); aL = aim(q ? q.x : 365, q ? q.y + 30 : 965); look = [-1, .2]; }
   else if (t < od.t0) { if (t >= ph('soma', 1).t0) { aL = 155 + 10 * ss; aR = -155 - 10 * ss; expr = 'uau'; bounce = -14 * Math.abs(Math.sin(t * 7)); } else { aL = aim(365, 965); look = [-1, 0]; } }
   else if (t < ou.t0) { aL = aim(GX + 25, GY + 25); look = [-1, -.5]; if (t >= UMT) { aR = -150 + 14 * ss; expr = 'pisca'; } }
-  else if (t < cta.t0) { aL = aim(540, 880); look = [-1, -.6]; if (t >= SEG) { aR = -150 + 14 * ss; } }
+  else if (t < cta.t0) { aL = aim(420, 1000); look = [-1, -.6]; if (t >= SEG) { aR = -150 + 14 * ss; } }
   else if (t < L0) { aL = aim(330, 900); look = [-1, -.1]; }
   else { aR = -150 + 14 * ss; look = [-1, -.3]; }
   put(bon, vis(t, -1, TL.dur + 1), bx, by - 60 * hop * 1, bs);

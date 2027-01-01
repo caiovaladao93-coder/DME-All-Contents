@@ -8,7 +8,7 @@ Reels 9:16 (1080×1920, 30 fps, 28,8 s) para o **teste com não seguidores**, de
 3. **Regra:** "Guardou o valor, pinta o quadradinho. Na ordem que você quiser." A caneta pinta o 57, o 12 e o 130 (exemplo).
 4. **Time-lapse:** "Pintou todos?" A tabela se enche fora de ordem, com o contador subindo até "Dez mil, duzentos e noventa e seis reais."
 5. **Volta ao dia 1:** a tabela se esvazia e fica só o 1. "Hoje é dia um de dois mil e vinte e sete, e eu comecei pelo um."
-6. **Seguir:** cartão do @foradivida, botão "+ Seguir" vira "Seguindo ✓" e os dias 1 a 6 da série. "Segue o perfil, que eu vou mostrar cada quadradinho aqui."
+6. **Seguir:** print do perfil do Instagram (`assets/perfil.jpg`), zoom e toque no Seguir vira "Seguindo ✓" e os dias 1 a 6 da série. "Segue o perfil, que eu vou mostrar cada quadradinho aqui."
 7. **Link:** "A tabela tá no link da bio." **Loop:** "Começa com um real." com o zoom de volta ao quadradinho 1, o mesmo plano da abertura.
 
 Sem preço nem valor por dia. Tabela: R$ 1 a R$ 143 (143 quadradinhos, R$ 10.296), a mesma do Dia 1.
