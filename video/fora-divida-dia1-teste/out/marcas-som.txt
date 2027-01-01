@@ -1,0 +1,53 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 28.80 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–4.53 s
+    0.25–  1.97  Esse quadradinho vale um real.
+    2.03–  4.08  E ele é o começo de dez mil reais.
+
+Cena 2 · tabela · 4.53–9.09 s
+    4.78–  6.95  São cento e quarenta e três quadradinhos,
+    7.01–  8.64  do um ao cento e quarenta e três.
+
+Cena 3 · deposito · 9.09–13.15 s
+    9.34– 10.18  Guardou o valor,
+   10.25– 11.30  pinta o quadradinho.
+   11.41– 12.70  Na ordem que você quiser.
+
+Cena 4 · soma · 13.15–17.81 s
+   13.40– 14.32  Pintou todos?
+   14.53– 17.36  Dez mil, duzentos e noventa e seis reais.
+
+Cena 5 · ordem · 17.81–21.62 s
+   18.06– 20.13  Hoje é dia um de dois mil e vinte e sete,
+   20.17– 21.17  e eu comecei pelo um.
+
+Cena 6 · outras · 21.62–24.90 s
+   21.87– 22.63  Segue o perfil,
+   22.66– 24.45  que eu vou mostrar cada quadradinho aqui.
+
+Cena 7 · cta · 24.90–28.50 s
+   25.15– 26.47  A tabela tá no link da bio.
+   26.50– 27.67  Começa com um real.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  1.63  marca-texto marcando
+  2.18  folha entra (whoosh)
+  4.53  entra o pulso leve (kick e shaker)
+ 10.66  marca-texto marcando
+ 11.71  marca-texto marcando
+ 12.50  marca-texto marcando
+ 13.15  melodia no agudo: a tabela se enche
+ 13.50  clique dos números
+ 14.88  sino: R$ 10.100
+ 17.86  folha entra (whoosh)
+ 20.37  carimbo SALVA ESSE VÍDEO
+ 21.62  pop
+ 22.44  carimbo SALVA ESSE VÍDEO
+ 24.90  textura só de piano e pad no CTA
+ 25.20  folha entra (whoosh)
+ 26.60  folha entra (whoosh)
+ 27.60  marca-texto marcando
