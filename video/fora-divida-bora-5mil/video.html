@@ -208,7 +208,7 @@ Object.values(ringT).forEach(t => ev(t, 'marca'));
 ev(.5, 'pop'); ev(ph('gancho', 1).t0, 'pop'); for (let k = 0; k < 6; k++) ev(Q0 + (Q1 - Q0) * k / 6, 'tic'); ev(ph('soma', 1).t0, 'pop');
 for (let k = 0; k < 8; k++) ev(O0 + (O1 - O0) * k / 8, 'tic'); ev(TV, 'total'); ev(ringT[1] + .25, 'carimbo'); ev(ou.t0 + .1, 'carimbo');
 const cw = (i, w) => (SC.cta.words.find(q => q.p === i && q.w.toLowerCase().replace(/[^a-zà-ú]/g, '') === w) || ph('cta', i)).t0;
-const KC = { com: cw(1, 'comenta'), sal: ph('cta', 0).t0 + .1, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: cw(4, 'link'), tab: cw(4, 'tabela') };
+const KC = { com: cw(1, 'comenta'), sal: ph('cta', 0).t0 + .1, ago: ph('cta', 2).t0, seg: cw(3, 'seguir'), link: wd('link', 0, 'link'), tab: wd('link', 0, 'tabela') };
 ev(KC.com, 'pop'); ev(KC.com + .2, 'folha'); ev(KC.ago, 'folha'); ev(ph('cta', 3).t0, 'pop');
 ev(KC.seg + .25, 'carimbo'); ev(KC.link + .3, 'carimbo'); ev(KC.tab, 'pop'); ev(ph('fim', 0).t0, 'carimbo'); ev(ph('fim', 1).t0, 'pop');
 window.__events = EV;
@@ -302,9 +302,7 @@ window.renderAt = t => {
   drawRing(pfw.querySelector('#rl'), KC.link - .05, t >= KC.link - .05 ? 1 : 0); tap(TLk, KC.link + .3);
   hlT.style.opacity = t >= KC.link + .5 ? 1 : 0; hlT.style.transform = `scaleX(${eo(lin(t, KC.link + .5, KC.link + 1.1)).toFixed(3)})`;
   const tb_ = lin(t, KC.tab, KC.tab + .5), tpul = t > KC.tab + 1 ? 1 + .03 * Math.sin((t - KC.tab - 1) * 6) : 1;
-  const tz = eo(lin(t, KC.tab + .7, KC.tab + 1.3)), tp2 = t > KC.tab + 1.4 ? 1 + .025 * Math.sin((t - KC.tab - 1.4) * 5) : 1;
-  put(tab, t >= KC.tab ? 1 : 0, -380 * (1 - eo(tb_)) - 380 * tz, 300 * (1 - eo(tb_)) - 170 * tz, (.1 + .9 * back(tb_)) * (1 + 1.4 * tz) * (tz > 0 ? tp2 : tpul), 4 * (1 - tz));
-  if (tz > 0) { pff.style.opacity = (Math.min(+pff.style.opacity, 1 - .75 * tz)).toFixed(3); vem.style.opacity = (Math.min(+vem.style.opacity, 1 - tz)).toFixed(3); }
+  put(tab, t >= KC.tab ? 1 : 0, -380 * (1 - eo(tb_)), 300 * (1 - eo(tb_)), (.1 + .9 * back(tb_)) * tpul, 4);
 
   { const F0 = ph('fim', 0).t0 - .1, F1 = ph('fim', 1).t0 - .05, fo = lin(t, F0 - .1, F0 + .25);
     pff.style.opacity = (Math.min(+pff.style.opacity, 1 - fo)).toFixed(3); vem.style.opacity = (Math.min(+vem.style.opacity, 1 - fo)).toFixed(3); tab.style.opacity = (Math.min(+tab.style.opacity, 1 - fo)).toFixed(3);
@@ -329,7 +327,7 @@ window.renderAt = t => {
     if (t >= ph('soma', 1).t0 && t < ph('soma', 2).t0) { aR = -150 + 14 * ss; expr = 'uau'; } }
   else if (t < ou.t0) { if (t >= TV) { aL = 155 + 10 * ss; aR = -155 - 10 * ss; expr = 'uau'; bounce = -14 * Math.abs(Math.sin(t * 7)); } else { aL = aim(GX + GW / 2, GY + GH / 2); look = [-1, 0]; } }
   else if (t < cta.t0) { aL = aim(420, 900); look = [-1, -.1]; if (t >= ph('outras', 1).t0) { aR = -150 + 14 * ss; } }
-  else { const P2 = ph('cta', 2).t0, P3 = ph('cta', 3).t0, P4 = ph('cta', 4).t0;
+  else { const P2 = ph('cta', 2).t0, P3 = ph('cta', 3).t0, P4 = ph('link', 0).t0;
     if (t < ph('cta', 0).t0 + .4) { aR = -150 + 14 * ss; look = [-1, -.2]; }
     else if (t < ph('cta', 1).t0) { aL = aim(420, 680); look = [-1, -.2]; }
     else if (t < P2) { aL = aim(420, 850); look = [-1, 0]; }

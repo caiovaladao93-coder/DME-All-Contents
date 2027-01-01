@@ -23,7 +23,8 @@ PARTES = {
   ('soma', 5, "No começo, guarda os valores pequenos. | Sobrou dinheiro? | Pinta um dos maiores."),
   ('ordem', 4.5, "Sem pressa, no seu ritmo. | Pintou todos, juntou cinco mil e cinquenta reais."),
   ('outras', 2.6, "Dá pra começar hoje, | com um real."),
-  ('cta', 13.8, "Se você vai começar dois mil e vinte e sete guardando dinheiro comigo, | comenta aqui: esse ano eu vou guardar dinheiro! | Agora vem aqui no meu perfil. | Clica em seguir | e no link da bio, você pega essa tabela."),
+  ('cta', 3, "Se você vai começar dois mil e vinte e sete guardando dinheiro comigo, | comenta aqui: esse ano eu vou guardar dinheiro! | Agora vem aqui no meu perfil. | Clica em seguir."),
+  ('link', 1, "No link da bio, você pega essa tabela de cinco mil."),
   ('fim', 3.5, "Bora juntos? | Vamos começar dois mil e vinte e sete guardando dinheiro!"),
  ],
 }
