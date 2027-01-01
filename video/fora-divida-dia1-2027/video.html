@@ -80,7 +80,7 @@ const THS = [['2', 't2'], ['5', 't5'], ['10', 't10'], ['20', 't20']].map(([v, f]
   `<img src="assets/${f}.png" style="position:absolute;left:0;top:0;width:226px;height:${Math.round(226 * 1.4142)}px;border-radius:6px;box-shadow:10px 14px 30px rgba(14,59,44,.28)">
    <div style="position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);padding:8px 18px;border-radius:12px;background:${C.verde};font:800 38px Bricolage;color:${C.amar};white-space:nowrap">R$ ${v} MIL</div>`));
 const big3 = el('div', `left:90px;top:1150px;display:flex;align-items:center;gap:26px;font:700 56px/1.15 'Source';color:${C.verde};white-space:nowrap`,
-  `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7"><circle cx="46" cy="46" r="38" fill="${C.amar}"/><text x="46" y="62" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="44" fill="${C.verde}" stroke="none">$</text></svg><span>guardando dinheiro<br>de um jeito <b style="color:${C.verm}">simples?</b></span>`);
+  `<svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="${C.verde}" stroke-width="7"><circle cx="46" cy="46" r="38" fill="${C.amar}"/><text x="46" y="62" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="44" fill="${C.verde}" stroke="none">$</text></svg><span>guardando<br><b style="color:${C.verm}">R$ 10 mil?</b></span>`);
 
 // ---------- grade 10 × 10 (100 quadradinhos de 6 em 6 reais) ----------
 const GX = 90, GY = 640, CELL = 50, COLS = 11, ROWS = 13, N = 143, GW = CELL * COLS, GH = CELL * ROWS, VAL = n => n;
@@ -260,7 +260,7 @@ window.renderAt = t => {
   });
   // chips de cada cena
   const chipTxt = [
-    [tb.t0 + .2, ph('tabela', 1).t0, 'A MINHA TABELA DE 2027'], [ph('tabela', 1).t0, ph('tabela', 2).t0, 'MAIS DE R$ 10 MIL · 143 QUADRADINHOS'],
+    [tb.t0 + .2, ph('tabela', 1).t0, 'A MINHA TABELA DE R$ 10 MIL'], [ph('tabela', 1).t0, ph('tabela', 2).t0, '143 QUADRADINHOS · DO 1 AO 143'],
     [ph('tabela', 2).t0, dp.t0, 'VOCÊ COMEÇA COM R$ 1'],
     [dp.t0, ph('deposito', 1).t0, 'HOJE: O 1 = R$ 1'], [ph('deposito', 1).t0, dp.t1, 'GUARDEI R$ 1 → PINTEI'],
     [dp.t1, od.t0, null]];

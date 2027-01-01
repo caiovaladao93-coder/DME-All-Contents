@@ -1,55 +1,55 @@
-MARCAS · Desafio R$ 10 mil em 6 meses · 40.31 s · 30 fps
+MARCAS · Desafio R$ 10 mil em 6 meses · 40.13 s · 30 fps
 Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
 
 CENAS E FALAS (entrada de cada trecho da narração)
 
-Cena 1 · gancho · 0.00–6.02 s
-    0.25–  1.10  Hoje é dia um.
-    1.14–  5.57  Que tal começar dois mil e vinte e sete guardando dinheiro de um jeito simples?
+Cena 1 · gancho · 0.00–5.70 s
+    0.25–  1.16  Hoje é dia um.
+    1.28–  5.25  Que tal começarmos dois mil e vinte e sete guardando dez mil reais?
 
-Cena 2 · tabela · 6.02–11.93 s
-    6.27–  8.12  Eu vou começar com essa tabela aqui.
-    8.20– 10.01  Ela junta mais de dez mil reais,
-   10.03– 11.48  e você começa com um real.
+Cena 2 · tabela · 5.70–11.74 s
+    5.95–  7.57  Eu vou começar com essa tabela aqui.
+    7.60–  9.75  São cento e quarenta e três quadradinhos,
+    9.77– 11.29  e você começa com um real.
 
-Cena 3 · deposito · 11.93–15.93 s
-   12.18– 13.32  Hoje eu vou pintar o um.
-   13.39– 14.84  Guardei um real, pintei.
+Cena 3 · deposito · 11.74–15.74 s
+   11.99– 13.13  Hoje eu vou pintar o um.
+   13.20– 14.65  Guardei um real, pintei.
 
-Cena 4 · soma · 15.93–19.77 s
-   16.18– 17.71  Não precisa começar grande.
-   17.76– 19.32  Precisa começar hoje.
+Cena 4 · soma · 15.74–19.58 s
+   15.99– 17.53  Não precisa começar grande.
+   17.57– 19.13  Precisa começar hoje.
 
-Cena 5 · ordem · 19.77–22.77 s
-   20.02– 20.72  Vou postar aqui
-   20.79– 22.29  cada quadradinho que eu marcar.
+Cena 5 · ordem · 19.58–22.58 s
+   19.83– 20.54  Vou postar aqui
+   20.61– 22.11  cada quadradinho que eu marcar.
 
-Cena 6 · outras · 22.77–25.60 s
-   23.02– 23.90  Amanhã eu volto
-   23.97– 25.15  e marco o dia dois.
+Cena 6 · outras · 22.58–25.42 s
+   22.83– 23.71  Amanhã eu volto
+   23.78– 24.97  e marco o dia dois.
 
-Cena 7 · cta · 25.60–40.01 s
-   25.85– 27.78  Se esse ano vai ser diferente pra você,
-   27.84– 29.98  comenta aqui: esse ano vai ser diferente!
-   30.05– 31.39  Agora vem aqui no meu perfil.
-   31.43– 32.45  Clica em seguir
-   32.53– 35.58  e no link da bio, você pega essa tabela e começa hoje.
-   35.70– 36.54  Bora juntos?
-   36.70– 39.56  Vamos começar dois mil e vinte e sete guardando dinheiro!
+Cena 7 · cta · 25.42–39.83 s
+   25.67– 27.59  Se esse ano vai ser diferente pra você,
+   27.65– 29.80  comenta aqui: esse ano vai ser diferente!
+   29.87– 31.20  Agora vem aqui no meu perfil.
+   31.25– 32.26  Clica em seguir
+   32.34– 35.40  e no link da bio, você pega essa tabela e começa hoje.
+   35.51– 36.36  Bora juntos?
+   36.51– 39.38  Vamos começar dois mil e vinte e sete guardando dinheiro!
 
 TRILHA E EFEITOS
   0.00  piano e pad em Dó maior, 96 BPM
   0.50  pop
-  6.02  entra o pulso leve (kick e shaker)
-  8.20  clique dos números
- 14.28  marca-texto marcando
- 14.53  carimbo SALVA ESSE VÍDEO
- 15.93  melodia no agudo: a tabela se enche
- 17.86  sino: R$ 10.100
- 20.11  carimbo SALVA ESSE VÍDEO
- 25.60  textura só de piano e pad no CTA
- 28.04  folha entra (whoosh)
- 30.05  folha entra (whoosh)
- 32.20  carimbo SALVA ESSE VÍDEO
- 33.09  carimbo SALVA ESSE VÍDEO
- 35.70  sino: R$ 10.100
+  5.70  entra o pulso leve (kick e shaker)
+  7.60  clique dos números
+ 14.10  marca-texto marcando
+ 14.35  carimbo SALVA ESSE VÍDEO
+ 15.74  melodia no agudo: a tabela se enche
+ 17.67  sino: R$ 10.100
+ 19.93  carimbo SALVA ESSE VÍDEO
+ 25.42  textura só de piano e pad no CTA
+ 27.85  folha entra (whoosh)
+ 29.87  folha entra (whoosh)
+ 32.01  carimbo SALVA ESSE VÍDEO
+ 32.91  carimbo SALVA ESSE VÍDEO
+ 35.51  sino: R$ 10.100
