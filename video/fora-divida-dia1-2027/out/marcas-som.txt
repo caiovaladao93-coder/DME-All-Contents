@@ -1,0 +1,53 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 37.38 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–4.89 s
+    0.25–  2.55  Hoje é dia um de dois mil e vinte e sete.
+    2.61–  4.44  E eu vou começar aqui, com essa tabela.
+
+Cena 2 · tabela · 4.89–11.47 s
+    5.14–  7.22  Ela junta mais de dez mil reais.
+    7.30–  9.44  São cento e quarenta e três quadradinhos,
+    9.47– 11.02  do um ao cento e quarenta e três.
+
+Cena 3 · deposito · 11.47–16.47 s
+   11.72– 13.46  E hoje eu começo com um real.
+   13.61– 14.55  Guardei um real?
+   14.64– 15.37  Pinto o um.
+
+Cena 4 · soma · 16.47–19.97 s
+   16.72– 18.09  Não precisa começar grande.
+   18.12– 19.49  Precisa começar hoje.
+
+Cena 5 · ordem · 19.97–23.21 s
+   20.22– 21.13  Vou postar aqui
+   21.19– 22.76  cada quadradinho que eu marcar.
+
+Cena 6 · outras · 23.21–26.02 s
+   23.46– 24.36  Amanhã eu volto
+   24.43– 25.57  e marco o dia dois.
+
+Cena 7 · cta · 26.02–37.08 s
+   26.27– 28.16  E você? Vem começar comigo!
+   28.21– 31.22  Comenta: dois mil e vinte e sete, eu vou começar!
+   31.29– 32.83  Agora vem aqui no meu perfil.
+   32.88– 33.91  Clica em seguir
+   34.06– 36.63  e no link da bio, você pega a sua tabela.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.50  pop
+  4.89  entra o pulso leve (kick e shaker)
+  7.30  clique dos números
+ 14.79  marca-texto marcando
+ 15.04  carimbo SALVA ESSE VÍDEO
+ 16.47  melodia no agudo: a tabela se enche
+ 18.22  sino: R$ 10.100
+ 20.32  carimbo SALVA ESSE VÍDEO
+ 26.02  textura só de piano e pad no CTA
+ 28.41  folha entra (whoosh)
+ 31.29  folha entra (whoosh)
+ 33.61  carimbo SALVA ESSE VÍDEO
+ 34.66  carimbo SALVA ESSE VÍDEO
