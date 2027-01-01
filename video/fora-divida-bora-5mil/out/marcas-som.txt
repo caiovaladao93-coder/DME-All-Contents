@@ -1,0 +1,56 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 42.21 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–3.81 s
+    0.25–  2.49  Bora começar dois mil e vinte e sete
+    2.53–  3.36  guardando dinheiro?
+
+Cena 2 · tabela · 3.81–9.62 s
+    4.06–  7.15  Eu criei essa tabela aqui pra guardar cinco mil reais.
+    7.23–  9.17  São cem quadradinhos, do um ao cem.
+
+Cena 3 · deposito · 9.62–13.31 s
+    9.87– 11.33  Você começa com um real.
+   11.51– 12.87  Guardou, pintou.
+
+Cena 4 · soma · 13.31–18.98 s
+   13.56– 15.86  No começo, guarda os valores pequenos.
+   16.11– 17.15  Sobrou dinheiro?
+   17.33– 18.53  Pinta um dos maiores.
+
+Cena 5 · ordem · 18.98–24.18 s
+   19.23– 20.84  Sem pressa, no seu ritmo.
+   20.89– 23.73  Pintou todos, juntou cinco mil e cinquenta reais.
+
+Cena 6 · outras · 24.18–26.78 s
+   24.43– 25.37  Dá pra começar hoje,
+   25.39– 26.04  com um real.
+
+Cena 7 · cta · 26.78–41.91 s
+   27.03– 30.45  Se você vai começar dois mil e vinte e sete guardando dinheiro comigo,
+   30.49– 33.20  comenta aqui: esse ano eu vou guardar dinheiro!
+   33.32– 34.74  Agora vem aqui no meu perfil.
+   34.79– 35.76  Clica em seguir
+   35.83– 37.70  e no link da bio, você pega essa tabela.
+   37.81– 38.47  Bora juntos?
+   38.56– 41.46  Vamos começar dois mil e vinte e sete guardando dinheiro!
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.50  pop
+  3.81  entra o pulso leve (kick e shaker)
+  7.23  clique dos números
+ 12.26  marca-texto marcando
+ 12.51  carimbo SALVA ESSE VÍDEO
+ 13.31  melodia no agudo: a tabela se enche
+ 18.18  marca-texto marcando
+ 22.16  sino: R$ 10.100
+ 24.28  carimbo SALVA ESSE VÍDEO
+ 26.78  textura só de piano e pad no CTA
+ 30.69  folha entra (whoosh)
+ 33.32  folha entra (whoosh)
+ 35.52  carimbo SALVA ESSE VÍDEO
+ 36.35  carimbo SALVA ESSE VÍDEO
+ 37.81  carimbo SALVA ESSE VÍDEO

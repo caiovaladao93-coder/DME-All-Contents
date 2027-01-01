@@ -1,0 +1,5 @@
+out/testes/
+node_modules/
+__pycache__/
+out/render.log
+out/trilha-bruta.wav
