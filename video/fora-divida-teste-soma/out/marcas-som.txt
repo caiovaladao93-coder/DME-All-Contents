@@ -1,0 +1,55 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 29.79 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–4.22 s
+    0.25–  2.55  Rápido: quanto dá somar do um ao cem?
+    2.58–  3.05  Três,
+    3.09–  3.44  dois,
+    3.50–  3.77  um…
+
+Cena 2 · tabela · 4.22–11.74 s
+    4.47–  5.16  Tem um truque.
+    5.22–  6.42  Um mais cem, cento e um.
+    6.48–  8.18  Dois mais noventa e nove, cento e um.
+    8.28– 10.02  São cinquenta pares de cento e um:
+   10.14– 11.29  cinco mil e cinquenta.
+
+Cena 3 · deposito · 11.74–16.33 s
+   11.99– 14.78  Agora imagina que cada número é um depósito em reais.
+   14.83– 15.88  Guardou, pintou.
+
+Cena 4 · soma · 16.33–19.84 s
+   16.58– 17.61  Começa com um real.
+   17.63– 19.39  Sobrou dinheiro? Pinta um dos maiores.
+
+Cena 5 · ordem · 19.84–23.19 s
+   20.09– 20.82  Pintou todos,
+   20.88– 22.74  juntou cinco mil e cinquenta reais.
+
+Cena 6 · cta · 23.19–29.49 s
+   23.44– 24.28  Segue o perfil,
+   24.31– 26.90  e no link da bio você pega essa tabela de cinco mil.
+   26.92– 29.04  E aí, quanto você chutou? Comenta aqui!
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.30  pop
+  2.58  clique dos números
+  3.82  carimbo SALVA ESSE VÍDEO
+  4.22  entra o pulso leve (kick e shaker)
+  5.52  marca-texto marcando
+  6.78  marca-texto marcando
+  8.28  folha entra (whoosh)
+ 10.14  sino: R$ 10.100
+ 15.38  marca-texto marcando
+ 16.33  melodia no agudo: a tabela se enche
+ 17.32  marca-texto marcando
+ 19.04  marca-texto marcando
+ 21.29  sino: R$ 10.100
+ 22.94  folha entra (whoosh)
+ 23.19  textura só de piano e pad no CTA
+ 24.58  carimbo SALVA ESSE VÍDEO
+ 24.86  carimbo SALVA ESSE VÍDEO
+ 26.92  carimbo SALVA ESSE VÍDEO
