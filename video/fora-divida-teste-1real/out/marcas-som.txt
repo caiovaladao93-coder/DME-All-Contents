@@ -1,0 +1,47 @@
+MARCAS · Desafio R$ 10 mil em 6 meses · 29.12 s · 30 fps
+Trilha original a 96 BPM, em nível de fundo (-22 LUFS) para a voz entrar por cima.
+
+CENAS E FALAS (entrada de cada trecho da narração)
+
+Cena 1 · gancho · 0.00–3.46 s
+    0.25–  1.38  Se você tem um real,
+    1.42–  3.01  você já pode começar isso hoje.
+
+Cena 2 · tabela · 3.46–8.24 s
+    3.71–  5.67  Essa tabela tem cem quadradinhos.
+    5.71–  7.79  Cada um é um depósito, do um ao cem.
+
+Cena 3 · deposito · 8.24–11.02 s
+    8.49–  9.56  Hoje, guarda um real
+    9.62– 10.57  e pinta o primeiro.
+
+Cena 4 · soma · 11.02–17.18 s
+   11.27– 12.43  Amanhã, dois reais.
+   12.54– 14.18  Depois, o quadradinho que der.
+   14.42– 16.73  Sobrou mais? Pinta um dos maiores.
+
+Cena 5 · ordem · 17.18–21.97 s
+   17.43– 18.32  Pintou todos,
+   18.39– 20.19  juntou cinco mil e cinquenta reais.
+   20.22– 21.52  Começando com um real.
+
+Cena 6 · cta · 21.97–28.82 s
+   22.22– 24.75  Se você tem um real aí, comenta: eu tenho um real!
+   24.90– 25.67  Segue o perfil,
+   25.71– 28.37  e no link da bio você pega essa tabela de cinco mil.
+
+TRILHA E EFEITOS
+  0.00  piano e pad em Dó maior, 96 BPM
+  0.35  carimbo SALVA ESSE VÍDEO
+  1.52  pop
+  3.46  entra o pulso leve (kick e shaker)
+  3.61  clique dos números
+ 10.09  marca-texto marcando
+ 11.02  melodia no agudo: a tabela se enche
+ 11.68  marca-texto marcando
+ 16.14  marca-texto marcando
+ 18.79  sino: R$ 10.100
+ 21.97  textura só de piano e pad no CTA
+ 24.60  folha entra (whoosh)
+ 25.97  carimbo SALVA ESSE VÍDEO
+ 26.27  carimbo SALVA ESSE VÍDEO
